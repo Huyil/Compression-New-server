@@ -1,0 +1,105 @@
+#  Main header!
+#  Line 2
+
+[songs]
+	[songs."Any lines with Format in the name or"]
+		triggers = [ ]
+	[songs."Format this like name"]
+		triggers = [ ]
+	[songs.alonelyspeckinthegreatenvelopingcosmicdark]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.bluesunrise]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.edditsinthespacetimecontinuum]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.gentlewinds]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.heavenexistsandisfullofpoorpeople]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.hydra]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.innocence]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.lastmoonlaststars]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.metamorphoses]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.mobius]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.pandorasbox]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.relic12]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.relic2]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.relic4_1]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.relic4_2]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.relic6]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.relic9]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.silicontransmittercompress]
+		triggers = [ ]
+	[songs.silicontransmitterdecay]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.silicontransmitterruin]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.thankyouforgivingsomuch]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.thegloriousexperienceofdyingpeacefully]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.tobeahuman]
+		chance = 1
+		triggers = [ "time-Night" ]
+	[songs.west]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+	[songs.wheredoyouhideinthebrightlight]
+		chance = 1
+		triggers = [ "generic", "menu" ]
+
+[triggers]
+	[triggers.generic]
+		fade_in = 40
+		fade_out = 40
+	[triggers.menu]
+		not = true
+	[triggers.time]
+		fade_in = 40
+		fade_out = 40
+		identifier = "Night"
+		priority = 10
+		start_hour = 16.0
+		time_bundle = "night"
+	[triggers.universal]
+		active_cooldown = "0"
+		fade_in = "0"
+		fade_out = "0"
+		persistence = "0"
+		ticks_before_active = "0"
+		ticks_before_audio = "0"
+		ticks_between_audio = "0"
+

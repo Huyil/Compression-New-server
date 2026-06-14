@@ -1,0 +1,249 @@
+{
+  "frames": [
+    {
+      "items": [
+        "celestisynth:frostbound",
+        "celestisynth:keres",
+        "celestisynth:crescentia",
+        "celestisynth:breezebreaker",
+        "celestisynth:poltergeist",
+        "celestisynth:aquaflora",
+        "celestisynth:rainfall_serenity"
+      ],
+      "disableScrolling": true
+    },
+    {
+      "texture": "tooltipoverhaul:textures/overlay/cataclysm_frame.png",
+      "items": [
+        "cataclysm:the_incinerator",
+        "cataclysm:ceraunus",
+        "cataclysm:soul_render"
+      ],
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#3D3A5E", "#3D3A5E", "#3D3A5E"],
+      "specialEffect": "metal_shining"
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_0"
+      ],
+      "itemRating": "Tier 0",
+      "colorItemRating": "0x858585",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#858585", "#858585", "#858585"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_1"
+      ],
+      "itemRating": "Tier 1",
+      "colorItemRating": "0x80B9FF",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#80B9FF", "#80B9FF", "#80B9FF"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_2"
+      ],
+      "itemRating": "Tier 2",
+      "colorItemRating": "0xE08114",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#E08114", "#E08114", "#E08114"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_3"
+      ],
+      "itemRating": "Tier 3",
+      "colorItemRating": "0xD500D9",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#D500D9", "#D500D9", "#D500D9"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_4"
+      ],
+      "itemRating": "Tier 4",
+      "colorItemRating": "0x4FFF53",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#4FFF53", "#4FFF53", "#4FFF53"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_5"
+      ],
+      "itemRating": "Tier 5",
+      "colorItemRating": "0xFFF200",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#FFF200", "#FFF200", "#FFF200"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_6"
+      ],
+      "itemRating": "Tier 6",
+      "colorItemRating": "0xFFFFFF",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#FFFFFF", "#FFFFFF", "#FFFFFF"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_7"
+      ],
+      "itemRating": "Tier 7",
+      "colorItemRating": "0xA30000",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#A30000", "#A30000", "#A30000"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_8"
+      ],
+      "itemRating": "Tier 8",
+      "colorItemRating": "0x6B07DE",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#5100AD", "#5100AD", "#5100AD"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_9"
+      ],
+      "itemRating": "Tier 9",
+      "colorItemRating": "0x503C68",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#503C68", "#503C68", "#503C68"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_10"
+      ],
+      "itemRating": "Tier 10",
+      "colorItemRating": "0xFFADFE",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#FFADFE", "#FFADFE", "#FFADFE"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_11"
+      ],
+      "itemRating": "Tier 11",
+      "colorItemRating": "0x4340FF",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#4340FF", "#4340FF", "#4340FF"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_12"
+      ],
+      "itemRating": "Tier 12",
+      "colorItemRating": "0xFF0000",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#000000", "#000000", "#000000"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_13"
+      ],
+      "itemRating": "Tier 13",
+      "colorItemRating": "0xFF0000",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#000000", "#000000", "#000000"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_14"
+      ],
+      "itemRating": "Tier 14",
+      "colorItemRating": "0xFF0000",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#000000", "#000000", "#000000"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_15"
+      ],
+      "itemRating": "Tier 15",
+      "colorItemRating": "0xFF0000",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "static",
+      "gradientColors": ["#000000", "#000000", "#000000"],
+      "showRating": true
+    },
+    {
+      "tags": [
+        "forge:tier_groups/tier_unknown"
+      ],
+      "itemRating": "Tier ???",
+      "colorItemRating": "0xFF0000",
+      "titleAlignment": "left",
+      "ratingAlignment": "left",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": ["#7A45FF", "#D154FF", "#FF7AEB"],
+      "showRating": true
+    }
+  ]
+}

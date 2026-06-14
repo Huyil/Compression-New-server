@@ -1,0 +1,767 @@
+{
+	autofocus_id: "4D9290E8CC180193"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome_to_compression"
+	group: ""
+	icon: "nyagibits_bytes:flake"
+	id: "21F4E15F44E66E95"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["39B2B73AB851E837"]
+			description: [
+				""
+				"{image:compression:textures/quests/mucho_texto.png width:100 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"这个整合包设计为可通关 &cw&6i&et&ah&bo&du&ct&r 使用任务书作为指南!"
+				""
+				"&b话虽如此&r,任务书的存在是为了作为指南,"
+				"帮助那些在错综复杂的合成网中挣扎的玩家,并指向"
+				"预期目标."
+				""
+				"&b注意:&r本任务书不会提供奖励&7(浆果除外)&r,只有信息."
+				"{@pagebreak}"
+				"&c这本书由众神书写,它会欺骗你"
+			]
+			icon: "minecraft:writable_book"
+			id: "049B4B94A7313B6C"
+			rewards: [
+				{
+					id: "5B41D13FFADA1869"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "这本书是可选的"
+			tasks: [
+				{
+					id: "57F748DD19327510"
+					title: "任务书总览"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B2392C9E05EEE54"]
+			description: [
+				"Simple Backups 已安装用于服务器端."
+				""
+				"但可以通过以下命令触发手动备份:"
+				"&a/simplebackups backup start"
+				""
+				""
+				"&7[Simple Backups is installed to be utilized server side.]&f"
+				""
+				"&7[However a manual backup can be triggered with]&f"
+				"&7[/simplebackups backup start]&f"
+			]
+			icon: "pneumaticcraft:security_upgrade"
+			id: "5C266BB084E8291E"
+			rewards: [
+				{
+					id: "1B0097A37455DD67"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "22DFECEF9525C8F4"
+					title: "备份"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["049B4B94A7313B6C"]
+			description: [
+				"区块加载通过FTB任务完成"
+				""
+				"&e要修改区块/强制加载区块的数量,请前往:&r"
+				"&b实例 --> "
+				"&b压缩整合包 --> "
+				"&b.minecraft --> "
+				"&bsaves --> "
+				"&d[你的世界名称] --> "
+				"&bftbchunks --> "
+				"&d[打开snbt文件]"
+				"^"
+				"max_claim_chunks: "
+				"&a[某个数字]"
+				""
+				"max_force_load_chunks: "
+				"&a[某个数字 &c<=&r &amax_claim_chunks]"
+				""
+				""
+				"&7[Chunkloading is done through FTB quests]&f"
+				""
+				"&7[In order to modify the quantity of chunks/forced chunks go to:]&f"
+				"&7[Instances --> ]&f"
+				"&7[Compression --> ]&f"
+				"&7[.minecraft --> ]&f"
+				"&7[saves --> ]&f"
+				"&7[[your world name] --> ]&f"
+				"&7[ftbchunks --> ]&f"
+				"&7[[open snbt file]]&f"
+				"&7[^]&f"
+				"&7[max_claim_chunks: ]&f"
+				"&7[[some number]]&f"
+				""
+				"&7[max_force_load_chunks: ]&f"
+				"&7[[some number <= max_claim_chunks]]&f"
+			]
+			icon: "pneumaticcraft:chunkloader_upgrade"
+			id: "2B2392C9E05EEE54"
+			rewards: [
+				{
+					id: "1F057CB161E136C2"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "063863EBF5133028"
+					title: "区块加载"
+					type: "checkmark"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"147F646960AE4EBE"
+				"12057422FF5BBB46"
+			]
+			description: [
+				"你将使用&b一切"
+				"&c每一、&d个、&c事物"
+				""
+				""
+				"&7[You will use everything]&f"
+				"&7[Every, Single, Thing]&f"
+			]
+			icon: "ae2:singularity"
+			id: "05D0BEF6458AB8D9"
+			rewards: [
+				{
+					id: "143D5744594923EF"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "终结不是终结不是终结不是终……&7[The End Is Not The End Is Not The End Is Not The En... ]&f"
+			tasks: [
+				{
+					id: "54278B1758C5D0ED"
+					title: "所有内容"
+					type: "checkmark"
+				}
+			]
+			title: "一切&7[Everything]&f"
+			x: 2.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["30E3379C21C76154"]
+			description: [
+				"&b配方扩展&r标签页包含所有与增加&e矿石&r、&a有机物&r和&d通用配方&r产量相关的信息."
+				""
+				"当你&c进步&r时,注意那些可以&a改进&r的配方将&n&o至关重要&r&r."
+				""
+				""
+				"&7[The Recipe Scaling tab contains all information related to increasing yields from ores, organics, and general recipes.]&f"
+				""
+				"&7[It will be vital to pay attention to recipes that can be improved as you progress.]&f"
+			]
+			icon: "megacells:item_storage_cell_256m"
+			id: "2C473A2432696109"
+			rewards: [
+				{
+					id: "79B80E72F9F418C1"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "更多东西,更快速度&7[More things more fasterer]&f"
+			tasks: [
+				{
+					id: "127C63548C3099FF"
+					title: "配方缩放"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4D9290E8CC180193"]
+			description: [
+				"&c这片土地一定是某种垃圾场,一切是如此……破碎"
+				""
+				""
+				"&7[This land must be a sort of dumping ground, everything is so... Broken]&f"
+			]
+			icon: "nyagibits_bytes:flake"
+			id: "39B2B73AB851E837"
+			rewards: [
+				{
+					id: "2857AF63582B887A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "甚至上下的天空……&7[Even the skys above and below...]&f"
+			tasks: [
+				{
+					id: "4F7D249F207B3FDF"
+					title: "监狱"
+					type: "checkmark"
+				}
+			]
+			title: "&c监狱&7[Prison]&f"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2C473A2432696109"]
+			description: [
+				"&dFlake&r的墙壁无法突破!我要怎么采矿？!"
+				""
+				"矿石仅出现在世界表面,以巨大的层状&a巨砾&r形式存在."
+				""
+				"{@pagebreak}"
+				"&b配方扩展&r有更多关于矿石本身加工的信息."
+				""
+				"&c另外,别担心可再生材料,巨砾中大约有&e100万份原矿&r&c.&r"
+				""
+				""
+				"&7[The walls of Flake are impossible to break through! How am I suppose to mine?!]&f"
+				""
+				"&7[Ores appear exclusively on the surface of the world in massive layered boulders.]&f"
+				""
+				"&7[{@pagebreak}]&f"
+				"&7[Recipe Scaling has more information on the processing of the ores themselves.]&f"
+				""
+				"&7[Also, don't worry about renewable materials, boulders have roughly 1 million raw ores in them.]&f"
+			]
+			icon: "nyagibits_bytes:raw_banded_iron"
+			id: "7BD5615FF834FB3B"
+			rewards: [
+				{
+					id: "400B7E97D36B1B0A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "奇特的岩石&7[Fancy rocks]&f"
+			tasks: [
+				{
+					id: "07FFD34EBC199E9C"
+					title: "解锁矿物缩放"
+					type: "checkmark"
+				}
+			]
+			title: "矿石与采矿&7[Ores and Mining]&f"
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1D2BED04E13B73F3"]
+			description: [
+				"草莓作为奖励？是的!与其用无用的垃圾塞满你的背包,你可以收集草莓来完成&e熟练度&r标签页中的一个任务."
+				""
+				"&d证明黄金是真的,可以在Compression Discord中获得特殊角色&r"
+				""
+				"还有&b不要丢失浆果,没有方法获得更多了"
+				""
+				""
+				"&7[Strawberries as rewards? Yes! Instead of blowing up your inventory with useless cr- garbage, you can collect strawberries to work towards a quest in the Proficiency tab.]&f"
+				""
+				"&7[Proving a golden is legit gets you a special role in the Compression Discord]&f"
+				""
+				"&7[Also DO NOT LOSE THE BERRIES, THERE IS NO WAY TO GET MORE]&f"
+			]
+			icon: "nyagibits_bytes:tier_zero_strawberry"
+			id: "55BE706474A6DB29"
+			rewards: [
+				{
+					id: "44D125E7DC26283A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "难以捉摸的FWGM&7[Elusive FWGM]&f"
+			tasks: [
+				{
+					id: "1F07C5641437DF5C"
+					title: "天哪,Celeste:tm:彩蛋"
+					type: "checkmark"
+				}
+			]
+			title: "&d草莓？&7[Strawberries?]&f"
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["55BE706474A6DB29"]
+			description: [
+				"&e此标签页献给那些在速度、生存能力或独特问题解决方面展示出非凡技能的玩家.此标签页会随每个主要版本发布或错误修复更新而更新."
+				""
+				""
+				"&b第0阶段黄金速通记录:"
+				"&eummmpasta - &d133小时55分12秒&r"
+				""
+				"&c第0阶段以上的硬核玩家:"
+				"&eummmpasta &d[第0阶段]"
+				""
+				"&a游戏破坏者:"
+				""
+				""
+				"&2特别感谢:&r"
+				""
+				"&eummmpasta&r - 提交了大量GitHub错误报告 <3"
+				""
+				""
+				"&7[This tab is dedicated to players who showcase exceptional skill in speed, survivability, or unique problem solving. This tab is updated along side any major version releases or bug fix updates.]&f"
+				""
+				""
+				"&7[Tier 0 Golden Speedrun Record:]&f"
+				"&7[ummmpasta - 133 hr 55 m 12 s]&f"
+				""
+				"&7[Hardcore players beyond Tier 0:]&f"
+				"&7[ummmpasta [Tier 0]]&f"
+				""
+				"&7[Game breakers:]&f"
+				""
+				""
+				"&7[Special Thanks to:]&f"
+				""
+				"&7[ummmpasta - Making a huge amount of github bug reports <3]&f"
+			]
+			icon: "nyagibits_bytes:golden_tier_zero_strawberry"
+			id: "37D731BB4473E8B8"
+			rewards: [
+				{
+					id: "088D93CDD28FAB5E"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "<3&7[<3]&f"
+			tasks: [
+				{
+					id: "26DD74BF61BFBAC0"
+					title: "特殊成就"
+					type: "checkmark"
+				}
+			]
+			title: "特殊成就&7[Special Achivements]&f"
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			description: [
+				"你好!&b感谢&r你查看Compression."
+				""
+				"正如你所注意到的,第1阶段中有很多很多&c未完成&r的任务,以及以下任务&c为空&r."
+				"{@pagebreak}"
+				"Compression是一个&e非常长期的项目&r,类似于GTNH.这意味着开发周期纯粹是\"每个更新添加更多内容\",永远如此."
+				""
+				"尽管看起来完成的不多,但第0阶段之后的任务密度非常高,每个任务都能轻松提供&a几百小时&r的游戏内容."
+				"{@pagebreak}"
+				"任何未实现的任务都包含一个&3类似此任务的图标&r以保持一致性."
+				""
+				"如果你选择留下来等待未来的更新,欢迎!如果没有,我很高兴你选择查看我的项目&c<3&r."
+				""
+				""
+				"&7[Hello! Thank you for checking out Compression.]&f"
+				""
+				"&7[As you may notice there are many many uncompleted quests in Tier 1 along with the following quests being empty.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Compression is a very long-term project similar to GTNH. Meaning the development cycle is purely a \"more gets added per update\" forever and ever.]&f"
+				""
+				"&7[Despite so little looking done, the task density past Tier 0 is very high per quest and can comfortably supply a few hundred hours of gameplay.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Any un-implemented quests contain an icon similar to this quest for consistency sake.]&f"
+				""
+				"&7[If you do choose to stay for future updates, welcome! And if not, I am happy you chose to check out my project <3.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "4D9290E8CC180193"
+			rewards: [
+				{
+					id: "21C030BEEA1B7BD2"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "永远劳作&7[Forever Toiling]&f"
+			tasks: [
+				{
+					id: "6FFF2993EEE8ECB8"
+					title: "&a任务&f像星星一样密集"
+					type: "checkmark"
+				}
+			]
+			title: "未完成的整合包？&7[Unfinished Pack?]&f"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["049B4B94A7313B6C"]
+			description: [
+				"本任务书有&b几个主要类别&r."
+				""
+				"一旦你导航到每个标签页并&a确认已阅读简介&r,主任务线将开放."
+				""
+				""
+				"&7[This questbook has several major catagories.]&f"
+				""
+				"&7[The main questline will open up once you navigate to each tab and confirm you have read the blurbs.]&f"
+			]
+			icon: "minecraft:compass"
+			id: "30E3379C21C76154"
+			rewards: [
+				{
+					id: "0B0A0348D36D3937"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "东西在哪里&7[Where things are]&f"
+			tasks: [
+				{
+					id: "31217720D190185D"
+					title: "这边!前进!"
+					type: "checkmark"
+				}
+			]
+			title: "&b任务书导航&7[Questbook Navigation]&f"
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["05D0BEF6458AB8D9"]
+			description: [
+				"&k&4t&r&c&k&4t&r&c &k&4t&r&c  &k&4t&r&c&k&4t&r&c&k&4t&r&c &k&4t&r&c  &k&4t&r&c &l&c前进&r &k&4t&r&c&k&4t&r&c &k&4t&r&c &k&4t&r&c&k&4t&r&c&k&4t&r&c"
+				""
+				"&k&4t&r&c&k&4t&r&c  &k&4t&r&c&k&4t&r&c&k&4t&r&c&k&4t&r&c&k&4t&r&c &l&c逃离此地&r &k&4t&r&c&k&4t&r&c &k&4t&r&c&k&4t&r&c&k&4t&r&c &k&4t&r&c&k&4t&r&c &k&4t&r&c"
+				""
+				"&k&4t&r&c  &l&c完成你开始的事&r &k&4t&r&c&k&4t&r&c&k&4t&r&c&k&4t&r&c&k&4t&r&c &k&4t&r&c&k&4t&r&c"
+				""
+				""
+				"&7[tt t  ttt t  t lStep Forward tt t ttt]&f"
+				""
+				"&7[tt  ttttt lEscape This Place tt ttt tt t]&f"
+				""
+				"&7[t  lFinish What You Started ttttt tt]&f"
+			]
+			icon: "botania:black_hole_talisman"
+			id: "789566071704E521"
+			rewards: [
+				{
+					id: "297582DCBB96095D"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			size: 2.0d
+			subtitle: "54 68 69 73 20 42 6F 6F 6B 20 49 73 20 41 20 4C 69 65 20 50 4C 45 41 53 45 20 48 45 2D 20&7[54 68 69 73 20 42 6F 6F 6B 20 49 73 20 41 20 4C 69 65 20 50 4C 45 41 53 45 20 48 45 2D 20]&f"
+			tasks: [
+				{
+					id: "20EA979DD62AE0DA"
+					title: "通向虚无之路"
+					type: "checkmark"
+				}
+			]
+			title: "&l&c欢迎来到Compression&7[lWelcome To Compression]&f"
+			x: 4.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["30E3379C21C76154"]
+			description: [
+				"&b自动化 \\ 你&r 标签页涵盖了各种小工具和小玩意儿,有助于你的工厂建设."
+				""
+				"此外,&6熟练度&r标签页提供了一个用浆果兑换你作为黄金玩家炫耀权利的地方.更多信息请见&d草莓？&r任务."
+			]
+			icon: "thermal:ruby_gear"
+			id: "1D2BED04E13B73F3"
+			rewards: [
+				{
+					id: "1FAEC2358EE8A681"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			size: 2.0d
+			subtitle: "&a寄生巢穴&f必须成长"
+			tasks: [
+				{
+					id: "5C7896E145C3EBFD"
+					title: "自动化 \\ 你"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["30E3379C21C76154"]
+			description: [
+				"&a化学 \\ 你&r 存在是为了帮助处理复杂的配方路径."
+				""
+				"它将在&b第1级&r中的某个任务解锁后才会&c解锁&r."
+				""
+				"&7这段简介是为了让你知道它的存在.当你到达该任务时会收到提醒."
+			]
+			icon: "nyagibits_bytes:sample_oleum"
+			id: "6F1DEFD73164F177"
+			rewards: [
+				{
+					id: "64E1C9E32F860737"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			size: 2.0d
+			subtitle: "*对你进行氟化*"
+			tasks: [
+				{
+					id: "51E30EDC6E15A94D"
+					title: "化学 \\ 你"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2C473A2432696109"]
+			description: [
+				"合成配方遵循&l&b规模化生产&r."
+				""
+				"规模化生产&7(通常)&r是通过现有设施可以随你&a成长&r的方式进行的,随着时间的推移进行一些调整."
+				"{@pagebreak}"
+				"更多的规模树将会存在,并在完成后续的规模树任务后解锁."
+				""
+				""
+				"&7[Crafting recipes are treated to lscaled production.]&f"
+				""
+				"&7[Scaled production is (usually) done in a way where existing setups can grow with you with some adjustments over time.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[More scale trees will exist and will be opened up after going through the subsequent scale tree quests.]&f"
+			]
+			icon: "ae2:item_storage_cell_1k"
+			id: "01E0198651D2A78F"
+			rewards: [
+				{
+					id: "653FF39F72DFC82A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "不含TREE(3)&7[TREE(3) not included]&f"
+			tasks: [
+				{
+					id: "4030D7837907ABFB"
+					title: "解锁缩放树I"
+					type: "checkmark"
+				}
+			]
+			title: "规模树&7[Scale Trees]&f"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2C473A2432696109"]
+			description: [
+				"&a农作物&r、&e动物&r和&c&a敌对性生物&f&r都是可扩展的."
+				""
+				"大多数直到&b第4阶段&r才会获得大幅提升,但该标签页仍会提供&e有用的信息&r,说明需要哪些产品以及有哪些前期选项."
+				""
+				""
+				"&7[Crops, Animals, and Hostile Mobs are all scaleable.]&f"
+				""
+				"&7[Most won't recieve large boosts until Tier 4 but, the tab will still offer useful information on what products are needed and what earlier-game options are available.]&f"
+			]
+			icon: "botania:grass_seeds"
+			id: "2CCCB9817A8651E3"
+			rewards: [
+				{
+					id: "31A08348A2E4D639"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "有用但方式截然不同&7[Useful but in very different ways]&f"
+			tasks: [
+				{
+					id: "67652942EFC7E8D7"
+					title: "解锁有机物缩放"
+					type: "checkmark"
+				}
+			]
+			title: "生长之物&7[Things that grow]&f"
+			x: 5.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1D2BED04E13B73F3"]
+			description: [
+				"任何优秀的工程师都需要一系列工具,以便在需要它们的那一刻积极忘记它们在哪里."
+				""
+				"&b工业工具&r标签页展示了许多将有助于你进步的小工具."
+				""
+				""
+				"&7[Any good engineer needs their assortment of tools to actively lose track of the exact moment they are needed.]&f"
+				""
+				"&7[The Tools of Industry tab showcases many gadgets that will aid in your progress.]&f"
+			]
+			icon: "thermal:wrench"
+			id: "365E56328068F481"
+			rewards: [
+				{
+					id: "191E62BCAC86E679"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "又丢了10毫米扳手&7[Lost the 10mm again]&f"
+			tasks: [
+				{
+					id: "4406B892AEFBDD56"
+					title: "解锁工业工具"
+					type: "checkmark"
+				}
+			]
+			title: "工作中的扳手&7[The Spanner in The Works]&f"
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"1D2BED04E13B73F3"
+				"5ADA3C4D97A9FA53"
+				"5F964897DC3F3EF8"
+				"0049E87A6B59FE5A"
+				"6E7A4B55A9475E35"
+				"7C2306F0A64DE040"
+			]
+			description: [
+				"&o&l等等等等!&r &e重要事项请阅读!&r"
+				""
+				"&7要解锁&n这个&7任务,你必须进入所有其他标签页并点击勾选,确认你知道所有东西的位置.&7"
+				""
+				"这个整合包是一个&l &c极高难度&n&d专家包&r,&7除非你是经验丰富的玩家&r,否则很可能会感到极其不知所措&r."
+				""
+				"同样,对于经验丰富的玩家来说,&n过于详细的任务线&r会相当烦人."
+				""
+				"&n&l&b所以!解决方案!&r"
+				"{@pagebreak}"
+				"点击这个勾选 &n↑ 上方 ↑&r 将&a授予访问权限&r到一条&b高度教程化的任务线&r,其中包含大量关于如何进展的细节,并将教你关于如何打造一个&d良好健壮工厂&r的&e设计理念&r."
+				""
+				"称之为&n&e任何自动化新手理想的指南&r."
+				""
+				"{@pagebreak}"
+				"如果这种保姆式的任务线&e不适合你的速度&r,只需勾选&e教程-教程第0阶段&r中的第一个任务,领取你的&a浆果&r,然后返回此处&a解锁&f &c&l路径至虚无&r,以获得故意模糊的进度树."
+				""
+				""
+				"&7[lWait Wait Wait! Important to read!]&f"
+				""
+				"&7[To unlock this quest you must go into all other tabs and click the checkmarks to confirm you know where everything is.]&f"
+				""
+				"&7[This pack is al very high difficulty Expert Pack which, unless you are a seasoned player, is likely to be extremely overwhelming.]&f"
+				""
+				"&7[In that same breath an overly detailed questline to an experienced player would get rather irritating.]&f"
+				""
+				"&7[lSo! The Solution!]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Clicking this checkmark ↑ above ↑ will grant access to a heavily tutorialized questline that goes into a large amount of detail about how to progress and will teach you about design philosophy around what makes for a good robust factory.]&f"
+				""
+				"&7[Call it an ideal guide for anyone new to heavy automation.]&f"
+				""
+				"&7[{@pagebreak}]&f"
+				"&7[If this hand-holdy type of questline isn't your speed, simply checkmark the first quest in Tutorial-Tutorial Tier 0, claim your berry, and return here to unlock lPath To Null for the intendedly-vauge progression tree.]&f"
+			]
+			icon: "quark:mangrove_bookshelf"
+			id: "147F646960AE4EBE"
+			rewards: [
+				{
+					id: "45A23EF17FEDE070"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			size: 2.0d
+			subtitle: "继续之前请先阅读!&7[Before you continue please read!]&f"
+			tasks: [
+				{
+					id: "399D64A263A084C6"
+					title: "教程-教程"
+					type: "checkmark"
+				}
+			]
+			title: "将任务书作为指南&7[The Questbook As A Guide]&f"
+			x: 2.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["365E56328068F481"]
+			description: [
+				"在&e压缩&r领域,基地往往会迅速膨胀到非常庞大."
+				""
+				"建造过程可能繁琐,建造巨型结构更是如此."
+				""
+				"在&b&a寄生巢穴&f Must Grow&r标签页中,你会看到许多可用选项,助你不断扩张工业版图."
+				""
+				""
+				"&7[Bases in Compression tend to get very big very quickly.]&f"
+				""
+				"&7[Building can be tedious. Building huge structures even more so.]&f"
+				""
+				"&7[In the The Factory Must Grow tab, you will see many options available to you in your ever expanding sprawl of industry.]&f"
+			]
+			icon: "createdeco:long_red_bricks"
+			id: "06742EB86FD93B67"
+			rewards: [
+				{
+					id: "74550C8D11978716"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "若你建起可爱的工业摩天楼,那便不再是草坪基地&7[It's not a lawn base if you make cute industrial skyscrapers]&f"
+			tasks: [
+				{
+					id: "6E1E18588A196B56"
+					title: "解锁&a寄生巢穴&f必须成长"
+					type: "checkmark"
+				}
+			]
+			title: "集中建造混沌&7[Concentrated Construction Chaos]&f"
+			x: 4.0d
+			y: -8.0d
+		}
+	]
+	subtitle: ["读我!"]
+	title: "&f欢迎来到Compression!"
+}

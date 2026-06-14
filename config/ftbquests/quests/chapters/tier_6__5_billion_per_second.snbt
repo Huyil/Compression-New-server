@@ -1,0 +1,278 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_6__5_billion_per_second"
+	group: "6B3B606AC87356A0"
+	icon: "pneumaticcraft:transistor"
+	id: "1C3C118BF0B564FB"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2AFF7F1DA6E52A24"]
+			description: [
+				"你好!如果你看到这个,说明你来早了!这个整合包还是&eWIP&r(开发中)!&a任务&f这里提供的是对开发目标的快速概览"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			hide_until_deps_complete: true
+			icon: "pneumaticcraft:transistor"
+			id: "3141035C996CF5B0"
+			tasks: [
+				{
+					id: "5B9385CB35D145B7"
+					title: "每个7纳米"
+					type: "checkmark"
+				}
+			]
+			title: "7纳米思考金属&7[7nm Thinking Metal]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3141035C996CF5B0"]
+			description: [
+				"第6级将几乎完全专注于&e一个&r生产链"
+				""
+				"&b7nm架构的CPU/GPU/内存硅晶圆&r"
+				""
+				"将有巨大的机器、众多的机器、以及毫不夸张需要&e数百个周期才能完成&r的加工步骤"
+				""
+				"目标是在游戏限制内尽可能贴近&a现实工艺&r"
+				""
+				"是时候建造一座城市大小的洁净室了 :fire:"
+				""
+				""
+				"&7[Tier 6 will focus almost exclusively on one production chain]&f"
+				""
+				"&7[The 7nm architecture cpu/gpu/ram silicon wafer]&f"
+				""
+				"&7[There will be massive machines, many machines, processing steps that unironically take hundreds of cycles to finish]&f"
+				""
+				"&7[The goal is to follow real-life processes as close as is possible within the limitations of the game]&f"
+				""
+				"&7[Time to build a city sized cleanroom :fire:]&f"
+			]
+			icon: "industrialhellscape:retro_computer"
+			id: "5BCCEDAC43C85FE3"
+			tasks: [
+				{
+					id: "42AB7F619D723046"
+					type: "checkmark"
+				}
+			]
+			title: "台湾模拟器&7[Taiwan Simulator]&f"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BCCEDAC43C85FE3"]
+			description: [
+				"&d紫外光刻&r步骤中使用的&b掩模&r极其重要,它们决定了你芯片的好坏"
+				""
+				"想法是让你&a设计掩模&r,方法是在地面上规划出一个方形区域并铺设&c红石&r."
+				""
+				"然后&a红石&f将根据掩模所针对的任务,测试其&a\"速度\"&r."
+				""
+				"其性能将决定&e掩模的质量&r,进而决定该制作步骤的&e生产效率&r"
+				""
+				""
+				"&7[Masks used in the Ultraviolet Lithography steps are extremely important as they determine how good your chips are]&f"
+				""
+				"&7[The idea is to let you design a mask by plotting out a square on the ground and building out redstone. ]&f"
+				""
+				"&7[The redstone will then be tested for \"speed\" at whatever task the mask is being made for.]&f"
+				""
+				"&7[However it performs will determine the quality of the mask, which determines how productive that step in the crafting chain will be]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "35305DC2A70419C6"
+			tasks: [
+				{
+					id: "7F969CEB98EE62C3"
+					type: "checkmark"
+				}
+			]
+			title: "掩模生产&7[Mask Production]&f"
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5BCCEDAC43C85FE3"
+				"6977B81B0209DB97"
+				"02157688F83852C6"
+			]
+			description: [
+				"你可能已经注意到了整合包里&a\"制作所有东西\"&r的部分,然后又看到了&c大量不同的建筑方块&r,开始担心起来"
+				""
+				"别怕,我们有个计划让这一切&e不那么糟糕&r"
+				""
+				"将涉及&n两种新机器&r:"
+				""
+				"&b&n小型通用叮当工厂&r&r\\n"
+				""
+				"这个工厂会被喂入一系列&e库存物品&r,然后随机生产一个被视为装饰/建筑的物品(代价高昂)"
+				""
+				"一开始这将&c又慢又浪费&r"
+				""
+				"然后产出物将被送入第二台机器:"
+				""
+				"&b&nBGPT-9000（方块GPT:tm:）&r"
+				""
+				"这台机器会消耗大量能量来消耗装饰方块,并产生优化相关数据,这些数据与其他科学结合后将产生优化卡,从而提高通用工厂的效率"
+				""
+				"你可以将这些机器互相连接,在消耗掉&c整个国家的能源产量&r和&c几十亿个物品&r后,它将变得\"足够好\"以供使用"
+				""
+				""
+				"&7[Now you may of seen the \"make everything\" part of the pack and then seen the massive variation in building blocks and gotten worried]&f"
+				""
+				"&7[Fear not for there is a plan to make this not awful]&f"
+				""
+				"&7[There will be two new machines involved in this:]&f"
+				""
+				"&7[Small Scale Universal Clanking Factory\\n]&f"
+				"&7[This factory will be fed a series of stock-items where it will then randomly produce an item considered decorative/building (at a massive cost)]&f"
+				""
+				"&7[Initially this will be slow and wasteful]&f"
+				""
+				"&7[The resulting output will then be fed into a second machine:]&f"
+				""
+				"&7[BGPT-9000 (Block GPT:tm:)]&f"
+				""
+				"&7[This machine at great energetic cost will consume decorative blocks and produce optimization related data which when recombined with other science will produce optimization cards that will boost the efficiency of the universal factory]&f"
+				""
+				"&7[You can plug these machines into each other and after chewing through the energy production of a whole country and a few billion items, it will be \"good enough\" to use]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "51C3E42CFDA923A6"
+			tasks: [
+				{
+					id: "5F2C0AA859694A00"
+					type: "checkmark"
+				}
+			]
+			title: "AI辅助气候变化&7[AI Assisted Climate Change]&f"
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"5BCCEDAC43C85FE3"
+				"35305DC2A70419C6"
+			]
+			description: [
+				"计算机技术及其他超材料的进步依赖于各种金属的等离子体气相沉积.这是生产尖端计算机产品所必需的."
+				""
+				"这项研究也将为下一级奠定基础."
+				""
+				""
+				"&7[Advances in computer technology and other meta-materials relies on plasma vapor deposition of various metals. This is needed to produce cutting edge computer products.]&f"
+				""
+				"&7[This research will also be foundational for the next Tier.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "6977B81B0209DB97"
+			tasks: [
+				{
+					id: "236C2B6D11A4C34D"
+					type: "checkmark"
+				}
+			]
+			title: "等离子体物理学&7[Plasma Physics]&f"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51C3E42CFDA923A6"]
+			description: [
+				"到这个阶段村民基本没什么用了,但提供了一些值得思考的怪事."
+				""
+				"他们是能够形成社会的存在，其灵魂被&c[已删节]&r缝合在一起。"
+				""
+				"他们在宏观尺度上的行为必须在某种程度上反映&c[已删节]&r的行为。"
+				""
+				"为了窥探更高层次的思想，我们必须模拟由低等思想形成的社会。"
+				""
+				""
+				"&7[Villagers are mostly useless by this point in the pack but offer some oddities to consider.]&f"
+				""
+				"&7[They are beings that can form societies with their very souls stiched together by the [REDACTED]]&f"
+				""
+				"&7[Their behavior at a macroscopic scale must in some way reflect the behaviors of [REDACTED]]&f"
+				""
+				"&7[In order to peer into the higher minds we must simulate the societies formed by the lower minds.]&f"
+			]
+			icon: "minecraft:villager_spawn_egg"
+			id: "3EE8C6F8CFE02BD1"
+			tasks: [
+				{
+					id: "23AC3D3FA8D147F1"
+					type: "checkmark"
+				}
+			]
+			title: "莱社会&7[Le' Society]&f"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["51C3E42CFDA923A6"]
+			description: [
+				"除了模拟社会之外，模拟涌现复杂性本身的概念，也能揭示由&c[已删节]&r编织的现实本质的运作方式"
+				""
+				""
+				"&7[In addition to simulating societies, simulating the very concept of emergent complexity grants insights into the underlying ticking of reality woven together by [REDACTED]]&f"
+			]
+			icon: "botania:dandelifeon"
+			id: "7104FAC47450788A"
+			tasks: [
+				{
+					id: "3C808C8E3F38EACE"
+					type: "checkmark"
+				}
+			]
+			title: "莱涌现复杂性&7[Le' Emergent Complexity]&f"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["35305DC2A70419C6"]
+			description: [
+				"生产优质计算机芯片的过程之一就是&n持续监控&r."
+				""
+				"&a电子显微镜&f将在&a第4级&r解锁,但在这一尺度上质量不够好."
+				""
+				"&d原子力显微镜&r将成为这个自修正链的一部分."
+				""
+				"显微镜将进行一个&n小游戏&r,功能与&a第3级&r的穿孔卡计算机类似."
+				""
+				"扫描硅晶圆时,输出将表示为一个&n16 x 16 网格&r,以一对&d十六进制数&r的形式输出.你将得到几个脉冲,指向网格中需要\"清洁\"的不同部分.你的工作是将这些信号应用到清洁机上,以清洁晶圆."
+				""
+				""
+				"&7[Part of the process of producing good computer chips is constant monitoring.]&f"
+				""
+				"&7[Electron microscopes will be unlocked in Tier 4 but do not offer the best quality at this scale.]&f"
+				""
+				"&7[Atomic force microscopes will be part of this self-correcting chain.]&f"
+				""
+				"&7[The microscope will engage in a mini-game and function similarly to the punch card computer from Tier 3]&f"
+				""
+				"&7[When scanning a silicon wafer the output will represent a 16 x 16 grid output as a pair of hexadecimals. You will get a few pulses pointing to different parts of that grid that need \"cleaning\". Your job will be to apply those signals to a cleaning machine in order to clean the wafer.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "02157688F83852C6"
+			tasks: [
+				{
+					id: "5DBC51D8083737A6"
+					type: "checkmark"
+				}
+			]
+			title: "原子力显微镜&7[Atomic Force Microscopy]&f"
+			x: -4.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["金铁与砂石造就的思维"]
+	title: " &6阶段 6&b - 每秒五十亿"
+}

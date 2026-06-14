@@ -1,0 +1,17 @@
+{
+  "type": "botania:petal_apothecary",
+  "ingredients": [
+    {
+      "item": "botania:light_relay"
+    },
+    {
+      "item": "create:powered_toggle_latch"
+    }
+  ],
+  "output": {
+    "item": "botania:toggle_light_relay"
+  },
+  "reagent": {
+    "tag": "botania:seed_apothecary_reagent"
+  }
+}

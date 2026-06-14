@@ -1,0 +1,10 @@
+9 possible world presets found:
+- "hexlands:hexlands_overworld_only"
+- "minecraft:amplified"
+- "minecraft:single_biome_surface"
+- "minecraft:large_biomes"
+- "minecraft:normal"
+- "hexlands:hexlands"
+- "gardenofglass:gardenofglass"
+- "minecraft:debug_all_block_states"
+- "minecraft:flat"

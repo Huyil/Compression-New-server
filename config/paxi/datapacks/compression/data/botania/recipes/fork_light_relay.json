@@ -1,0 +1,17 @@
+{
+  "type": "botania:petal_apothecary",
+  "ingredients": [
+    {
+      "item": "botania:light_relay"
+    },
+    {
+      "item": "spelunkery:tuning_fork"
+    }
+  ],
+  "output": {
+    "item": "botania:fork_light_relay"
+  },
+  "reagent": {
+    "tag": "botania:seed_apothecary_reagent"
+  }
+}

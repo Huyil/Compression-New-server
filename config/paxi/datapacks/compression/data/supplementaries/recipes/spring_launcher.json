@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"chemlib:iron_plate"},
+      "B": {"item":"minecraft:piston"},
+      "C": {"item":"create:piston_extension_pole"},
+      "D": {"item":"create:weighted_ejector"}
+    },
+    "pattern": [
+      "ABA",
+      "ACA",
+      "ADA"
+    ],
+    "result": {
+      "count": 8,
+      "item": "supplementaries:spring_launcher"
+    }
+  }

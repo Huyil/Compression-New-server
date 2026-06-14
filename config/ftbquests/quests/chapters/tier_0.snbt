@@ -1,0 +1,1950 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "tier_0"
+	group: "6B3B606AC87356A0"
+	icon: "ae2:controller"
+	id: "5777DC61D20EFD38"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"38759235CBA030FE"
+				"202FD86BCA12CFCD"
+				"4BF754A57EA40429"
+			]
+			description: [
+				"基地的核心,频道已开启哦"
+				""
+				""
+				"&7[The core of your base, channels are on btw]&f"
+			]
+			icon: "ae2:controller"
+			id: "7063B8BCE64899C9"
+			rewards: [
+				{
+					id: "27F8B37C1D21CFE9"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [
+				{
+					id: "73D3F42F0A83A1BD"
+					item: "nyagibits_bytes:ae2_schematic"
+					type: "item"
+				}
+			]
+			title: "&b&d应用能源2&f&7[Applied Energistics 2]&f"
+			x: 0.5d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"7E8C5DB4A0CC311A"
+				"7E87A032289F7370"
+			]
+			description: [
+				"土砖似乎可以作为叠叠乐砖块使用."
+				""
+				""
+				"&7[Soil bricks seem to work as jenga brick blocks]&f"
+			]
+			id: "38759235CBA030FE"
+			rewards: [
+				{
+					id: "07EDF5B0F6941D08"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "实用工程在此,我爱土方工程.&7[Practical Engineering here, I love soil engineering]&f"
+			tasks: [
+				{
+					id: "680935FD9B9368B6"
+					item: "nyagibits_bytes:lab_notebook_with_crude_compression_data"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"7E8C5DB4A0CC311A"
+				"770C7DBC0FB627B2"
+			]
+			description: [
+				"编者注:&c\"调整部署器的力度,它老是把桶弄坏\""
+				""
+				""
+				"&7[Editors Note: \"Adjust the strength of the deployers, it keeps breaking buckets\"]&f"
+			]
+			id: "4BF754A57EA40429"
+			rewards: [
+				{
+					id: "25DFD6B32F2BC3BD"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "这本书的页面被盐水浸透了,你到底干了什么？&7[The pages of this book are soaked in salt water what did you do]&f"
+			tasks: [
+				{
+					id: "22C6F852C1E84DB7"
+					item: "nyagibits_bytes:lab_notebook_with_crude_statics_data"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"7E8C5DB4A0CC311A"
+				"3BA93909A397863E"
+			]
+			description: [
+				"&c\"粉末闻起来像硫磺,尝起来一样糟糕\""
+				""
+				""
+				"&7[\"The powder smells like sulfur and tastes just as bad\"]&f"
+			]
+			id: "202FD86BCA12CFCD"
+			rewards: [
+				{
+					id: "15E9D789349605B3"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "实验室后面的孩子们正在吃一块钠金属砖.&7[The kids at the back of the lab eating a brick of sodium metal]&f"
+			tasks: [
+				{
+					id: "7114FCE4AAC04A38"
+					item: "nyagibits_bytes:lab_notebook_with_crude_entropy_data"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["7E87A032289F7370"]
+			description: [
+				"啊,又像小学一样了,别忘了你的目录."
+				""
+				""
+				"&7[Ah it's just like elementary school again, don't forget your table of contents]&f"
+			]
+			id: "7E8C5DB4A0CC311A"
+			rewards: [
+				{
+					id: "6AB205FF2E507C1A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "没有笔记的科学几乎毫无用处.&7[Science with no notes is next to useless]&f"
+			tasks: [
+				{
+					id: "4EC93F877CAE313F"
+					item: "nyagibits_bytes:lab_notebook"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["710B939C28B99198"]
+			description: [
+				"部署器好像不知怎么把该死的桶弄坏了,&c至少我拿到了数据."
+				""
+				""
+				"&7[The deployer seems to of broken the damn bucket somehow, at least I got the data]&f"
+			]
+			id: "770C7DBC0FB627B2"
+			rewards: [
+				{
+					id: "01A0C5ED9014FD50"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&zTSZ!全坏了.&7[zzzzTSZ! All borked now]&f"
+			tasks: [
+				{
+					id: "66C2CB353BA9ACCC"
+					item: "nyagibits_bytes:used_crude_statics_test"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4E4521C606190636"]
+			description: [
+				"啊哈!一块地面石板!.. &c我不确定该记下什么数据,但做这个很有趣."
+				""
+				""
+				"&7[Ahah! A slab of ground!.. I'm not sure what data to write down but that was fun to do]&f"
+			]
+			id: "7E87A032289F7370"
+			rewards: [
+				{
+					id: "394C8BF5F92CA84A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "310F49926462E83A"
+					item: "nyagibits_bytes:used_crude_compression_test"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6A7830EE46C1F225"]
+			description: [
+				"还在滋滋作响……"
+				""
+				""
+				"&7[It's still sizzling...]&f"
+			]
+			id: "3BA93909A397863E"
+			rewards: [
+				{
+					id: "43DD351B65339034"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "碳和癌症的风味调调.&7[Flavor notes of carbon and cancer]&f"
+			tasks: [
+				{
+					id: "3A699AF3CFA2955B"
+					item: "nyagibits_bytes:used_crude_entropy_test"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["64859B912D563011"]
+			dependency_requirement: "one_completed"
+			description: [
+				"盐水、金属条和一团易燃的羊毛,完美地捕捉火花."
+				""
+				""
+				"&7[Salty water, strips of metal, and a flammable ball of wool, perfect to catch a spark]&f"
+			]
+			id: "710B939C28B99198"
+			rewards: [
+				{
+					id: "5102F05F0D69DF88"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "这比\"巴格达电池\"好,因为这东西真的能发电,而不是一个该死的柠檬水容器.&7[This is better than a \"baghdad battery\" due to the fact that this actually makes power and is not a fucking lemonaid container]&f"
+			tasks: [
+				{
+					id: "7E4B69762581F9B4"
+					item: "nyagibits_bytes:crude_statics_test"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["64859B912D563011"]
+			description: [
+				"一盒泥土,好好捏一捏."
+				""
+				""
+				"&7[A box of dirt, give it a good smush]&f"
+			]
+			id: "4E4521C606190636"
+			rewards: [
+				{
+					id: "574BAE8A8DF0AA61"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "也许可以卖给一个有钱的咖啡爱好者,并称之为\"加压器\".&7[Could probably sell this to a rich coffee entusiast and call it \"Le Pressorator\" ]&f"
+			tasks: [
+				{
+					id: "0608D8688CC38117"
+					item: "nyagibits_bytes:crude_compression_test"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["64859B912D563011"]
+			description: [
+				"一袋非常辣的粉末."
+				""
+				""
+				"&7[A pouch of very spicy powder]&f"
+			]
+			id: "6A7830EE46C1F225"
+			rewards: [
+				{
+					id: "62572B738C7116F1"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "危险口袋™&7[Danger Pocket :tm:]&f"
+			tasks: [
+				{
+					id: "6C6DDC90E9425DE7"
+					item: "nyagibits_bytes:crude_entropy_test"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["030A8303B3827284"]
+			description: [
+				"&c科学现在可以开始了,因为我能记笔记了."
+				""
+				""
+				"&7[The science can now begin as I can now take notes]&f"
+			]
+			id: "64859B912D563011"
+			rewards: [
+				{
+					id: "31B4410DCB1E6082"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "*咔嗒* *咔嗒* *咔嗒* *咔嗒* *咔嗒*&7[*click* *click* *click* *click* *click*]&f"
+			tasks: [
+				{
+					id: "3067DA7A478B50D3"
+					item: "nyagibits_bytes:pen"
+					type: "item"
+				}
+			]
+			title: "总得有个写东西的家伙&7[Need something to write with after all]&f"
+			x: 0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"0301CFDBE4EBB36A"
+				"4BF754A57EA40429"
+				"202FD86BCA12CFCD"
+			]
+			description: [
+				"记住,\"化学的意义不在于野蛮,化学的意义在于扮演上帝\" ——爆炸与火焰"
+				""
+				""
+				"&7[Remember, \"The point of chemistry is not to be barbaric, the point of chemistry is to play god\" -Explosions and Fire]&f"
+			]
+			icon: "alchemistry:dissolver"
+			id: "177A2060FFFA6932"
+			rewards: [
+				{
+					id: "7E984378E8EC771A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0FEBD122FD9B951B"
+					item: "nyagibits_bytes:alchemistry_schematic"
+					type: "item"
+				}
+			]
+			title: "&b炼金化学&7[Alchemistry]&f"
+			x: -2.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"202FD86BCA12CFCD"
+				"5B2FAF848FE69A9D"
+			]
+			description: [
+				"蓝色液体……其实等等,听起来像毒品,算了."
+				""
+				""
+				"&7[Liquid blue.... actually wait that sounds like a drug nvm]&f"
+			]
+			icon: "botania:fabulous_pool"
+			id: "6C86D86CCAEED256"
+			rewards: [
+				{
+					id: "13C8CD13D0758230"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "43A5700C5C057104"
+					item: "nyagibits_bytes:botania_schematic"
+					type: "item"
+				}
+			]
+			title: "&b&d植物魔法&f&7[Botania]&f"
+			x: 3.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"3877192A0CE7A58C"
+				"5CF731C7D9CE3BE0"
+			]
+			description: [
+				"那些叮叮当当的大机器,我们不需要干净的空气,我们需要钢铁!"
+				""
+				""
+				"&7[The big clink clank machines, we don't need clean air we need STEEL]&f"
+			]
+			icon: {
+				Count: 1
+				id: "immersiveengineering:hammer"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5FD4E5F7C28806E5"
+			rewards: [
+				{
+					id: "52FB43C1098A00CB"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3FF9DBDF1744B82B"
+					item: "nyagibits_bytes:immersive_engineering_schematic"
+					type: "item"
+				}
+			]
+			title: "&b&d沉浸工程&f&7[Immersive Engineering]&f"
+			x: 0.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["3E9A1FE5841F94D1"]
+			description: [
+				"西红柿是酸性的,卷心菜作为pH指示剂很垃圾,记下了."
+				""
+				""
+				"&7[Tomatoes are acidic and cabbages are trash at being a pH indicator, noted..]&f"
+			]
+			id: "0301CFDBE4EBB36A"
+			rewards: [
+				{
+					id: "1B407DAFAD2A90C3"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "C-,勉强及格.&7[C- barely passing]&f"
+			tasks: [
+				{
+					id: "6C3D8044493769EB"
+					item: "nyagibits_bytes:lab_notebook_with_crude_acidics_data"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["45CE62BA434CAC71"]
+			description: [
+				"&e我仍然不确定这是不是一个魔法模组,需要更多测试."
+				""
+				""
+				"&7[I'm still unsure if this is a magic mod or not, more testing needed]&f"
+			]
+			id: "5B2FAF848FE69A9D"
+			rewards: [
+				{
+					id: "50937DA8A6361B06"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "科技科技科技,魔法不存在.&7[Tech tech techity tech, magic isn't real]&f"
+			tasks: [
+				{
+					id: "61F191633AB8A8C2"
+					item: "nyagibits_bytes:lab_notebook_with_crude_natural_arcana_data"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["73BBDB52CEA06B8A"]
+			description: [
+				"我不确定你是怎么把试管架弄坏的,但我们得到了数据."
+				""
+				""
+				"&7[I'm not sure how you managed to break the tube rack but we got our data]&f"
+			]
+			id: "3E9A1FE5841F94D1"
+			rewards: [
+				{
+					id: "022BCAC5AAAC2647"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "这就是为什么我们不能拥有好东西.&7[This is why we can't have nice things]&f"
+			tasks: [
+				{
+					id: "6B309CF1857924B4"
+					item: "nyagibits_bytes:used_crude_acidics_test"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["63572758F873D9AA"]
+			description: [
+				"哇,它怎么……变成了一棵樱桃盆景？"
+				""
+				""
+				"&7[Wah how did.. it turn into a cherry bonsai]&f"
+			]
+			id: "45CE62BA434CAC71"
+			rewards: [
+				{
+					id: "6FDAC6BE79ABB742"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "对,还是科技,没有魔法,继续走.&7[Yup still tech, no magic here, move along]&f"
+			tasks: [
+				{
+					id: "68B61C717506A742"
+					item: "nyagibits_bytes:used_crude_natural_arcana_test"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["64859B912D563011"]
+			description: [
+				"榨汁后的西红柿和卷心菜浆,是碱性pH测试的天然来源."
+				""
+				""
+				"&7[The juiced up pulp of tomatoes and cabbages, natural sources of basic pH testing]&f"
+			]
+			id: "73BBDB52CEA06B8A"
+			rewards: [
+				{
+					id: "5B92BF825E3843BC"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "请假装这些矩形是试管.&7[Please pretend the rectangles are test tubes]&f"
+			tasks: [
+				{
+					id: "4EE4E9AF8B396599"
+					item: "nyagibits_bytes:crude_acidics_test"
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["64859B912D563011"]
+			description: [
+				"一袋自然材料和一些混合土壤,问题仍然是这个模组是魔法还是科技……"
+				""
+				"&b附注:活根 &e(物品)&b 来自活根 &a(方块)&b - &e查看纯银莲花的配方."
+				""
+				""
+				"&7[A pouch of nature stuff and some mixed soil, question remains if this mod is magic or tech..]&f"
+				""
+				"&7[Side note: Living root (item) comes from Living root (block) - Check pure daisy recipes]&f"
+			]
+			id: "63572758F873D9AA"
+			rewards: [
+				{
+					id: "161EA3C333F661CB"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "我发誓这仍然是科技模组.&7[This is still a tech mod I swear]&f"
+			tasks: [
+				{
+					id: "0AD51114A4A1EEBC"
+					item: "nyagibits_bytes:crude_natural_arcana_test"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0301CFDBE4EBB36A"]
+			description: [
+				"没错!由于\"合成万物\"的机制,未来的科学自然需要建立在先前科学的基础之上."
+				""
+				"别担心,科学也会受到&b配方缩放&r的影响."
+				""
+				""
+				"&7[Thats right! Due to the gimmick of \"craft everything\" it only makes sense for future science]&f"
+				"&7[to require the ground breaking work of previous science.]&f"
+				""
+				"&7[Don't worry as science will also be subject to recipe scaling]&f"
+			]
+			icon: "minecraft:writable_book"
+			id: "6AB5F63B5AD1C84D"
+			rewards: [
+				{
+					id: "76042B8ECDC35100"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "科学让科学更科学.&7[Science makes more science more betterer]&f"
+			tasks: [
+				{
+					id: "56A23577265585D6"
+					title: "科学中的科学？!"
+					type: "checkmark"
+				}
+			]
+			x: -3.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["6AB5F63B5AD1C84D"]
+			description: [
+				"一种有趣的复合材料,应该对它进行多种条件下的测试,以记录其特性."
+				""
+				""
+				"&7[An interesting composite material, should subject it to many conditions to document its properties]&f"
+			]
+			id: "3C40482F07310467"
+			rewards: [
+				{
+					id: "085F616DCE8E3354"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "我们的新材料真贵!把它砸碎吧!&7[Our new expensive material! Lets smash it apart!]&f"
+			tasks: [
+				{
+					id: "6A23A2FB33C5C8B8"
+					item: "nyagibits_bytes:crude_material_properties_test"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["3C40482F07310467"]
+			description: [
+				"嗯,材料不能用了,但&c至少我现在知道它的极限了."
+				""
+				""
+				"&7[Well the material isnt useable anymore but at least I know the limits of it now]&f"
+			]
+			id: "63CBF0ED263FF6F9"
+			rewards: [
+				{
+					id: "7E7B92C2BE74D517"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "77C1D7997CA954FE"
+					item: "nyagibits_bytes:used_crude_material_properties_test"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["63CBF0ED263FF6F9"]
+			description: [
+				"&c\"可能在更复杂的情况下有用\""
+				""
+				""
+				"&7[\"Probably useful in more intensive situations\"]&f"
+			]
+			id: "3877192A0CE7A58C"
+			rewards: [
+				{
+					id: "2DA05D015022F14C"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "039327DE4563B7ED"
+					item: "nyagibits_bytes:lab_notebook_with_crude_material_properties_data"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5B2FAF848FE69A9D"]
+			description: [
+				"炼金化学、&d植物魔法&f和&d沉浸工程&f从一开始就交织在一起."
+				""
+				"&b你需要三者全部才能做任何事."
+				""
+				""
+				"&7[Alchemistry, Botania, and Immersive Engineering are all interwoven right out of the gate]&f"
+				""
+				"&7[You need all 3 to do anything]&f"
+			]
+			icon: "thermal:enderium_gear"
+			id: "31869F0FD4F46592"
+			rewards: [
+				{
+					id: "2C56388DFB8DD12C"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "59E8C43FACF77D82"
+					title: "前方大规模自动化"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["31869F0FD4F46592"]
+			description: [
+				"1) &e是的,我加入这些是为了对称&r"
+				""
+				"2) 这是警告:每一级提升都需要上一级材料的16倍!"
+				""
+				"不过先别哭,因为&b数字攀升&r和&b矿脉线&r会显示整合包中原始输入和矿石处理的配方缩放."
+				""
+				""
+				"&7[1) Yes I did add these in for the sake of symmetry]&f"
+				""
+				"&7[2) This is your warning that each tier increase will demand the previous tier 16 times over!]&f"
+				""
+				"&7[Dont start crying yet tho, as the Number go up and Ore-Line exist to show the]&f"
+				"&7[recipe scaling in the pack for raw inputs and ore processing]&f"
+			]
+			icon: "megacells:bulk_cell_component"
+			id: "070987945CDE95A7"
+			rewards: [
+				{
+					id: "285DE098DC57D038"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2EBAA7808107BB83"
+					title: "每级规模×16"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["070987945CDE95A7"]
+			description: [
+				"哦,对了,你在花瓣药水台和其他随机事物上做的所有\"手动\"操作？&a返回&f并尽可能自动化它们.你需要有&b所有东西&r的自动供应."
+				""
+				""
+				"&7[Oh yeah also all those \"manual\" things you did with the petal apothecary and other random things? Go back and automate those if possible. You will need to have an automatic supply of everything]&f"
+			]
+			icon: "create:mechanical_crafter"
+			id: "0EFAB63A5ECC5F0C"
+			rewards: [
+				{
+					id: "335E7ADA2F64745B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3D5F8D5E0713C3EA"
+					title: "像生命依赖于它那样去自动化"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["0EFAB63A5ECC5F0C"]
+			description: [
+				"下一级才是整合包真正开始的地方."
+				""
+				""
+				"&7[Next tier will be where the pack truly begins]&f"
+			]
+			icon: "botania:cosmetic_thinking_hand"
+			id: "5CF731C7D9CE3BE0"
+			rewards: [
+				{
+					id: "3A84775FEF45BD2C"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5AD584B8ABF15397"
+					title: "教程结束了,祝你好运"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"4296F49981434BC7"
+				"741704A82A2C1227"
+			]
+			description: [
+				"创造科学链起点的最后一步,强大的笔."
+				""
+				"&b还可以放置方块并使用给予它的工具,去把&e纯银莲花&b自动化了吧？&b给它&e剪刀&b还能让你最终自动化收获&d藤蔓&b."
+				""
+				"&b小贴士:你可以使用&e埃索漏斗时钟&b来定时收集,或者使用&e观察者&b构建一个探测器."
+				""
+				""
+				"&7[The final step in creating the start of the science chain, the mighty Pen]&f"
+				""
+				"&7[Can also place blocks and use tools given to it, go get that pure daisy automated yeah? Giving it shears will also enable you to finally harvest Vines automagically]&f"
+				""
+				"&7[As a tip you can time the collection using an Etho Hopper Clock, or build a detector using observers]&f"
+			]
+			id: "030A8303B3827284"
+			rewards: [
+				{
+					id: "5C9D75DA7C0D6AAC"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 3.0d
+			subtitle: "也能把你揍得半死.&7[Can also beat the hell out of you]&f"
+			tasks: [
+				{
+					id: "0799D4950F270121"
+					item: "create:deployer"
+					type: "item"
+				}
+			]
+			title: "&b看我多厉害!*指*&7[Look what I can do! *Points*]&f"
+			x: 0.5006802721088732d
+			y: 4.592006802721102d
+		}
+		{
+			dependencies: ["741704A82A2C1227"]
+			description: [
+				"你需要很多这个,所以&e我让你一次获得8个,享受吧!"
+				""
+				""
+				"&7[You need a lot of these, so I made it so you get 8 at once, enjoy!]&f"
+			]
+			id: "4296F49981434BC7"
+			rewards: [
+				{
+					id: "15544E12A4553151"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "个人觉得合成板就够了,但随你.&7[Personally I think the crafty crate is enough but you do you]&f"
+			tasks: [
+				{
+					id: "350AE5130ED396EB"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+			]
+			title: "如果我们把合成做大一点呢？&7[What if we made crafting but bigger]&f"
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"13F74400CE10E339"
+				"4B89973C8D23D164"
+				"1BD36FA92BAF1CAC"
+				"4CBFDFBD1A71E6B4"
+				"4FFC0930D0539B28"
+				"02903DDEA28657F2"
+			]
+			description: [
+				"一个装有各种好东西的盒子,用于更复杂的机器."
+				""
+				""
+				"&7[A box with all sorts of goodies for more complex machinery]&f"
+			]
+			id: "733F9A8147398E52"
+			rewards: [
+				{
+					id: "3AB02D9157DD4EA2"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "希望这能开始展示这个整合包是怎么运作的.&7[Hopefully this starts to show how this pack works]&f"
+			tasks: [
+				{
+					id: "3B92DA48D0E31A80"
+					item: "nyagibits_bytes:pile_of_crude_mechanical_parts"
+					type: "item"
+				}
+			]
+			title: "所有零碎小件&7[All the bits and bobs]&f"
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"733F9A8147398E52"
+				"02903DDEA28657F2"
+			]
+			description: [
+				"恭喜!已经完成将近一半了."
+				""
+				"&b另外别忘了检查用途,有些物品使用这种外壳会有更高的产量."
+				""
+				""
+				"&7[Congrats! Almost half way through]&f"
+				""
+				"&7[Also don't forget to check uses, some items get a boosted yield if using this casing]&f"
+			]
+			id: "741704A82A2C1227"
+			rewards: [
+				{
+					id: "11E31005AE0FE5D1"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "欢迎来到教程章节的后半部分 ;)&7[Welcome to the second half of the tutorial chapter ;)]&f"
+			tasks: [
+				{
+					id: "507536FB62D0B659"
+					item: "create:brass_casing"
+					type: "item"
+				}
+			]
+			title: "已经要升级了？!&7[Upgrading already?!]&f"
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4B89973C8D23D164"]
+			description: [
+				"别躲,我正想给你呢!"
+				""
+				"更多信息请查看&d自动化与你!&r &a--> &e工业工具."
+				""
+				""
+				"&7[Don't dodge it I was trying to give it to you!]&f"
+				""
+				"&7[More information under Automation And You! --> Tools Of Industry]&f"
+			]
+			id: "13F74400CE10E339"
+			rewards: [
+				{
+					id: "6E665DAC65C23F46"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "是不是每个整合包都开同样的玩笑？&7[Does every pack make this same joke?]&f"
+			tasks: [
+				{
+					id: "3A702304ACF5B85E"
+					item: "create:wrench"
+					type: "item"
+				}
+			]
+			title: "如果你能躲过一把扳手……&7[If You Can Dodge a Wrench...]&f"
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["02903DDEA28657F2"]
+			description: [
+				"&b关于机械动力 \"应力\" 的重要信息"
+				""
+				"&a水车、风车、手摇曲柄、蒸汽引擎等产生SU(应力单位)"
+				""
+				"&a机器以SU为动力源.速度越快,消耗越多."
+				"{@pagebreak}"
+				""
+				"如果你使用的SU超过了产生的量,你的系统会&c卡死&r,直到移除机器或&a提升SU输入&r(增加更多产生器或连接更强的SU源)."
+				""
+				""
+				"&7[Important information on create \"power\"]&f"
+				""
+				"&7[Things like water wheels, wind turbines, hand cranks, and steam engines, make SU (Stress Units)]&f"
+				""
+				"&7[Machines use SU as their power source. The faster they are the more they consume]&f"
+				"&7[{@pagebreak}]&f"
+				""
+				"&7[If you use more SU than you are making, your system will lock up until machines are removed or your SU input is upgraded by adding more of it, or connecting more powerful SU sources]&f"
+			]
+			id: "4B89973C8D23D164"
+			rewards: [
+				{
+					id: "2C35C83E04678DBF"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "我被聊天频道强迫取了这个标题,非常抱歉.&7[I was forced by chat to give it this title I'm very sorry]&f"
+			tasks: [
+				{
+					id: "586D1940C06DB3D1"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "603C3AE2CDB0E304"
+					item: "create:water_wheel"
+					type: "item"
+				}
+			]
+			title: "敲你的脑瓜子&7[Bonking your Concussy]&f"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"02903DDEA28657F2"
+				"4B89973C8D23D164"
+			]
+			description: [
+				"通常用于无序合成,但也有一些必须使用的场合."
+				""
+				""
+				"&7[Usually used for shapeless crafting, but has some required use cases]&f"
+			]
+			icon: "create:mechanical_mixer"
+			id: "1BD36FA92BAF1CAC"
+			rewards: [
+				{
+					id: "6F1A7B711642CBC2"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "搅拌至硬性发泡.&7[Whisk till stiff peaks are seen]&f"
+			tasks: [
+				{
+					id: "18B77AE1A2345941"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "2CAF1332F667B3F4"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			title: "用力搅拌&7[WHISK VIGOROUSLY]&f"
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"0AC123B7AB13C51E"
+				"1F07598A05563B29"
+				"5CFD9FE2895407B0"
+				"4B89973C8D23D164"
+			]
+			description: [
+				"扔点燃料进去,它喜欢在工作时打盹."
+				""
+				"&b我听说它也喜欢鸡蛋."
+				""
+				""
+				"&7[Chuck some fuel into it, it loves to take naps while working]&f"
+				""
+				"&7[I heard it also like eggs]&f"
+			]
+			id: "4CBFDFBD1A71E6B4"
+			rewards: [
+				{
+					id: "1355FF5BDE4B75AC"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "别让它们成立工会.&7[Don't let them unionize]&f"
+			tasks: [
+				{
+					id: "6BD9889E1AD6919F"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "一个非常愤怒的盒子&7[A Very Angry Box]&f"
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"02903DDEA28657F2"
+				"4B89973C8D23D164"
+			]
+			description: [
+				"许多机械玩具,开始建造你的工厂吧!"
+				""
+				"&b下一页列出了早期自动化的预期用途简介."
+				""
+				"{@pagebreak}"
+				"&a钻头 - &f让那个&d圆石&f生成器运转起来!"
+				""
+				"{image:compression:textures/quests/drill_example.png width:137 height:77 align:center}"
+				"{@pagebreak}"
+				"&a磨盘 - &f所有那些被动产生的圆石？把它碾成&d沙砾&f和&d燧石&f."
+				""
+				"{image:compression:textures/quests/millstone_example.png width:137 height:77 align:center}"
+				"{@pagebreak}"
+				"&a收割机 - &d小麦、卷心菜、番茄、麻&f和&d海带&f都是需要大量储备的重要物资."
+				""
+				"{image:compression:textures/quests/harvester_example.png width:137 height:77 align:center}"
+				"{@pagebreak}"
+				"&a锯 - &f大量的树木农场,提供所有需要的&d木材&f.也可在生产线中进一步加工成&d木板&f."
+				""
+				"{image:compression:textures/quests/saw_example.png width:137 height:77 align:center}"
+				"{@pagebreak}"
+				"&a风扇 - &f风扇可以完全替代&e熔炉、烟熏炉&f和&e&a爆裂熔炉&f&f.让&d平滑石头、玻璃&f和&d&a干海带&f&f进入生产线."
+				""
+				"{image:compression:textures/quests/fan_example.png width:137 height:77 align:center}"
+			]
+			id: "0601DBB1C7FD9207"
+			rewards: [
+				{
+					id: "754E41B97AE3BF6C"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "现在就做!做一大堆!快干!"
+			tasks: [
+				{
+					id: "5A23586E0983FB27"
+					item: "create:mechanical_drill"
+					type: "item"
+				}
+				{
+					id: "78E23AC9CA48FBA1"
+					item: "create:millstone"
+					type: "item"
+				}
+				{
+					id: "14E40C2279534A6C"
+					item: "create:mechanical_harvester"
+					type: "item"
+				}
+				{
+					id: "18A6CFBBDCED7A01"
+					item: "create:mechanical_saw"
+					type: "item"
+				}
+				{
+					id: "60C5BBA3B8F278D2"
+					item: "create:encased_fan"
+					type: "item"
+				}
+			]
+			title: "昂贵但必要"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"12356B8E644A1A52"
+				"4D339608203DD4F6"
+			]
+			description: [
+				"你的第一个外壳."
+				""
+				""
+				"&7[Your very first casing]&f"
+			]
+			id: "02903DDEA28657F2"
+			rewards: [
+				{
+					id: "6E6725E456AB4C26"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "完成一个!还有几万亿个要搞.&7[One down! Several trillion to go]&f"
+			tasks: [
+				{
+					id: "72F82A610908D973"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+			]
+			title: "机械乐趣&7[Mechanical Fun]&f"
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4D339608203DD4F6"]
+			description: [
+				"&c真是一团糟……这里还有其他维度的生物群系.可能有用."
+				""
+				"{image:compression:textures/quests/nether_fortress.png width:144 height:76 align:center}"
+			]
+			icon: "minecraft:blaze_spawn_egg"
+			id: "0AC123B7AB13C51E"
+			rewards: [
+				{
+					id: "46D6199E664BEB69"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "不要碰蜂箱"
+			tasks: [
+				{
+					id: "5A690B875B57527B"
+					item: "minecraft:netherrack"
+					type: "item"
+				}
+			]
+			title: "烈焰堡垒"
+			x: -0.5714285714285836d
+			y: -3.810374149659843d
+		}
+		{
+			dependencies: ["4D339608203DD4F6"]
+			description: [
+				"嗯……TNT似乎被锁定在高级化学之后,&c我还能怎么炸开铁呢……"
+				""
+				""
+				"&7[Hmm TNT seems to be locked behind advanced chemistry, how else would I explode some iron...]&f"
+			]
+			icon: "minecraft:creeper_head"
+			id: "1F07598A05563B29"
+			rewards: [
+				{
+					id: "12D35C4CA5694117"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "真该打个盹想想这个问题.&7[Should really take a nap to think about this one]&f"
+			tasks: [
+				{
+					id: "35DBAAAABE58EAF2"
+					item: "pneumaticcraft:ingot_iron_compressed"
+					type: "item"
+				}
+			]
+			title: "爆炸谜题&7[An Explosive Puzzle]&f"
+			x: 1.5952380952380807d
+			y: -3.810374149659843d
+		}
+		{
+			dependencies: ["12356B8E644A1A52"]
+			description: [
+				"抚平那些凸起和肿块."
+				""
+				""
+				"&7[Smooth out those bumps and lumps]&f"
+			]
+			icon: {
+				Count: 1
+				id: "create:sand_paper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5CFD9FE2895407B0"
+			rewards: [
+				{
+					id: "0C6FAB2AFA5338DA"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "不能替代厕纸.&7[Not a suitable substitute for toilet paper]&f"
+			tasks: [
+				{
+					id: "5D1DFD46B11DA900"
+					item: "botania:polished_livingrock"
+					type: "item"
+				}
+				{
+					id: "0CF30DA7F331D8EE"
+					item: {
+						Count: 1
+						id: "create:sand_paper"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "润滑脂&7[Elbow Grease]&f"
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"5CFD9FE2895407B0"
+				"4D339608203DD4F6"
+			]
+			description: [
+				"许多机器的&a重要子组件&r."
+				""
+				"碎玻璃可以通过……你知道的,不,&e我&r想&c你&r自己解决这部分.&7求你了,思考五秒钟&r."
+				""
+				"不管怎样,配方中的&b石英&r可以用&a玫瑰石英&r替代.也许看看矿脉线会有所帮助."
+				""
+				""
+				"&7[An important sub-component to many machines.]&f"
+				""
+				"&7[Broken glass can be gotten by... you know what no I want you to figure out that part. Think about it for 5 seconds I beg.]&f"
+				""
+				"&7[Anyways the quartz in the recipe can be substituted for rose quartz. Maybe taking a look at the ore-line can help here.]&f"
+			]
+			id: "4FFC0930D0539B28"
+			rewards: [
+				{
+					id: "50E17FD284B3FE4C"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "别和太空独裁者搞混了.&7[Not to be confused for the space dictator]&f"
+			tasks: [
+				{
+					id: "20049AD89B7CCBE6"
+					item: "create:polished_rose_quartz"
+					type: "item"
+				}
+			]
+			title: "哦哦哦,闪亮亮的&7[OOOO Shiny]&f"
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["001D3CBD7E6EA142"]
+			description: [
+				"&l&n&cG&ea&er&ad&be&dn &co&ef &eG&al&ba&ds&cs&r已启用!"
+				""
+				"Shift + &a右击&f一个&a草方块&r可以获得小石子."
+				""
+				"&b你可以用&l手&r破坏活石&b."
+				""
+				""
+				"&7[lGarden of Glass is enabled! ]&f"
+				""
+				"&7[Shift right click a Grass Block to get pebbles]&f"
+				""
+				"&7[You can break living stone with your lhands btw]&f"
+			]
+			id: "12356B8E644A1A52"
+			rewards: [
+				{
+					id: "70A86D35F52BD83E"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&d夸克&f让发射器也能放置方块,仅供参考.&7[Quark lets dispensers place blocks just FWI]&f"
+			tasks: [
+				{
+					id: "40768696BABB2B65"
+					item: "botania:livingrock"
+					type: "item"
+				}
+				{
+					id: "3157671F87E36F63"
+					item: "botania:livingwood_log"
+					type: "item"
+				}
+			]
+			title: "活方块与你!&7[Living Blocks and You!]&f"
+			x: 0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5E7D0899ECE970A7"]
+			description: [
+				"&c我想知道有知觉的岩石被打破时是否会感到疼痛."
+				""
+				"&l&c------->&r &l&6重要 &l&c<------&r"
+				"{image:compression:textures/quests/tagged_petals.png width:178 height:108 align:center}"
+				"&l&c------->&r &l&6重要 &l&c<------&r"
+				""
+				"&a花瓣输入是&r &d&lForge标签的!&r"
+				"&b接受任何花瓣!&r"
+				"{@pagebreak}"
+				"The Pure Daisy has a ponder! Hold [w] on the item to see how it functions!"
+				""
+				"&aYou will know it is working when you see particles appear on the block."
+			]
+			icon: "botania:pure_daisy"
+			id: "001D3CBD7E6EA142"
+			rewards: [
+				{
+					id: "3566DF29F3FCFD6D"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "你会需要不少这些的"
+			tasks: [
+				{
+					id: "6B74476D0F789202"
+					item: "botania:pure_daisy"
+					type: "item"
+				}
+			]
+			title: "漂亮的花"
+			x: 0.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["12356B8E644A1A52"]
+			description: [
+				"万能工具!"
+				""
+				"&c注意:并非所有矿石巨砾的表层都能用这种工具开采,需要更&d有创意的&c解决方案."
+				""
+				""
+				"&7[The All In One Tool!]&f"
+				""
+				"&7[Note: Not all top layers of ore boulders can be mined with this tool, more creative solutions are required]&f"
+			]
+			id: "4D339608203DD4F6"
+			rewards: [
+				{
+					id: "4CF70BC70865FA48"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&a法术&f - 更少的物品栏杂乱&7[Magic Spell - Less Inventory Clutter]&f"
+			tasks: [
+				{
+					id: "4AD71BFFD5D74D37"
+					item: {
+						Count: 1
+						id: "aiotbotania:livingrock_aiot"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "镐锄、斧锄、……&7[The picaxlhoe, The axickvle, The...]&f"
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["789566071704E521"]
+			description: [
+				"一小池&b水&r,用于植物和各种泥浆."
+				""
+				""
+				"&7[A lil pool of water for plants and various sludges.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "botania:apothecary_forest"
+			id: "5E7D0899ECE970A7"
+			rewards: [
+				{
+					id: "71ACF730C613F9AF"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "这里有机械动力沉思功能!&7[There is a ponder here!]&f"
+			tasks: [
+				{
+					id: "4F4F280C54A38131"
+					item: "botania:apothecary_default"
+					type: "item"
+				}
+				{
+					id: "023CD1E46933C826"
+					item: {
+						Count: 1
+						id: "botania:water_bowl"
+						tag: {
+							Fluid: {
+								Amount: 1000
+								FluidName: "minecraft:water"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&d开端&7[The Start]&f"
+			x: 0.5051020408163183d
+			y: -9.1812925170068d
+		}
+		{
+			dependencies: ["5CFD9FE2895407B0"]
+			description: [
+				"剥去原木树皮的过程有些&c繁琐&r."
+				""
+				"无需担心,砧板自带&a自动化能力!&r"
+				"{@pagebreak}"
+				"1) &a砧板&f 接受&b漏斗输入&r."
+				""
+				"2) 带有&a斧或刀&r的发射器在接收到&c红石脉冲&r后会执行合成."
+				""
+				"3) 砧板会将物品&e弹出&r到模型上&6手柄相反的一侧&r."
+				""
+				"{@pagebreak}"
+				"{image:compression:textures/quests/cutting_board_example.png width:154 height:81 align:center}"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:paper"
+			id: "223785685664F186"
+			subtitle: "高度机械化剥树皮"
+			tasks: [
+				{
+					id: "2D5269787B03265A"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+				{
+					id: "4DF7BAD966F654D5"
+					item: "minecraft:dispenser"
+					type: "item"
+				}
+				{
+					id: "7E8EEAE6D769A2B6"
+					item: "minecraft:hopper"
+					type: "item"
+				}
+			]
+			title: "自动化树皮"
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["001D3CBD7E6EA142"]
+			description: [
+				"安山岩主要作为团块或纹路沿&a悬崖面&r生成."
+				""
+				"闪长岩是一个&b可行的替代品&r,因为它可以合成安山岩."
+				""
+				""
+				"&7[Andesite is primarily found as clumps or striations along cliff faces.]&f"
+				""
+				"&7[Diorite is a functional alternative to find since it can be crafted into andesite. ]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:andesite"
+			id: "534BE39A40D1BF20"
+			subtitle: "你会需要\"大量\"的安山岩.&7[You will need andesite in \"yes\" amounts]&f"
+			tasks: [
+				{
+					id: "0A2C386DA61D454C"
+					title: "你有镐子对吧？"
+					type: "checkmark"
+				}
+			]
+			title: "获取安山岩&7[Sourcing Andesite]&f"
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["534BE39A40D1BF20"]
+			description: [
+				"在&e较老的服务器&r或&e运气不好的世界生成&r中,玩家可能会发现安山岩不足."
+				""
+				"通过&b纯银莲花&r的路线可以将圆石转化为凝灰岩,再将凝灰岩转化为安山岩."
+				""
+				"这个路线需要2分钟循环,并且&c故意很慢&r.但紧急情况下应该能行."
+				""
+				""
+				"&7[Players who find themselves in older servers or unlucky worlgen may find themselves short on andesite.]&f"
+				""
+				"&7[A route via the pure daisy can convert cobblestone into tuff and tuff into andesite.]&f"
+				""
+				"&7[This route takes 2 minutes to cycle and is intentionally slow. But, should work in a pinch.]&f"
+			]
+			id: "3C9D8868EA8D7418"
+			subtitle: "你肯定不会用这个路线来扩大安山岩产量,对吧？&7[Surely you won't use this route to scale andesite production right?,]&f"
+			tasks: [
+				{
+					id: "0F34C1A7D3C19F6C"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+			]
+			title: "防卡关&7[Anti-Softlocking]&f"
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["534BE39A40D1BF20"]
+			description: [
+				"闪长岩是安山岩生产的一个有趣的自动化目标,因为它只需要&e圆石&r和&e下界石英&r."
+				""
+				"下界石英本身来自&b清洗灵魂沙&r,灵魂沙来自&d骚扰沙子&r,沙子来自粉碎轮加工砾石."
+				""
+				"闪长岩自动化严格来说是&e&l黄铜外壳之后&r的,但仍然是一条有效的路线,因为它可能是&a最紧凑的方案&r."
+				""
+				""
+				"&7[Diorite is an interesting automation target for andesite production as it only requires cobblestone and nether quartz.]&f"
+				""
+				"&7[Nether quartz itself comes from washing soul sand, which comes from haunting sand, which comes from crush-wheeling gravel.]&f"
+				""
+				"&7[Diorite automation is strictly lpost-brass casing but is still a valid route as it may be the most compact option.]&f"
+			]
+			id: "1397452701492B90"
+			subtitle: "为了这个标题可费了不少劲.&7[Worked way too hard for the title on this one]&f"
+			tasks: [
+				{
+					id: "75F54D0F493945B0"
+					item: "minecraft:diorite"
+					type: "item"
+				}
+			]
+			title: "闪长岩或许是对的&7[Diorite Might Be Right]&f"
+			x: -5.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"534BE39A40D1BF20"
+				"02903DDEA28657F2"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"有了一个生产&c&l熔岩&r&r的农场&7(滴水石或烈焰蛋糕循环)&r,你可以转向更&e高效的&r安山岩生产."
+				""
+				"安山岩和闪长岩&n都&r可以通过&b压实盆&r路线获得增益,从而使任何一种设置都可以进行改造."
+				""
+				"&b压实盆路线&r也为这些岩石打开了缩放树,直至&e&lt第2级gt&r."
+				""
+				"&n&o强烈&r建议通过这种方式建立安山岩和/或闪长岩的生产."
+				""
+				""
+				"&7[With a farm pumping out llava (dripstone or blaze cake loop) you can move towards more efficient andesite production.]&f"
+				""
+				"&7[Andesite and Diorite both get boosted via the compacting basin route allowing for either setup to be retrofitted.]&f"
+				""
+				"&7[Compacting Basin route opens up the scaling tree as well for these rocks up till ltier 2.]&f"
+				""
+				"&7[It is highly recommended to set up production of andesite and/or diorite this way.]&f"
+			]
+			hide_dependency_lines: false
+			hide_until_deps_complete: true
+			id: "44B052B2D4300EB9"
+			subtitle: "为什么格陵兰岛不这么做来制造更多土地？&7[Why don't they just do this in Greenland to make more land?]&f"
+			tasks: [
+				{
+					id: "74650D1AD3FE7835"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+			]
+			title: "禁忌芝士&7[Forbidden Cheese]&f"
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4D339608203DD4F6"]
+			description: [
+				"用另一种石头而不是徒手敲石头是一种不错的改变,但仍然感觉慢得离谱.更糟的是,更好的基础材料要到&b魔力钢&r才能获得."
+				""
+				"好在通过一些锻造操作,&d福鲁伊克斯水晶(效率)&r和&e紫水晶碎片(精准采集)&r可以被锤打到工具上,以引入基础附魔."
+				""
+				""
+				"&7[Chipping away at stone with a different flavor of stone instead of your hands is a nice change of pace but it still feels awfully slow. What's worse is a better base material isn't available till manasteel.]&f"
+				""
+				"&7[Thankfully with some smithing action, fluix crystals (efficiency) , and amethyst crystals (silk touch) can be hammered on to introduce basic enchantments to tools.]&f"
+			]
+			icon: "minecraft:smithing_table"
+			id: "6FFF5504814248DF"
+			rewards: [
+				{
+					id: "5558647A03B64FD0"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "你的附魔权限已被转移到&d第3级&7[Your enchanting privileges have been relocated to Tier 3]&f"
+			tasks: [
+				{
+					id: "03113AC048025192"
+					item: "minecraft:smithing_table"
+					type: "item"
+				}
+				{
+					id: "37F18F4AD8B5FA48"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+				{
+					id: "0B4566C387B842C8"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+			]
+			title: "工具升级？&7[Tool Upgrades?]&f"
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"223785685664F186"
+				"6FFF5504814248DF"
+			]
+			description: [
+				"只需&d效率&r达到2级,&a藤蔓&r就能瞬间采集."
+				""
+				"这个提升在早期自动方法可用之前很不错,并且当&b锤砧&r可以自动化应用效率后,也会延续到自动化设置中."
+				""
+				""
+				"&7[With just 2 levels of Efficiency on shears, vines become insta-mineable.]&f"
+				""
+				"&7[This boost is nice early game before automated methods become available and carries over to automated setups once the helve hammer can automate the efficiency application.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "minecraft:shears"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7090C69438B15D57"
+			subtitle: "咔嚓咔嚓&7[Snip Snip]&f"
+			tasks: [
+				{
+					id: "38C07F8FEB29455A"
+					item: {
+						Count: 1
+						id: "minecraft:shears"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "65E5F27901411F9D"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+			]
+			title: "更锋利的剪&7[Sharper Shearin']&f"
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4B89973C8D23D164"]
+			description: [
+				"应力单位产生已经被&l大幅&r修改!"
+				""
+				"&c旧&r值 vs &b新&r值:"
+				""
+				"&l&a水车&f&r"
+				"&c32&r → &b&n512&r"
+				""
+				"&l大型&a水车&f&r"
+				"&c512&r → &b&n8,192&r"
+				""
+				"&l风车 &7(最大)&r"
+				"&c8,192&r → &b&n131,072&r"
+				""
+				"&l&a蒸汽引擎&f&r"
+				"&c4,096&r → &b&n约400万&r"
+				"{@pagebreak}"
+				"顺便提一下,在第1级中期,基地的SU使用量达到&e约100万&r是很常见的.所以这并不像看起来那么过火."
+				""
+				""
+				"&7[Stress unit generation has been lheavily modified!]&f"
+				""
+				"&7[Old VS New Values:]&f"
+				""
+				"&7[lWater Wheel]&f"
+				"&7[32 → 512]&f"
+				""
+				"&7[lLarge Water Wheel]&f"
+				"&7[512 → 8,192]&f"
+				""
+				"&7[lWindmill (Max)]&f"
+				"&7[8,192 → 131,072]&f"
+				""
+				"&7[lSteam Engine]&f"
+				"&7[4,096 → ~4 Million]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[As a side note. It is fairly common for bases by mid Tier 1 to approach ~1 Million SU usage so. This isn't as overkill as it may seem.]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "create:stressometer"
+			id: "4EDD33A856D22A56"
+			subtitle: "多少SU？!&7[HOW MUCH SU?!]&f"
+			tasks: [
+				{
+					id: "659F585E4336A606"
+					title: "减少水车泛滥!耶!"
+					type: "checkmark"
+				}
+			]
+			title: "重制的SU数值&7[Reworked SU Values]&f"
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4D339608203DD4F6"]
+			description: [
+				"作为重生点的那个巨大地表疤痕&a可不是摆设&r!"
+				""
+				"陨石坑中有许多&b前期好物&r,能极大加速你的工业发展!"
+				"{@pagebreak}"
+				"可使用&d&a活石全能工具&f&r开采:"
+				""
+				"{image:compression:textures/quests/crater_2.png width:180 height:45 align:center}"
+				"{image:compression:textures/quests/crater_3.png width:185 height:45 align:center}"
+				"{image:compression:textures/quests/crater_5.png width:185 height:45 align:center}"
+				"{image:compression:textures/quests/crater_1.png width:185 height:45 align:center}"
+				"{@pagebreak}"
+				"可使用&d机械动力钻头&r开采:"
+				""
+				"{image:compression:textures/quests/crater_4.png width:185 height:45 align:center}"
+				"{image:compression:textures/quests/crater_6.png width:145 height:45 align:center}"
+				"{image:compression:textures/quests/crater_7.png width:185 height:45 align:center}"
+			]
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:carbometallic_rock"
+			id: "191DD5E5CD3EB804"
+			subtitle: "来自上方的 \"礼物\""
+			tasks: [
+				{
+					id: "229502501CF2A97A"
+					title: "速通!"
+					type: "checkmark"
+				}
+			]
+			title: "丰厚的惩罚"
+			x: -1.0d
+			y: -6.5d
+		}
+	]
+	subtitle: ["教程"]
+	title: " &6阶段 0&b - 上手入门"
+}

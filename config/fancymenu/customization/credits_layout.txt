@@ -1,0 +1,215 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = credits
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1754655499079
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:2488aba6-62d0-4967-b613-9d0c86ebdbec-1754655492670] = [groups:][instances:]
+}
+
+customization {
+  action = setscale
+  scale = 2.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 2560
+  baseheight = 1440
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/blackbackground.png
+  slide = false
+  repeat_texture = true
+  parallax = false
+  parallax_intensity = 0.02
+  invert_parallax = false
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = true
+  render_scroll_list_header_shadow = true
+  render_scroll_list_footer_shadow = true
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = false
+  repeat_scroll_list_footer_texture = false
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+layout_action_executable_blocks {
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/compressionlogo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  image_tint = #FFFFFF
+  element_type = image
+  instance_identifier = 67af8d9d-bd1d-42de-b945-332d0716698a-1724308739243
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  sticky_anchor = false
+  anchor_point = top-centered
+  advanced_width = 512
+  advanced_height = 128
+  x = -257
+  y = 32
+  width = 50
+  height = 50
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = be8907a4-b836-48c5-ba14-ec3ff1450718-1724308739243
+  [loading_requirement_container_meta:be8907a4-b836-48c5-ba14-ec3ff1450718-1724308739243] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+}
+
+element {
+  interactable = true
+  source = ^^^%n%# 鸣谢%n%%n%### **自定义音乐**%n%%n%*默认模式：*%n%%n%[感谢你给予如此之多](https://modestbydefault.bandcamp.com/track/--238)%n%[你在明亮光芒中躲藏何处](https://modestbydefault.bandcamp.com/track/--239)%n%[安详逝去的辉煌体验](https://modestbydefault.bandcamp.com/track/--240)%n%[天堂存在且满是无助之人](https://modestbydefault.bandcamp.com/track/--243)%n%[上帝之眼如同我母亲的眼睛](https://modestbydefault.bandcamp.com/track/--247)%n%%n%根据以下许可协议授权：%n%[https://creativecommons.org/licenses/by/3.0/](https://creativecommons.org/licenses/by/3.0/)%n%%n%*硅发射器：*%n%%n%[衰败](https://freemusicarchive.org/music/Silicon_Transmitter/decay/decay/)%n%[压缩](https://freemusicarchive.org/music/Silicon_Transmitter/decay/compress/)%n%[毁灭](https://freemusicarchive.org/music/Silicon_Transmitter/decay/ruin/)%n%[遗物 #2](https://freemusicarchive.org/music/Silicon_Transmitter/relics/relic-2/)%n%[遗物 #4（版本1）](https://freemusicarchive.org/music/Silicon_Transmitter/relics/relic-4-version-1/)%n%[遗物 #4（版本2）](https://freemusicarchive.org/music/Silicon_Transmitter/relics/relic-4-version-2/)%n%[遗物 #6](https://freemusicarchive.org/music/Silicon_Transmitter/relics/relic-6/)%n%[遗物 #9](https://freemusicarchive.org/music/Silicon_Transmitter/relics/relic-9/)%n%[遗物 #12](https://freemusicarchive.org/music/Silicon_Transmitter/relics/relic-12/)%n%[遗物 #16](https://freemusicarchive.org/music/Silicon_Transmitter/relics/relic-16/)%n%[预兆](https://freemusicarchive.org/music/Silicon_Transmitter/decay/portent/)%n%[九头蛇](https://freemusicarchive.org/music/Silicon_Transmitter/mobius/hydra/)%n%[莫比乌斯](https://freemusicarchive.org/music/Silicon_Transmitter/mobius/mobius/)%n%[金字塔](https://freemusicarchive.org/music/Silicon_Transmitter/Sector/Pyramid/)%n%%n%根据以下许可协议授权：%n%[https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/)%n%%n%*谢尔盖·切列米西诺夫：*%n%%n%[变形记](https://freemusicarchive.org/music/Sergey_Cheremisinov/metamorphoses/metamorphoses/)%n%[最后的月亮，最后的星辰](https://freemusicarchive.org/music/Sergey_Cheremisinov/metamorphoses/last-moon-last-stars/)%n%[正念选择](https://freemusicarchive.org/music/Sergey_Cheremisinov/metamorphoses/mindful-choice/)%n%[成为人类](https://freemusicarchive.org/music/Sergey_Cheremisinov/gateway/to-be-a-human/)%n%%n%根据以下许可协议授权：%n%[https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)%n%%n%*Bing卫星：*%n%%n%[纯真](https://bingsatellites.bandcamp.com/track/innocence-ambient-world-version)%n%[和风](https://bingsatellites.bandcamp.com/track/gentle-winds-ambient-world-version)%n%[西方](https://bingsatellites.bandcamp.com/track/west-ambient-world-version)%n%[潘多拉之盒](https://bingsatellites.bandcamp.com/track/pandoras-box-ambient-world-version)%n%[时空连续体中的漩涡](https://bingsatellites.bandcamp.com/track/eddies-in-the-space-time-continuum-ambient-world-version)%n%[蓝色日出](https://bingsatellites.bandcamp.com/track/blue-sunrise-ambient-world-version)%n%[浩瀚宇宙黑暗中孤独的微粒](https://bingsatellites.bandcamp.com/track/a-lonely-speck-in-the-great-enveloping-cosmic-dark-edit)%n%%n%根据以下许可协议授权：%n%[https://creativecommons.org/licenses/by-nc-sa/3.0/](https://creativecommons.org/licenses/by-nc-sa/3.0/)%n%[https://creativecommons.org/licenses/by-nc-nd/3.0/](https://creativecommons.org/licenses/by-nc-nd/3.0/)%n%%n%### **自定义音效**%n%%n%UI_Sound_Submit_1 由 joseegn 制作 -- [https://freesound.org/s/756269/](https://freesound.org/s/756269/) -- 许可协议：署名 4.0%n%%n%UI_Sound_Return_1 由 joseegn 制作 -- [https://freesound.org/s/756267/](https://freesound.org/s/756267/) -- 许可协议：署名 4.0%n%%n%### **开发团队**%n%%n%**首席开发者**%n%%n%Nyagi%n%%n%**自定义模组开发者**%n%%n%Killerq%n%Barza%n%Roxxane%n%%n%**辅助开发者**%n%%n%JJFIREBLAST101%n%Flooter%n%%n%**助理开发者**%n%%n%Metamourtyline%n%Robusttadpole66%n%Ozymandias%n%SoulRacer85%n%%n%**语言协助**%n%%n%Dannymike - 西班牙语%n%Tralomine - 法语%n%Asp - 葡萄牙语%n%Lily - 德语%n%%n%**主菜单**%n%%n%Ozymandias%n%%n%**特别鸣谢**%n%%n%来自 LPS 团队的 Chorb%n%早期访问测试者，感谢他们发现了所有奇怪的漏洞%n%^^^
+
+  source_mode = direct
+  shadow = true
+  scale = 1.2
+  base_color = #FFFFFFFF
+  text_border = 2
+  line_spacing = 2
+  enable_scrolling = true
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  code_block_single_color = #737373FF
+  code_block_multi_color = #565656FF
+  headline_line_color = #A9A9A9FF
+  separation_line_color = #A9A9A9FF
+  hyperlink_color = #0771FCFF
+  quote_color = #818181FF
+  quote_indent = 8.0
+  quote_italic = false
+  bullet_list_dot_color = #A9A9A9FF
+  bullet_list_indent = 8.0
+  bullet_list_spacing = 3.0
+  parse_markdown = true
+  element_type = text_v2
+  instance_identifier = 458905ef-d1dd-483c-96b5-8b5cd883b17b-1724308831688
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 2560
+  auto_sizing_base_screen_height = 1378
+  sticky_anchor = false
+  anchor_point = element
+  anchor_point_element = 67af8d9d-bd1d-42de-b945-332d0716698a-1724308739243
+  x = 82
+  y = 124
+  width = 350
+  height = 499
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 44e8f066-2cdf-4813-9e72-dbd000b3ecca-1724308831688
+  [loading_requirement_container_meta:44e8f066-2cdf-4813-9e72-dbd000b3ecca-1724308831688] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+}
+
+element {
+  button_element_executable_block_identifier = c7057897-7f5e-4a8f-9414-9c73c331576c-1724310817460
+  [executable_action_instance:87f0104b-8597-495d-b549-8ea496b2ecdb-1724310828132][action_type:closegui] = 
+  [executable_block:c7057897-7f5e-4a8f-9414-9c73c331576c-1724310817460][type:generic] = [executables:87f0104b-8597-495d-b549-8ea496b2ecdb-1724310828132;]
+  backgroundnormal = [source:local]/config/fancymenu/assets/transparent_picture.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/transparent_picture.png
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  label = 退出
+  navigatable = true
+  widget_active_state_requirement_container_identifier = 835e42c0-97f6-4c29-b777-8bd89a47eb62-1728954497638
+  [loading_requirement_container_meta:835e42c0-97f6-4c29-b777-8bd89a47eb62-1728954497638] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  element_type = custom_button
+  instance_identifier = 49674884-ea86-46a9-ae58-c68efb80db4f-1724310817460
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  sticky_anchor = false
+  anchor_point = element
+  anchor_point_element = 458905ef-d1dd-483c-96b5-8b5cd883b17b-1724308831688
+  x = 63
+  y = 529
+  width = 200
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 1d3f5763-306f-4566-b120-e1d55160cfc0-1724310817460
+  [loading_requirement_container_meta:1d3f5763-306f-4566-b120-e1d55160cfc0-1724310817460] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+}
+

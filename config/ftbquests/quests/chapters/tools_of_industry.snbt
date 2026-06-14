@@ -1,0 +1,1684 @@
+{
+	autofocus_id: "0049E87A6B59FE5A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tools_of_industry"
+	group: "1C682695BB4A0B06"
+	icon: "create:precision_mechanism"
+	id: "1130B5911F3BD6E9"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0049E87A6B59FE5A"]
+			description: [
+				"&e铜制 &a潜水靴子&f&r 是你的OSHA合规装备的一部分"
+				""
+				"这双时髦的靴子能让你在&e传送带&r上&a牢牢站稳&r"
+				""
+				"这双靴子还能让你&b沉到液体底部&r,但如果没有&d潜水头盔&r和&d背罐&r,这个功能对玩家来说更像是黑帮福利而非实质帮助"
+				""
+				""
+				"&7[Copper Diving Boots are part of your OSHA compliant gear]&f"
+				""
+				"&7[These snazzy boots are able to keep you firmly in place while standing on create belts]&f"
+				""
+				"&7[These boots also allow you to sink to the bottom of bodies of liquid, but without a diving helmet and back tank this feature is more of a mafia benefit than a player benefit]&f"
+			]
+			hide_until_deps_complete: true
+			id: "2169A5DFADF3C694"
+			rewards: [
+				{
+					id: "33CC723F2F3A4098"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7C3F5601A2CD4C0C"
+					item: {
+						Count: 1
+						id: "create:copper_diving_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "走你!装备掉落&7[Go Go Gadget Falling]&f"
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["50AB8E6C2E4F9E7B"]
+			description: [
+				"一顶&e铜制 &a潜水头盔&f&r!"
+				""
+				"配合&d背罐&r提供的压缩空气,这顶头盔可以&b在水下维持呼吸&r"
+				""
+				"一个满的背罐可维持最长&a15分钟&r的水下活动"
+				""
+				""
+				"&7[A Copper Diving Helmet!]&f"
+				""
+				"&7[With some pressurized air from a back tank this helmet can sustain breathing underwater]&f"
+				""
+				"&7[A full back tank can sustain up to 15 minutes of underwater activities]&f"
+			]
+			id: "733244871BA6D327"
+			rewards: [
+				{
+					id: "2A85CAE5F646DCD1"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7609FD0E2AD1B0C1"
+					item: {
+						Count: 1
+						id: "create:copper_diving_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "我在水底&7[I Am Unda Da Water]&f"
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2169A5DFADF3C694"]
+			description: [
+				"&e铜制背罐&r是一种胸甲槽位的可穿戴设备,为你提供&d空气&r"
+				""
+				"这些&d空气&r可用于&a潜水头盔的呼吸&r,或避免&c耐久损失&a(使用伸缩机械手时)"
+				""
+				"要给背罐充气,只需对罐体顶部施加&d旋转力&r.大量&7白色粒子&r喷出即表示罐已满"
+				""
+				""
+				"&7[The Copper Back Tank is a chestplate slot wearable that supplies you with air]&f"
+				""
+				"&7[This air is used to allow for diving helmet usage (breathing) or avoid durability loss on extendo grips]&f"
+				""
+				"&7[To fill the tank with air simply apply rotational force to the top portion of the tank. A large puff of white particles will signify that the tank is full]&f"
+			]
+			id: "50AB8E6C2E4F9E7B"
+			rewards: [
+				{
+					id: "75F58A7DD2CEF39F"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "362E94AACCCC240D"
+					item: {
+						Count: 1
+						id: "create:copper_backtank"
+						tag: {
+							Air: 900
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "可穿戴管道炸弹&7[Wearable Pipebomb]&f"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"50AB8E6C2E4F9E7B"
+				"4296F49981434BC7"
+			]
+			description: [
+				"&d史上最佳工具&r"
+				""
+				"将&e&a伸缩机械手&f&r放在&e副手&r中时,能大幅延长你的触及范围"
+				""
+				"正常使用伸缩机械手会&c消耗耐久&r,但通过&d背罐&r的&d压缩空气&r可以&a完全避免耐久损失&r"
+				""
+				""
+				"&7[The best tool ever]&f"
+				""
+				"&7[The Extendo Grip is able to dramatically extend your reach when placed in your offhand]&f"
+				""
+				"&7[Normally using the extendo grip costs durability, but with the use of pressurized air from a back tank this durability loss can be entirely mitigated]&f"
+			]
+			id: "54FEBD95BDC60291"
+			rewards: [
+				{
+					id: "783841DDC9EAF54D"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "11C9FDC9ACB8A34E"
+					item: {
+						Count: 1
+						id: "create:extendo_grip"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "拿来吧你&7[Yoink]&f"
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5E7D0899ECE970A7"
+				"0049E87A6B59FE5A"
+			]
+			description: [
+				"&b合成光环&r可作为便携工作台使用,还有一个巨大优势!"
+				""
+				"当你&a完成一次合成&r时,可以选择将&e该合成配方保存&r到光环界面的一个槽位中,从而可以&d&a右击&f瞬间合成&r"
+				""
+				""
+				"&7[The Crafting Halo works as a portable crafting table with one big upside!]&f"
+				""
+				"&7[When you complete a craft you get the option to save said craft to a slot in the halo UI, allowing you to right click-craft instantly]&f"
+			]
+			hide_until_deps_complete: true
+			id: "6B38747E1261448A"
+			rewards: [
+				{
+					id: "1C92FBAAF2D2C811"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3B0DF80BCC3A9FBE"
+					item: "botania:crafting_halo"
+					type: "item"
+				}
+			]
+			title: "用我的大脑合成&7[Crafting With My MIND]&f"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6B38747E1261448A"]
+			description: [
+				"如何升级便携工作台？当然是让它变成&c自&e动&a化&b工&d厂&c!&r"
+				""
+				"当配方保存且光环处于&a激活&r状态时,光环会&d自动使用你背包中的物品合成已保存的配方&r"
+				""
+				"请注意,光环没有限制合成的功能,除非通过&e对界面中的工作台shift+右击&r来&c禁用&r"
+				""
+				""
+				"&7[How does one upgrade a portable crafting table? Making it Automatic of course!]&f"
+				""
+				"&7[When a craft is saved and the halo is active the halo will automatically craft anything in your inventory to the saved crafting recipes]&f"
+				""
+				"&7[Do be warned the halo has no function to limit the crafting unless outright disabled by shift-rightclicking the crafting table in the UI]&f"
+			]
+			id: "7B60C57A676C7900"
+			rewards: [
+				{
+					id: "494D5AAE27BFD324"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "27AEEBD51D559E2B"
+					item: "botania:auto_crafting_halo"
+					type: "item"
+				}
+			]
+			title: "异星工厂式合成&7[Factorio Crafting]&f"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0049E87A6B59FE5A"]
+			description: [
+				"&a&a辞典&f &d植物魔法&f&r 是学习植物魔法及其科技魔法组件的全面指南"
+				""
+				"&d植物魔法&f 很酷,因为它提供的\"机器\"并不能完全独自解决问题,而是像原版红石一样,更像是&b自动化谜题的组件&r"
+				""
+				"这些组件在许多设置中非常有用,&e我强烈建议阅读这个模组能提供什么&r"
+				""
+				"哦,你可以用&d源质火花&r升级这本书到&a精灵版本&r,因为阅读源质部分可能有用 &7(而且我们已经通过分级将其降到了0级,而它原本是植物魔法的终局内容)&r"
+				""
+				""
+				"&7[The Lexica Botania is your one stop shop to learning all about botania and it's technomagical pieces]&f"
+				""
+				"&7[Botania is cool because the \"machines\" it gives do not entirely solve problems on their own and function more as pieces to automation puzzles, much like vanilla redstone]&f"
+				""
+				"&7[These components are extremely useful in many setups and I highly encourage reading up on what this mod has to offer]&f"
+				""
+				"&7[Oh and you can craft it with a corporea spark to upgrade the book to the Alfheim version since reading up on corporea might prove useful (and since we tier broke it to tier 0 when it is normally end game botania)]&f"
+			]
+			hide_until_deps_complete: true
+			id: "09856F3153B884AB"
+			rewards: [
+				{
+					id: "6D4F9EFF6FD2838D"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "762D51687E198544"
+					item: "botania:lexicon"
+					type: "item"
+				}
+			]
+			title: "这些花是什么？&7[What Are All These Flowers?]&f"
+			x: -1.4999999999999858d
+			y: 3.0714285714285694d
+		}
+		{
+			dependencies: ["0049E87A6B59FE5A"]
+			description: [
+				"&e&a工程师手册&f&r 包含与&a&d沉浸工程&f(IE)&r 和 &b&a沉浸原油&f(IP)&r 相关的多方块结构形成及机制信息"
+				""
+				"值得注意的是,由于Compression整合包修改了配方和进程路径,&c书中的信息可能并不完全准确&r.如果出现问题,请向&d&nCompression整合包团队&r反馈,而&4不是&r IE/IP团队,因为问题很可能不在他们那边"
+				""
+				""
+				"&7[The Engineer's Manual contains information on multiblock formation and mechanics related to both Immersive Engineering (IE) and Immersive Petroleum (IP)]&f"
+				""
+				"&7[It is worth noting that since Compression modifies recipes and progression paths quite a bit the information in the book may not be entirely accurate. If issues do crop up address it to the Compression team and not the IE/IP team as it is unlikely to be on their end]&f"
+			]
+			hide_until_deps_complete: true
+			id: "110B66C3FF649B2A"
+			rewards: [
+				{
+					id: "77442CF832F4BF09"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6B2D9073EB1332F1"
+					item: "immersiveengineering:manual"
+					type: "item"
+				}
+			]
+			title: "读那本手册!&7[RTFM!]&f"
+			x: -3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"4B89973C8D23D164"
+				"0049E87A6B59FE5A"
+			]
+			description: [
+				"&n这可能是你将制作的最重要的工具&r"
+				""
+				"&a创建新命令&f 扳手可以:"
+				""
+				"&b[Shift + 右击]&r - &e瞬间破坏&r 被标记为\"可扳手\"的方块并放入背包。如果没有空间，物品会掉落在被移除的位置。"
+				""
+				"为了&dCompression&r，一些非创建系列的方块也被加入此列表，包括："
+				""
+				"&aMinecraft&r &c红石&r 元件"
+				""
+				"&a&d锦致装饰&f&r 齿轮、&a转台&r、中继器、&a弹射台&r、扬声器、照明器、锁、风箱、时钟、&a水晶显示屏&r、拉杆、曲柄和水龙头"
+				""
+				"&a&d夸克&f&r &a黑曜石压力板&r、随机器、&a末影之眼&r 和 水晶灯"
+				""
+				"&a&d气动工艺&f&r &a全方向漏斗&r"
+				""
+				""
+				"&b[右击]&r - 旋转各种创建系列的方块，尤其对&a齿轮箱朝向&r有用"
+				""
+				""
+				"&7[Probably the most important tool you will make]&f"
+				""
+				"&7[The Create Wrench is able to:]&f"
+				""
+				"&7[[Shift + Rightclick] - Instantly break blocks registered as \"wrenchable\" and place them into your inventory. If no space is available the item will drop at the position it was removed.]&f"
+				""
+				"&7[Several non-create blocks have been added to this list specifically for Compression including:]&f"
+				""
+				"&7[Minecraft Redstone Components]&f"
+				""
+				"&7[Supplementaries Cog, Turn Table, Relayer, Spring Launcher, Speaker, Illuminator, Lock, Bellows, Clock, Crystal Display, Levers, Crank, and Faucet]&f"
+				""
+				"&7[Quark Obsidian Pressure Plate, Randomizer, Ender Eye, and Crystal Lamps]&f"
+				""
+				"&7[Pneumaticcraft Omnidirectional Hopper]&f"
+				""
+				""
+				"&7[[Rightclick] - Rotate various create blocks, especially useful for gearbox orientation]&f"
+			]
+			hide_until_deps_complete: true
+			id: "593F4B6288E939F1"
+			rewards: [
+				{
+					id: "44519A3179B6DF6B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "42F80AA7191FE6C9"
+					item: "create:wrench"
+					type: "item"
+				}
+			]
+			title: "我才不会再说另一个扳手笑话&7[I'm not making another wrench joke]&f"
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4B89973C8D23D164"
+				"593F4B6288E939F1"
+			]
+			description: [
+				"&d工具箱&r 是工厂扩建中&b被低估的强力工具&r!"
+				""
+				"将方块放入工具箱后,你可以对它们做&a两件事&r(在工具箱&a128格半径内&r):"
+				""
+				"1) 在世界中对任意&n&b工具箱中已有的方块&r &e按鼠标中键&r."
+				""
+				"这将&a链接&r当前选择的物品栏槽位到工具箱,并&a自动补充&r该槽位,就像在&e创造模式&r中一样 &7(但方块从工具箱中扣除)&r"
+				""
+				"2) 将&b\"&a访问附近工具箱&f\"&r 绑定到任意按键."
+				""
+				"这将允许你打开一个径向菜单,显示范围内所有存在的工具箱,以及一个\"返回工具箱\"选项"
+				""
+				""
+				"&7[Toolboxes are an underused powerhouse in factory expansion!]&f"
+				""
+				"&7[When blocks are inserted into the toolbox you can do two things with it (in a 128 block radius of the toolbox):]&f"
+				""
+				"&7[1) Middle Mouse click any existing block in world that is in the toolbox. ]&f"
+				""
+				"&7[This will link the currently selected inventory slot to the toolbox and auto-refill that slot as if you were in creative mode (but with the blocks being drained from the toolbox)]&f"
+				""
+				"&7[2) Rebind the \"Access Nearby Toolboxes\" to any desired button.]&f"
+				""
+				"&7[This will allow you to open up a radial menu of all existing toolboxes in range as well as a \"return to toolbox\" option]&f"
+			]
+			id: "6C0B5F102BFD0F5A"
+			rewards: [
+				{
+					id: "505EC822E51DDF49"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "439F115D3BFBDD47"
+					item: "create:brown_toolbox"
+					type: "item"
+				}
+			]
+			title: "自组逻辑机器人&7[DIY Logibots]&f"
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0049E87A6B59FE5A"]
+			description: [
+				"&e疯狂药丸&r 来自为Compression制作的自定义模组 &d幻影 \\\\\\\\ 噩梦&r"
+				""
+				"幻影&a并未真正被禁用&r.你可以通过服用&c致&e幻&a药&b剂&r 来让它们开始生成"
+				""
+				"别问这怎么实现"
+				""
+				""
+				"&7[The Insanity Pill is from a custom mod made for Compression called Phantoms \\\\ Nightmares]&f"
+				""
+				"&7[Phantoms are not actually disabled. You can choose to start them spawning by taking drugs]&f"
+				""
+				"&7[Don't ask how this works]&f"
+			]
+			hide_until_deps_complete: true
+			id: "4252BCA134E2B9CD"
+			rewards: [
+				{
+					id: "394CA2ED2AFE4658"
+					item: "nyagibits_bytes:tier_two_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6210E7C27B313F1B"
+					item: "phantomsandnightmares:insanity_pill"
+					type: "item"
+				}
+			]
+			title: "疯狂吧,哇啊啊&7[Go Crazy Brwaahhh]&f"
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4252BCA134E2B9CD"]
+			description: [
+				"受够幻影了？解决方案是服用更多&c致&e幻&a药&b剂&r"
+				""
+				"&e理智药丸&r 会关闭幻影生成"
+				""
+				""
+				"&7[Have enough of Phantoms? The solution is even more drugs]&f"
+				""
+				"&7[The Sanity Pill turns off phantom spawns]&f"
+			]
+			id: "77E74284B97A98A3"
+			rewards: [
+				{
+					id: "3C88535564D9D6C4"
+					item: "nyagibits_bytes:tier_two_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4FA0A1409107CC5A"
+					item: "phantomsandnightmares:sanity_pill"
+					type: "item"
+				}
+			]
+			title: "来颗镇静剂&7[Take a chill pill]&f"
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"12356B8E644A1A52"
+				"0049E87A6B59FE5A"
+			]
+			description: [
+				"一根&b&a石质手杖&f&r!"
+				""
+				"石质手杖一次可以放置&a9个&r方块,拥有&e131点耐久&r"
+				""
+				""
+				"&7[A Stone Wand!]&f"
+				""
+				"&7[The stone wand can place 9 blocks at a time and has a durability of 131]&f"
+			]
+			hide_until_deps_complete: true
+			id: "65D8FAD51F6EE4C6"
+			rewards: [
+				{
+					id: "7D56219D4DF54B2F"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "30C6D0659F7FC965"
+					item: {
+						Count: 1
+						id: "constructionwand:stone_wand"
+						tag: {
+							Damage: 0
+							wand_options: { }
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "小小的放置器&7[Itty Bitty Placer]&f"
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"65D8FAD51F6EE4C6"
+				"4CBFDFBD1A71E6B4"
+			]
+			description: [
+				"一根&b&a铁质手杖&f&r!"
+				""
+				"铁质手杖一次可以放置&a27个&r方块,拥有&e250点耐久&r"
+				""
+				""
+				"&7[An Iron Wand!]&f"
+				""
+				"&7[The iron wand can place 27 blocks at a time and has a durability of 250]&f"
+			]
+			id: "1D6933CE4A08E94A"
+			rewards: [
+				{
+					id: "0BF97FA3FA427FEB"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3D09B673B437F5FF"
+					item: {
+						Count: 1
+						id: "constructionwand:iron_wand"
+						tag: {
+							Damage: 0
+							wand_options: { }
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "更多放置,更多方块&7[More Place, More Block]&f"
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"1D6933CE4A08E94A"
+				"6B5E13C2D13D548F"
+			]
+			description: [
+				"一根&b&a钻石手杖&f&r!"
+				""
+				"钻石手杖一次可以放置&a128个&r方块,拥有&e1561点耐久&r"
+				""
+				""
+				"&7[A Diamond Wand!]&f"
+				""
+				"&7[The diamond wand can place 128 blocks at a time and has a durability of 1561]&f"
+			]
+			id: "37A3FF5A19605671"
+			rewards: [
+				{
+					id: "3345AE808819790C"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4827E4F21B39D325"
+					item: {
+						Count: 1
+						id: "constructionwand:diamond_wand"
+						tag: {
+							Damage: 0
+							wand_options: { }
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "放置方块之类的事&7[Placing Blocks n Shit]&f"
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"37A3FF5A19605671"
+				"681E32095BFCA886"
+			]
+			description: [
+				"一根&b无限手杖&r!"
+				""
+				"无限手杖一次可以放置&a1024个&r方块,而且&d不会损坏&r!"
+				""
+				""
+				"&7[An Infinite Wand!]&f"
+				""
+				"&7[The infinite wand can place 1024 blocks at a time and is unbreakable!]&f"
+			]
+			id: "36088C57178B084B"
+			rewards: [
+				{
+					id: "0F9212AEF9F7ABFE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2152496664FDC83E"
+					item: {
+						Count: 1
+						id: "constructionwand:infinity_wand"
+						tag: {
+							wand_options: { }
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "天哪,这卡顿&7[Oh God The Lag]&f"
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4296F49981434BC7"
+				"0049E87A6B59FE5A"
+			]
+			description: [
+				"如果你没看过&a噬魂者&f,这个任务名就毫无意义"
+				""
+				""
+				"&7[This quest name makes zero sense if you haven't seen Soul Eater]&f"
+			]
+			hide_until_deps_complete: true
+			id: "28831D522C6F3026"
+			rewards: [
+				{
+					id: "647244CA1B5A4BA3"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "384D53E488CE6E23"
+					item: "create:wand_of_symmetry"
+					type: "item"
+				}
+			]
+			title: "某个动漫男孩最喜欢的工具&7[A Certain Anime Boy's Favorite Tool]&f"
+			x: -8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4CBFDFBD1A71E6B4"
+				"0049E87A6B59FE5A"
+			]
+			description: [
+				"&b&a工程师锤&f&r 是你在&d沉浸工程&f \\\\\\\\ &a沉浸原油&r 中的&a\"扳手\"&r"
+				""
+				"这把扳手有&e磅&r :) 好好享受吧!"
+				""
+				""
+				"&7[The Engineer's Hammer is your \"wrench\" for Immersive Engineering \\\\ Immersive Petroleum]&f"
+				""
+				"&7[The wrench has a ponder :) Enjoy!]&f"
+			]
+			hide_until_deps_complete: true
+			id: "04B6D86B67F5DEBB"
+			rewards: [
+				{
+					id: "1EF77FF368AC5A08"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3EB3521FD5433F4D"
+					item: {
+						Count: 1
+						id: "immersiveengineering:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "过度设计的碎蛋器&7[Overkill Egg Cracker]&f"
+			x: -2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"4B89973C8D23D164"
+				"0049E87A6B59FE5A"
+			]
+			description: [
+				"就是个桶,但&a更大&r"
+				""
+				"容量为 &c3&e2 &e千&a亿&c9&dk&e字t节s"
+				""
+				"该桶有&e2种模式&r,一种&a作为桶使用&r,另一种&a作为可放置的世界中的储罐&r"
+				""
+				"&n模式切换按键可在以下位置找到:&r"
+				""
+				"&a&d通用机械&f > 物品 &a模式切换&f&r"
+				""
+				"与&d植物魔法&f 的&b&a花药台&f&r 可能有……有趣的互动"
+				""
+				""
+				"&7[It's a bucket, but big]&f"
+				""
+				"&7[Capacity of 32 buckets]&f"
+				""
+				"&7[The tank has 2 modes, one for behaving as a bucket, and one for behaving as a placeable tank in world]&f"
+				""
+				"&7[Keybinds for mode switching can be found under:]&f"
+				""
+				"&7[Mekanism > Item Mode Switch]&f"
+				""
+				"&7[Might have an... interesting interaction with Botania's Petal Apothecary]&f"
+			]
+			hide_until_deps_complete: true
+			id: "1A196A00B2031141"
+			rewards: [
+				{
+					id: "5C3C4477E3CCE007"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1D4244197244E026"
+					item: "mekanism:basic_fluid_tank"
+					type: "item"
+				}
+			]
+			title: "大桶&7[Big Bucket]&f"
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"4ABA1A64E5BE1E94"
+				"1A196A00B2031141"
+			]
+			description: [
+				"就是个桶,但&a更大&r"
+				""
+				"容量为 &c6&e4 &e千&a亿&c9&dk&e字t节s"
+				""
+				""
+				"&7[It's a bucket, but even bigger]&f"
+				""
+				"&7[Capacity of 64 buckets]&f"
+			]
+			id: "0965C7866CDFEAB1"
+			rewards: [
+				{
+					id: "0540845A5DC10E06"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "02AB30C63C52A3F9"
+					item: "mekanism:advanced_fluid_tank"
+					type: "item"
+				}
+			]
+			title: "真正的大桶&7[Really Big Bucket]&f"
+			x: -6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"46FF0B8D87309F93"
+				"353E8A9372BF983C"
+			]
+			description: [
+				"来自AE2的非常实用的多用途扳手"
+				""
+				"它可以像机械动力扳手一样,在&aShift+&a右击&f时&a瞬间破坏AE2方块&r"
+				""
+				"除了基本的扳手功能外,它还拥有一个&b9格内部背包&r,可以携带你选择的任何&dAE2卡&r,从而减少处理系统时背包的混乱"
+				""
+				"这把扳手还可以在右击网络中的任意元件时查看网络的&a能耗&r和&e存在的方块&r"
+				""
+				""
+				"&7[A very handy multi-use wrench from Ae2]&f"
+				""
+				"&7[It can instantly break Ae2 blocks on a shift-right click, much like the create wrench]&f"
+				""
+				"&7[In addition to basic wrench-tech it sports a 9 slot internal inventory to carry any Ae2 cards of your choice, allowing for less inventory hell when working on your system ]&f"
+				""
+				"&7[This wrench can also see the energy consumption of your network and blocks present, when right-clicked on any part of your network]&f"
+			]
+			id: "4CB1DD26B38D5409"
+			rewards: [
+				{
+					id: "5A25827619C40934"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "02356C80535C3A18"
+					item: "ae2:network_tool"
+					type: "item"
+				}
+			]
+			title: "一把花哨的扳手&7[A Fancy Wrench]&f"
+			x: -3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"46FF0B8D87309F93"
+				"353E8A9372BF983C"
+			]
+			description: [
+				"&b记忆卡&r 可以复制粘贴&a总线与接口&r的设置"
+				""
+				"它们真正的力量在于连接&dP2P通道&r,实现远距离通道隧道"
+				""
+				""
+				"&7[The memory card is able to copy paste settings for buses and interfaces]&f"
+				""
+				"&7[Their real power comes from linking together p2p tunnels, allowing for long distance tunneling of channels]&f"
+			]
+			id: "3D98C3DA7C9397AA"
+			rewards: [
+				{
+					id: "6BF54E50706450B8"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "71E817E386540DD3"
+					item: "ae2:memory_card"
+					type: "item"
+				}
+			]
+			title: "我记得&7[I Rember]&f"
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"46FF0B8D87309F93"
+				"00252987E3B16C8F"
+				"3D98C3DA7C9397AA"
+			]
+			description: [
+				"当&e&a染色器&f&r 放入&aME箱子&f&r 时,它可以充当存储磁盘,但有一个主要区别"
+				""
+				"它只能存储&b彩色物质球&r"
+				""
+				"装入彩色物质球后,可以取出染色器,并通过按住Shift滚动滚轮来&e切换显示的颜色&r"
+				""
+				"然后你可以对通常有染色变体的方块右击染色器,就可以&e给它们染色&r"
+				""
+				"理想用途是&d用颜色编码&r你的AE2系统,而无需拆线"
+				""
+				""
+				"&7[When the Color Applicator is slotted into a ME Chest it can act as the storage disk with 1 major difference]&f"
+				""
+				"&7[It can only store colored matter balls]&f"
+				""
+				"&7[Once colored matter balls are loaded in, the applicator can be removed, and shift-scroll wheeled to swap the colors displayed ]&f"
+				""
+				"&7[You can then right-click the applicator on blocks that normally have dyed variants and well, dye them]&f"
+				""
+				"&7[Ideal use-case would be to color code your ae2 system without stripping out the wires]&f"
+			]
+			id: "0EE2E7E8CBB6B1BA"
+			rewards: [
+				{
+					id: "513F5C92E87E3792"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "08F5C72CB76C85E2"
+					item: "ae2:color_applicator"
+					type: "item"
+				}
+			]
+			title: "斯普拉遁画笔&7[Splatoon Brush]&f"
+			x: -4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"46FF0B8D87309F93"
+				"4ABA1A64E5BE1E94"
+				"3D98C3DA7C9397AA"
+			]
+			description: [
+				"&d&a熵变机械臂&f&r在AE2工具套装中算是个异类"
+				""
+				"该设备能够操控选定物体的亚原子结构,从而&e强行使其老化&r"
+				""
+				"这个过程非常粗糙,不适用于任何复杂之物.&c水只会沸腾&r,我无法想象它对有机物会怎样"
+				""
+				"目前看来,这是&a快速老化铜&r的好方法,但我确信它总有一天能做更多"
+				""
+				"&b发射器&r能够使用熵变机械臂,但请注意,该工具在使用一段时间后仍需&e重新充能&r"
+				""
+				""
+				"&7[The Entropy Manipulator is a bit of an odd-ball in the Ae2 tool kit]&f"
+				""
+				"&7[This device is able to manipulate the subatomic structure of select objects to sort of forcefully age them]&f"
+				""
+				"&7[This process is very crude and is not suitable for anything complex. Water simply boils and I can't imagine what it'll do to something organic]&f"
+				""
+				"&7[For now it seems like a great way to rapidly age copper but I'm sure it can do more at some point]&f"
+				""
+				"&7[Deployers are able to use the entropy manipulator but be aware the tool still needs to be recharged after some use]&f"
+			]
+			id: "6003B9F9A146B2E1"
+			rewards: [
+				{
+					id: "7AA7CFCD22C4E868"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3E5CA83EE98E81AD"
+					item: "ae2:entropy_manipulator"
+					type: "item"
+				}
+			]
+			title: "我施法变老&7[I CAST BECOME OLD]&f"
+			x: -3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"46FF0B8D87309F93"
+				"00252987E3B16C8F"
+				"3D98C3DA7C9397AA"
+			]
+			description: [
+				"基本上就是字面意思,&d&a物质炮&f&r,砰砰发射"
+				""
+				"要装载它,只需将其放入&b&aME箱子&f&r的&a磁盘插槽&r中,类似&a染色器&f"
+				""
+				"\"弹药\"可以是未染色的&a物质球&r或金属粒&r.&e铅粒&r造成的伤害最大"
+				""
+				"这门炮能够破坏各种方块,使其成为&c有史以来最昂贵的碎石方法&r"
+				""
+				""
+				"&7[Pretty much what it says on the tin, the Matter Cannon, go pew pew]&f"
+				""
+				"&7[To load it simply place it in the disk slot of an ME Chest, similarily to the Color Applicator]&f"
+				""
+				"&7[The \"ammo\" can be either uncolored matter balls or metal nuggets. Lead nuggets doing the most damage]&f"
+				""
+				"&7[The cannon is able to break various blocks, making it the most expensive way to crack a boulder ever ]&f"
+			]
+			id: "32143CB000A0B687"
+			rewards: [
+				{
+					id: "4FBA3934C7AA1CFE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "14D15D14712F0293"
+					item: "ae2:matter_cannon"
+					type: "item"
+				}
+			]
+			title: "这……只是一把枪？&7[This.. is just a gun?]&f"
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0049E87A6B59FE5A"]
+			description: [
+				"&a&a森林法杖&f&r是你用于&e&d植物魔法&f&r的\"扳手\".它可以与各种植物魔法的方块、花朵和小饰品互动.具体细节在辞典中有概述"
+				""
+				"对于&b第0阶段&r来说,最重要的是它可以用来破坏&d信素火花&r和旋转一些方块"
+				""
+				"值得注意的是,&a发射器&r也能使用该法杖"
+				""
+				""
+				"&7[The Wand of the Forest is your \"wrench\" for Botania. It can interact with various botania blocks, flowers, and trinkets. The details of this are outlined in the Lexica]&f"
+				""
+				"&7[Most importantly for Tier 0 it can be used to break corporea sparks and rotate some blocks]&f"
+				""
+				"&7[It is worth noting that Dispensers are able to use the wand]&f"
+			]
+			hide_until_deps_complete: true
+			id: "13496F0256112C9B"
+			rewards: [
+				{
+					id: "338375A060D71C1F"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4C77FD85523245F0"
+					item: {
+						Count: 1
+						id: "botania:twig_wand"
+						tag: {
+							color1: 0
+							color2: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "噼啪噼啪——*阿嚏*,呃,过敏&7[Bipity Bopity B- *achoo*, ugh allergies]&f"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["13496F0256112C9B"]
+			description: [
+				"&b&a植物遵从法杖&f&r在你的基地开始产出魔力后是一个有用的工具"
+				""
+				"基本上,这根棍子能够&d批量选择花朵&r,让你轻松将整片花田绑定到一个扩散器上"
+				""
+				"此功能也可以通过&a发射器&r实现"
+				""
+				""
+				"&7[The Floral Obedience Stick is a useful tool once mana-generation is online in your base]&f"
+				""
+				"&7[Essentially this stick is able to mass select flowers, allowing you to bind entire fields to a spreader with ease]&f"
+				""
+				"&7[This functionality also works through dispensers]&f"
+			]
+			id: "368F287E4599A9E4"
+			rewards: [
+				{
+					id: "38AE377159E2D339"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7F9E02254066AFF9"
+					item: "botania:obedience_stick"
+					type: "item"
+				}
+			]
+			title: "听着,孩子们,你们要帮我干坏事&7[Listen Here Children, You Will Help Me Do Crimes]&f"
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"02903DDEA28657F2"
+				"593F4B6288E939F1"
+			]
+			description: [
+				"一个&b&a缠魂铃铛&f&r!真吓人"
+				""
+				"通过&e手持此铃铛&r,会显示一小片区域中&c怪物可以生成&r的位置"
+				""
+				"&e放置并摇响此铃铛&r会显示一大片区域中&c怪物可以生成&r的位置"
+				""
+				""
+				"&7[A Haunted Bell! Spooky]&f"
+				""
+				"&7[By holding this bell in hand a small area will be revealed where mobs can spawn]&f"
+				""
+				"&7[Placing and ringing the bell will show a much larger area where mobs can spawn]&f"
+			]
+			id: "59616C9D29302D30"
+			rewards: [
+				{
+					id: "443BEFD43D306A15"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5ABB40073B53D6BF"
+					item: "create:haunted_bell"
+					type: "item"
+				}
+			]
+			title: "&a害虫防治&f&7[Pest Control]&f"
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4B89973C8D23D164"
+				"593F4B6288E939F1"
+			]
+			description: [
+				"虽然&e鞘翅&r可以在末地城塔中找到,但它们耐久掉得很快,维护成本也相当高.而且有时你只需要一些东西来从山上或自己的基地跳下来."
+				""
+				"别担心,&b鳞甲滑翔翼&r会帮你!"
+				""
+				"从高处跳下会让你滑翔,惊人,但放置一些&a篝火&r后,你可以乘着上升气流飞行.但请注意,&c雷暴会将你从空中击落&r,除非你为滑翔翼添加护盾"
+				""
+				""
+				"&7[While Elytra can be found in end city towers they break very quickly and are rather costly to maintain. And sometimes you just need something to jump off mountains or your own base.]&f"
+				""
+				"&7[Fear not for the Lamellar Paraglider has your back!]&f"
+				""
+				"&7[Jumping from a high place will let you glide, shocker, but with some campfires placed down you can ride the updraft created. Be warned however that lightning storms will zap you out of the sky unless you add shielding to your paraglider ]&f"
+			]
+			id: "3F6F5D84A67971D4"
+			rewards: [
+				{
+					id: "7D5AD6E9CCCEFA53"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "69A3C8562423258B"
+					item: {
+						Count: 1
+						id: "vc_gliders:paraglider_netherite"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "降落,但真的非常非常慢&7[Falling But Really Really Slowly]&f"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4296F49981434BC7"
+				"593F4B6288E939F1"
+			]
+			description: [
+				"怪物生成很烦人,到处都是火把往往&c很丑&r,那怎么办？"
+				""
+				"&d&a巨型火把&f&r能够在其周围大范围内完全&e消除怪物生成&r,&a且不会产生伪方块实体&r"
+				""
+				"类似地,&d&a恐惧之灯&f&r也能做到同样的事,但用于防止被动生物生成,这对于将鱿鱼生成限制在指定农场而不完全依赖&a干涸&f结界非常有用"
+				""
+				""
+				"&7[Mob spawns can be annoying, and torch spam is often ugly so what do?]&f"
+				""
+				"&7[The Mega Torch is able to entirely nullify mob spawns in a large area around itself without creating fake-block entities]&f"
+				""
+				"&7[Similarly the Dread Lamp can do the same but for preventing passive mobs, which can be very useful in restricting squid spawns to your designated farms without draining hexes fully]&f"
+			]
+			id: "5ED02A8800CD8385"
+			rewards: [
+				{
+					id: "48A3E595080D128B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "30CD326710652B58"
+					item: "torchmaster:megatorch"
+					type: "item"
+				}
+				{
+					id: "10D3386F5FA606A1"
+					item: "torchmaster:dreadlamp"
+					type: "item"
+				}
+			]
+			title: "给土地撒盐&7[Salt The Lands]&f"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0049E87A6B59FE5A"]
+			description: [
+				"满足你所有的&eAE2查阅需求&r"
+				""
+				"这本指南包含了该模组中几乎所有&b饰品和方块&r的&a信息&r,但请注意,内部显示的配方常常&c不正确或已失效&r,因为压缩整合包为物品提供了自定义配方"
+				""
+				"&7另外,我知道你在第0阶段就能合成这个,有些玩家可能想了解赛特斯石英种植,享受你错阶的浆果吧&r"
+				""
+				""
+				"&7[For all your Ae2 reading needs]&f"
+				""
+				"&7[This guide has information on basically every trinket and block in the mod, but be aware the recipes shown internally are often incorrect or broken due to Compression giving things custom recipes]&f"
+				""
+				"&7[Also I am aware you can craft this in Tier 0, some players might want to read on Certus Growing, enjoy your wrong-tiered berry]&f"
+			]
+			hide_until_deps_complete: true
+			id: "353E8A9372BF983C"
+			rewards: [
+				{
+					id: "26BCA7911E2F5A9F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7D7CD4CB5605FCBD"
+					item: "ae2:guide"
+					type: "item"
+				}
+			]
+			title: "PDA准备就绪&7[PDA at the ready]&f"
+			x: -4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["365E56328068F481"]
+			description: [
+				"&7要解锁欢迎标签页的其余部分,请通过上方的勾选按钮确认已阅读此任务."
+				""
+				"本标签页&d工业工具&r将向您展示各类&a工具和小玩意&r,这些工具将帮助您完成基地周围的各种任务."
+				""
+				""
+				"&7[To unlock the rest of the welcome tab, confirm this quest was read with the checkmark above.]&f"
+				""
+				"&7[This tab, Tools of Industry, will showcase options available to you in terms of tools and gadgets that will aid in a variety of tasks around your base.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "botania:corporea_spark_creative"
+			id: "0049E87A6B59FE5A"
+			subtitle: "您所需的所有工具&7[All the tools you'll ever need]&f"
+			tasks: [
+				{
+					id: "7BFCD6B9DBB0E23E"
+					title: "确认您已阅读说明"
+					type: "checkmark"
+				}
+			]
+			title: "欢迎来到工业工具&7[Welcome To Tools of Industry]&f"
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0049E87A6B59FE5A"]
+			description: [
+				"&e……在这个整合包中不存在!&r"
+				""
+				"大多数其他附魔书也不存在!"
+				"无需去&a狩猎&f村民并奴役他们."
+				"&c至少不是马上……&r"
+				""
+				"&a但这并不意味着工具会很麻烦&r,接下来的几个任务将介绍早期修复和附魔所做的更改."
+				""
+				""
+				"&7[...is not a thing in this pack!]&f"
+				""
+				"&7[Neither are most of the other enchanted books!]&f"
+				"&7[No need to go hunting down and enslaving villagers. ]&f"
+				"&7[Not right away, at least...]&f"
+				""
+				"&7[Doesn't mean tools are gonna be a hassle, the next few quests will go over the changes made to early repairing and enchanting.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/enchanted_book"
+				}
+			}
+			id: "7A27B26539B7CE54"
+			rewards: [
+				{
+					id: "4FF8DBF392EBEB95"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "784A914E71A59F32"
+					title: "我承认找村民换附魔书是无意义的."
+					type: "checkmark"
+				}
+			]
+			title: "经验修补……&7[Mending...]&f"
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7A27B26539B7CE54"]
+			description: [
+				"铁砧中的&a经验等级消耗&r已被完全移除!"
+				""
+				"这意味着你可以重命名和不断修复你的工具.&e(只要你有修复材料!)"
+				""
+				""
+				"&7[The XP cost in anvils has been completely removed!]&f"
+				""
+				"&7[This means you can rename and keep repairing your tools. (As long as you have the repair materials!)]&f"
+			]
+			id: "65730138BBE3827D"
+			rewards: [
+				{
+					id: "2E72AEEFDA877334"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72C94EF5B664E313"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "vintageimprovements:anvils"
+						}
+					}
+					title: "任意铁砧"
+					type: "item"
+				}
+			]
+			title: "免费!&7[It's FREE!]&f"
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["72B103E068FE9553"]
+			description: [
+				"虽然经验修补可能消失了,但一些材料具有类似的内在特性."
+				""
+				"它们消耗的不是&a经验&r,而是&b魔力&r."
+				"随身携带一块&b&a魔力石板&f&r,它会消耗魔力而不是耐久,并随时间修复它们."
+				""
+				"大多数魔力修复物品由&9魔力钢&r制成,尽管一些活石工具也能做到.&a比如AIOT!&r"
+				""
+				"&d鞘翅&r也能&b通过魔力自我修复&r.&e然而,它非常耗魔&r,大约10分钟的飞行就能耗尽一整块魔力石板."
+				""
+				""
+				"&7[While Mending may be gone, some materials have innate properties resembling it.]&f"
+				""
+				"&7[Instead of XP, they consume mana.]&f"
+				"&7[Carrying a Mana Tablet with you will drain its mana instead of durability, and repair them over time.]&f"
+				""
+				"&7[Most mana-mending items are made of manasteel, although some livingrock tools are also capable of doing so. Like the AIOT!]&f"
+				""
+				"&7[The Elytra can also mend itself using mana. However, it is very thirsty, it can drain a full tablet in about 10 minutes of flight.]&f"
+			]
+			id: "3A92476AE71F7B56"
+			rewards: [
+				{
+					id: "27B2FB568DBB456D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7B38D22F4E1BAEC0"
+					item: {
+						Count: 1
+						id: "botania:mana_tablet"
+						tag: {
+							mana: 500000
+						}
+					}
+					match_nbt: false
+					title: "&a魔力石板&f(不需要满的!)"
+					type: "item"
+				}
+			]
+			title: "经验修补？&7[Mending?]&f"
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["65730138BBE3827D"]
+			description: [
+				"你可能成功获得了一件&d鞘翅&r.&e但不能直接给它附上经验修补&r."
+				""
+				"正常情况下,&d幻翼膜&r是&c无法获得的.&r"
+				"所以,要修复鞘翅,你可以使用皮革.&e非常多的皮革&r."
+				""
+				"&b但还有另一种方法……&r"
+				""
+				""
+				"&7[You might have managed to acquire an Elytra. But can't just put Mending on it.]&f"
+				""
+				"&7[Under normal circumstances, phantom membranes are unavailable.]&f"
+				"&7[So, to repair elytras, you can use leather. A LOT of leather.]&f"
+				""
+				"&7[But there's another way...]&f"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:elytra"
+				tag: {
+					Damage: 500
+				}
+			}
+			id: "72B103E068FE9553"
+			rewards: [
+				{
+					id: "6121D83BF7388C6B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "004F1E51DA8CACDF"
+					item: "quark:bonded_leather"
+					type: "item"
+				}
+			]
+			title: "追逐天空&7[Chase the Skies]&f"
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7A27B26539B7CE54"]
+			description: [
+				"所以常规附魔行不通了.那怎么办？"
+				""
+				"你可以使用&a&a锻造台&f&r来强化你的工具."
+				"将某些材料应用到你的装备上,会赋予其一级特定附魔!"
+				""
+				"如果该附魔有多级,可以再次应用该材料,&a每次提升1级.&r"
+				""
+				"&b只要工具支持,你可以锻造多个强化上去!&r"
+				""
+				"&e接下来的几个任务将介绍可能的强化.&r"
+				"&8重点是匠魂"
+				""
+				""
+				"&7[So normal enchanting is off the table. What then?]&f"
+				""
+				"&7[You can use a Smithing Table to augment your tools.]&f"
+				"&7[Applying certain materials to your gear will grant it one level of a specific enchantment!]&f"
+				""
+				"&7[If the enchant has multiple levels, the material can be applied again to increase the level by 1 each time.]&f"
+				""
+				"&7[You can smith multiple augments into a tool, as long as it supports them!]&f"
+				""
+				"&7[The next few quests will go over the possible augmentations.]&f"
+				"&7[The punchline is Tinker's Construct]&f"
+			]
+			icon: {
+				Count: 1
+				id: "aiotbotania:livingrock_aiot"
+				tag: {
+					Damage: 0
+					Enchantments: [
+						{
+							id: "minecraft:efficiency"
+							lvl: 1
+						}
+						{
+							id: "nyagibits_bytes:excavating"
+							lvl: 1
+						}
+					]
+				}
+			}
+			id: "5CF658C54863F0D3"
+			rewards: [
+				{
+					id: "58A0F0FED577F8CD"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4F213DD9840E6901"
+					item: "minecraft:smithing_table"
+					type: "item"
+				}
+			]
+			title: "工匠锻造&7[Toolsmith's Artificery]&f"
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5CF658C54863F0D3"]
+			description: [
+				"使用&d&a福鲁伊克斯水晶&f&r会给工具附加一级&a效率&r"
+				""
+				"&b此强化可以重复应用,最高可达&a效率V!&r"
+				""
+				""
+				"&7[Using Fluix Crystals will give the tool one level of Efficiency]&f"
+				""
+				"&7[This augmentation can be reapplied all the way up to Efficiency V!]&f"
+			]
+			icon: {
+				Count: 1
+				id: "aiotbotania:livingrock_aiot"
+				tag: {
+					Damage: 0
+					Enchantments: [
+						{
+							id: "minecraft:efficiency"
+							lvl: 1
+						}
+					]
+				}
+			}
+			id: "2F5346F258C8B6F4"
+			rewards: [
+				{
+					id: "2542658DBEB6F735"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5862445CCBF783AB"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+			]
+			title: "效率&7[Efficiency]&f"
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5CF658C54863F0D3"]
+			description: [
+				"使用&d&a紫水晶碎片&f&r会给工具附加&a&a精准采集&f&r"
+				""
+				""
+				"&7[Using Amethyst Shards will give the tool Silk Touch]&f"
+			]
+			icon: {
+				Count: 1
+				id: "aiotbotania:livingrock_aiot"
+				tag: {
+					Damage: 0
+					Enchantments: [
+						{
+							id: "minecraft:silk_touch"
+							lvl: 1
+						}
+					]
+				}
+			}
+			id: "0881E2A194077AE8"
+			rewards: [
+				{
+					id: "7776597541C0211A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1B8FAED316ABADF7"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+			]
+			title: "&a精准采集&f&7[Silk Touch]&f"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5CF658C54863F0D3"]
+			description: [
+				"使用&c迷你TNT&r会给工具附加&a挖掘&r.&8这很安全,对吧？"
+				""
+				"&a挖掘&r是一种新的附魔."
+				"带有挖掘的工具速度会&c变慢&r,但会以&e3×3方形&r破坏方块."
+				""
+				"&a潜行会停用其效果.&r"
+				""
+				""
+				"&7[Using Tiny TNT will give the tool Excavating. This is safe, right?]&f"
+				""
+				"&7[Excavating is a new Enchantment.]&f"
+				"&7[A tool with Excavating is slower, but will break blocks in a 3x3 square.]&f"
+				""
+				"&7[Crouching will deactivate its effects.]&f"
+			]
+			icon: {
+				Count: 1
+				id: "aiotbotania:livingrock_aiot"
+				tag: {
+					Damage: 0
+					Enchantments: [
+						{
+							id: "nyagibits_bytes:excavating"
+							lvl: 1
+						}
+					]
+				}
+			}
+			id: "25D807ED79C23EFE"
+			rewards: [
+				{
+					id: "7F55714267F3AEA6"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7CB2ED9687942694"
+					item: "ae2:tiny_tnt"
+					type: "item"
+				}
+			]
+			title: "挖掘？&7[Excavating?]&f"
+			x: -1.0d
+			y: 8.5d
+		}
+	]
+	subtitle: ["&f工具、饰品与那些叫不上名的玩意儿"]
+	title: "&f工业利器"
+}

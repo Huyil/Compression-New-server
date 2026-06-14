@@ -1,0 +1,78 @@
+{
+    "type": "create:sequenced_assembly",
+    "ingredient": {"item": "ae2:quartz_glass"},
+    "loops": 1,
+    "results": [
+      {
+        "count": 8,
+        "item": "nyagibits_bytes:sterilized_quartz_glass"
+    }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "ae2:quartz_glass"
+          },
+          {
+            "item": "nyagibits_bytes:sample_2_phenoxyethanol"
+          }
+        ],
+        "results": [
+            {
+                "item": "nyagibits_bytes:incomplete_sterilized_quartz_glass_phenoxyethanol"
+            }
+        ]
+      },
+        {
+            "type": "create:filling",
+            "ingredients": [
+              {
+                "item": "nyagibits_bytes:incomplete_sterilized_quartz_glass_phenoxyethanol"
+              },
+              {
+                "amount": 1000,
+                "fluid": "minecraft:water",
+                "nbt": {}
+              }
+            ],
+            "results": [
+              {
+                "item": "nyagibits_bytes:incomplete_sterilized_quartz_glass_phenoxyethanol"
+              }
+            ]
+          },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "nyagibits_bytes:incomplete_sterilized_quartz_glass_phenoxyethanol"
+          },
+          {
+            "item": "nyagibits_bytes:bottle_of_vinegar"
+          }
+        ],
+        "results": [
+            {
+                "item": "nyagibits_bytes:incomplete_sterilized_quartz_glass_phenoxyethanol"
+            }
+        ]
+      },
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "nyagibits_bytes:incomplete_sterilized_quartz_glass_phenoxyethanol"
+          }
+        ],
+        "processingTime": 250,
+        "results": [
+          {
+            "item": "nyagibits_bytes:incomplete_sterilized_quartz_glass_phenoxyethanol"
+          }  
+        ]
+      }
+    ],
+    "transitionalItem": {"item": "nyagibits_bytes:incomplete_sterilized_quartz_glass_phenoxyethanol"}
+  }

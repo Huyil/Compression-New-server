@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_2__polytetrafluoro"
+	group: "6B3B606AC87356A0"
+	icon: "pneumaticcraft:plastic"
+	id: "1FC0283CD05AF9A8"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["472213B0CD3A8117"]
+			description: [
+				"你好!如果你看到这条消息,说明你来早了!整合包还在&e开发中&r!这里的&a任务&r只是为开发者提供快速概览"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			hide_until_deps_complete: true
+			icon: "pneumaticcraft:pressure_tube"
+			id: "2F65DDC0C4F6ABD1"
+			rewards: [
+				{
+					id: "76247503A8C0CAEA"
+					item: "nyagibits_bytes:tier_two_strawberry"
+					type: "item"
+				}
+			]
+			size: 2.0d
+			tasks: [
+				{
+					id: "2CB30E172E7708A0"
+					title: "化学!由工作场所事故为您呈现"
+					type: "checkmark"
+				}
+			]
+			title: "化学与工业事故&7[Chemistry and Industrial Accidents]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F65DDC0C4F6ABD1"]
+			description: [
+				"&a液体压缩机&f、\\n 热力压缩机、\\\\\\\\ \\n &a静电压缩机&f \\n\\n 将是&e&n唯一&r可用的空气压缩机"
+				""
+				"安全升级将被&c移除&r"
+				""
+				"某些配方在完成后会&a增加&r腔室压力"
+				""
+				"某些配方需要&c红色区域&r的压力"
+				""
+				""
+				"&7[Liquid Compressor, \\nThermo Compressor, \\\\ \\nElectrostatic Compressor \\n\\nwill be the only available compressors for air]&f"
+				""
+				"&7[Security Upgrades are being removed]&f"
+				""
+				"&7[Certain recipes will Add pressure to the chamber when they complete]&f"
+				""
+				"&7[Certain recipes will require red-zone pressures]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "680CE28FDE4CA44D"
+			tasks: [
+				{
+					id: "314B75B1C61A1C1E"
+					type: "checkmark"
+				}
+			]
+			title: "压力变化&7[Changes to Pressure]&f"
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["680CE28FDE4CA44D"]
+			description: [
+				"如果温度不对,某些配方有可能会&c失败&r"
+				""
+				"某些流体需要维持&b低温&r或&c高温&r才能存在"
+				""
+				""
+				"&7[Certain recipes will have the capacity to fail if at the wrong temperature]&f"
+				""
+				"&7[Certain fluids will require being sustained cold or hot to exist]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "77C31178CE83F089"
+			tasks: [
+				{
+					id: "7FBFB7CFEF8EDA80"
+					type: "checkmark"
+				}
+			]
+			title: "温度&7[Temperature]&f"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["77C31178CE83F089"]
+			description: [
+				"所有元素和化合物都将拥有&b冰&r\\\\\\\\ &e气体&r版本,并可通过《现实污染》转化为气体"
+				""
+				"所有元素和化合物都将注册&b温度属性&r以与气动工艺交互"
+				""
+				"《现实污染》&e不会&r作为污染系统.污染系统将自行制作并有所不同.&a该模组仅用于气体机制&r"
+				""
+				""
+				"&7[All elements and compounds will have ice \\\\ gas versions and be able to tick into gas via Pollution Of The Realms]&f"
+				""
+				"&7[All elements and compounds will be registered with temperature properties to interface with pnematiccraft]&f"
+				""
+				"&7[Pollutions Of The Realms will NOT be the pollution system. That will be made in house and will be different. This mod exists for the gas-mechanics]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "5A408D26C24F3739"
+			tasks: [
+				{
+					id: "392D9BE017642A52"
+					type: "checkmark"
+				}
+			]
+			title: "化学库 \\ 污染集成&7[Chemlib \\ Pollution Integration]&f"
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5A408D26C24F3739"]
+			description: [
+				"《压缩》整合包致力于&e避免魔法箱式自动化&r,尤其是在有更好方案的情况下"
+				""
+				"&d通用机械&r和热力系列将依赖于&a未来实现的&bNBT标签&r配方修改&r"
+				""
+				"&d通用机械&r和热力机器存在的目的不是产出产品,而是&d修改&r已有物品的特性,从而改变配方的行为"
+				""
+				"&n&b举例：&r&r\\n对物品喷涂&e润滑剂&r将为其赋予&e+润滑&e标签&r，JEI中的车床将显示一个&d[!]&r，悬停时提示 \"受益于+润滑\"。最终配方将以&d更快&r的速度执行"
+				""
+				""
+				"&7[Compression is a modpack that is striving to avoid magic-box type automations when better options exist]&f"
+				""
+				"&7[Mekanism and Thermal will be relying on a future implementation of NBT-Tagged recipe modification]&f"
+				""
+				"&7[Mekanism and Thermal machines will exist not to produce products but modify traits of existing items to then modify the behavior of recipes]&f"
+				""
+				"&7[As an example:\\nSpraying an item with lubricant will grant it a +lubricated tag, the Lathe in JEI will have a [!] which when hovered over will say \"benefits from +lubricated\". The resulting recipe will happen faster than usual]&f"
+			]
+			icon: "mekanism:elite_infusing_factory"
+			id: "47CB0697788CF808"
+			tasks: [
+				{
+					id: "474D0AE6625BEA19"
+					type: "checkmark"
+				}
+			]
+			title: "魔法箱自动化&7[Magic-Box Automation]&f"
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["47CB0697788CF808"]
+			description: [
+				"&d通用机械&r的激光将被重做,拥有&e可更换的晶体&r"
+				""
+				"不同的晶体将产生不同波段的激光,这些激光将成为早期化学反应所需的组件"
+				""
+				"更后期将出现用于物理研究的&b奇异晶体&r"
+				""
+				""
+				"&7[Mekanism Lasers will be reworked to have swappable crystals]&f"
+				""
+				"&7[Different crystals will produce different bands of laser light, which will be components needed for chemical reactions early on]&f"
+				""
+				"&7[Much later on will exist exotic crystals for physics research]&f"
+			]
+			icon: "mekanism:laser"
+			id: "11263D7D731E3161"
+			tasks: [
+				{
+					id: "7EE5FB6956C4C915"
+					type: "checkmark"
+				}
+			]
+			title: "彩虹激光&7[Rainbow Lasers]&f"
+			x: -3.0d
+			y: -5.0d
+		}
+	]
+	subtitle: ["点化万物"]
+	title: " &6阶段 2&b - 聚四氟..."
+}

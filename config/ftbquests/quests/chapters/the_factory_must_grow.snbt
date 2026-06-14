@@ -1,0 +1,2568 @@
+{
+	autofocus_id: "5F964897DC3F3EF8"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_factory_must_grow"
+	group: "1C682695BB4A0B06"
+	icon: "immersiveengineering:steel_scaffolding_standard"
+	id: "41391CA0578517E9"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["06742EB86FD93B67"]
+			description: [
+				"&7要解锁欢迎标签页的其余部分,请通过勾选确认已阅读此任务."
+				""
+				"在 &d&a寄生巢穴&f 必须成长&r 中,您将欣喜地发现,这里为您提供了多种选择,用于 &a快速&r、&a坚固&r,最重要的是 &b时尚与美观&r 地建造."
+				"{@pagebreak}"
+				"&a4个关联任务&r 指向了大致类别."
+				""
+				"&b&n结构&r - 建筑 \\\\\\\\ 拆解机制."
+				""
+				"&b&n大规模建造&r - 我想这个无需解释."
+				""
+				"&b&n移动&r - 在基地中快速移动."
+				""
+				"&b&n物流管理&r - 快速移动基地中非您自身的东西."
+				""
+				""
+				"&7[To unlock the rest of the welcome tab, confirm this quest was read with the checkmark above.]&f"
+				""
+				"&7[Here in The Factory Must Grow, you will be delighted with all the options open to you for building quickly, robustly, and most importantly, with style and beauty.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[The 4 attached quests point towards general catagories.]&f"
+				""
+				"&7[Structural - Building \\\\ Scrapping mechanics.]&f"
+				""
+				"&7[Mass Construction - I don't think I need to explain this one.]&f"
+				""
+				"&7[Movement - Getting around your base quickly.]&f"
+				""
+				"&7[Logistics Management - Getting stuff that isn't you around your base quickly.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "botania:corporea_spark_creative"
+			id: "5F964897DC3F3EF8"
+			rewards: [
+				{
+					id: "4FEA6479DADF12EA"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "试试 Pyanodons!&7[Try out Pyanodons!]&f"
+			tasks: [
+				{
+					id: "3892EA84924EEDF4"
+					title: "确认你已经阅读了说明"
+					type: "checkmark"
+				}
+			]
+			title: "欢迎来到&a寄生巢穴&f 必须成长&7[Welcome to The Factory Must Grow]&f"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["25761DABD5917644"]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"一条横跨基地长走廊的 &a最高速传送带&r 是缩短车间之间通勤时间的好方法。"
+				"{@pagebreak}"
+				"之后，您可以考虑拆掉房子里的地板，然后在 &n&cb&eu&er&ay &by&do&cu&er &el&a&bn&d&cl&eo&er&ad&r 中，在进步的声响渗透到您日常生活的节奏下，更高效地在电脑椅和卫生间之间移动，以便更多时间玩这个整合包。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[A max speed belt stretching across a long hallway in your base is a great way to cut back on those commute times between parts of your factory.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[After you do that you can look into ripping out the floors in your actual house and bury your landlord under the sounds of progress reaching into your day to day life as you move between your computer chair and bathroom with greater efficiency to play this modpack more.]&f"
+			]
+			id: "6875017F7DCC9969"
+			rewards: [
+				{
+					id: "2DC9F21F10F2E9C4"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "所有人都在电动步道上™&7[Everyone on the people mover:tm:]&f"
+			tasks: [
+				{
+					id: "38AEA30B38CBC64F"
+					item: "create:belt_connector"
+					type: "item"
+				}
+			]
+			title: "机场的想法是对的&7[Airports have the right idea]&f"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F964897DC3F3EF8"]
+			description: [
+				"移动物品是肯定的,但您是否考虑过 &e为您自己修建基础设施&r？"
+				""
+				"这边走,通往所有能以合理安全边际移动您 &c血肉之躯&r 的机关."
+				""
+				""
+				"&7[Moving your items around is a given, but have you ever considered infrastructure for yourself? ]&f"
+				""
+				"&7[Off this way to all the machinations that can move your fleshy vessel with a decent safety margin.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "pneumaticcraft:speed_upgrade"
+			id: "25761DABD5917644"
+			rewards: [
+				{
+					id: "08B04940E748B478"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "火车是运输方式中的螃蟹&7[Trains are the crabs of transportation]&f"
+			tasks: [
+				{
+					id: "3BB6E4760395B1F3"
+					title: "→ 移动 →"
+					type: "checkmark"
+				}
+			]
+			title: "→ 四处移动 →&7[→ Getting Around →]&f"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F964897DC3F3EF8"]
+			description: [
+				"在 &e单个配方层面&r,&a高效&r 地在基地中移动物品并不困难."
+				""
+				"困难在于 &e交叉连接&r 生产区域、同时 &e维持所有物品的库存&r,同时还要 &c防止溢出&r 或瓶颈."
+				"{@pagebreak}"
+				"幸运的是,&d物流管理&r 为您提供了所需的所有基础设施,以维持比平时更少的混乱."
+				""
+				""
+				"&7[Getting items around your base efficiently is not difficult on an individual recipe level.]&f"
+				""
+				"&7[The difficulty comes when cross connecting production areas and maintaining stock of everything at once while also preventing overflow or bottlenecks.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Thankfully Logistics Management has your back with all the infrastructure needed to maintain less spaghetti than normal.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "pneumaticcraft:logistics_drone"
+				tag: {
+					"pneumaticcraft:air": 120000
+				}
+			}
+			id: "400105EB08904710"
+			rewards: [
+				{
+					id: "30614F212391A1D4"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "MSG公司倒闭了,GPU膜用完了&7[The MSG Company is down, ran out of GPU membranes]&f"
+			tasks: [
+				{
+					id: "26AA7103C0EDF7B8"
+					title: "↓ 物流管理 ↓"
+					type: "checkmark"
+				}
+			]
+			title: "↓ 供应链 ↓&7[↓ The Supply Chain ↓]&f"
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5F964897DC3F3EF8"]
+			description: [
+				"工厂远不止内部的机器.结构的 &l&e物理骨架&r 本身也需要关注,以确保 &a适当的可扩展性&r."
+				""
+				"同样重要的是让东西变得 &d漂亮&r.这看起来可能有点浪费,但漂亮的基地是您愿意在其中工作的基地."
+				"{@pagebreak}"
+				"如果你在草坪上建基地,我会拆掉你所有的骨头."
+				""
+				""
+				"&7[Factories are much more than the machines inside. The lphysical skeleton of the structure itself needs attention to ensure proper expandability.]&f"
+				""
+				"&7[More importantly as well is to make things pretty. This may seem like a waste but a pretty base is a base you'll want to work in.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[If you lawn base I will remove all of your bones.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:scaffolding"
+			id: "6A7404C416453F72"
+			rewards: [
+				{
+					id: "54CFF1549AD8B17A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "没有混凝土和灯光的基地不算真正的基地 - Dosh&7[It's not a real base without concrete and lamps - Dosh]&f"
+			tasks: [
+				{
+					id: "4DED9A234D91E752"
+					title: "← 结构信息"
+					type: "checkmark"
+				}
+			]
+			title: "← 结构 \\ 建筑 ←&7[← Structual \\ Building ←]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F964897DC3F3EF8"]
+			description: [
+				"\"&d&9自动化一切&r&r\""
+				""
+				"这肯定不包括 &e建筑&r,对吧？"
+				"&c错!&r"
+				""
+				"自动化工厂中的 &d一切&r 也意味着自动化 &e建造工厂本身&r."
+				""
+				"&c工厂必须成长.工厂将协助您成长它."
+				""
+				""
+				"&7[\"Automate Everything\"]&f"
+				""
+				"&7[Surely it doesn't extend to building, right?]&f"
+				"&7[WRONG.]&f"
+				""
+				"&7[Automating everything in your factory also means automating building the factory itself.]&f"
+				""
+				"&7[The factory must grow. The factory shall assist you in growing it.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "create:builders_tea"
+			id: "5E780FBECE1F61E6"
+			rewards: [
+				{
+					id: "1B272642949FCEEE"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "灰色粘液不含&7[Gray Goo Not Included]&f"
+			tasks: [
+				{
+					id: "24909C282964F565"
+					title: "↑ 大规模建造 ↑"
+					type: "checkmark"
+				}
+			]
+			title: "↑ 自动化也包括建筑 ↑&7[↑ Automation Includes Building Too ↑]&f"
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["400105EB08904710"]
+			description: [
+				"箱子!哦,光荣的箱子!"
+				""
+				"如您所知,可以是 &n单个或双个&r."
+				"{@pagebreak}"
+				"除了明显的存储应用外,箱子可以作为持续自动化任务的 &a缓冲器&r."
+				""
+				"例如,将箱子直接放在 &e圆石生成器&r 的输出端,可以作为缓冲,更好地应对需求高峰."
+				"{@pagebreak}"
+				"此外,箱子可以通过比较器读取,以在装满足够多时 &e自动关闭&r 圆石生成器."
+				""
+				"关于比较器的更多信息,请查看 &n→ 右侧 →&r 的任务,看到了吗？好的."
+				""
+				""
+				"&7[Chests! Oh glorious Chest!]&f"
+				""
+				"&7[Can be solo or double as I'm sure is known.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Besides the obvious storage applications, chests can act as buffers for continous automation tasks.]&f"
+				""
+				"&7[For example slapping a chest directly on the output of a cobblestone generator can act as a buffer to better tolerate spikes in demand.  ]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[In addition the chest can be read by a comparator to auto-shut-off the cobblegen once sufficiently full.]&f"
+				""
+				"&7[More information on comparators on the quest to the → right →, there you see it right? Ok.]&f"
+			]
+			id: "4FB68561130B82C9"
+			rewards: [
+				{
+					id: "67348EFC4F5B39B2"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "配方不变,算是一点仁慈&7[Recipe unchanged as a small mercy]&f"
+			tasks: [
+				{
+					id: "6262AAB068F05B20"
+					item: "minecraft:chest"
+					type: "item"
+				}
+			]
+			title: "带铰链的盒子&7[A Box With a Hinge]&f"
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A7404C416453F72"]
+			description: [
+				"&d&a工业铁&f&r 是机械动力中的一个方块,可以通过 &e扳手&r &a右击&f 来 &e瞬间拾取&r."
+				""
+				"相信您能看到使用这些方块作为 &a临时脚手架&r 或移动结构元素的应用."
+				""
+				"它们本身看起来也很漂亮."
+				""
+				""
+				"&7[Industrial Iron is a block from create that can be instantly picked up with a shift right click of a wrench.]&f"
+				""
+				"&7[I'm sure you can see the applications in using these blocks as temporary scaffolding or moving structure elements.]&f"
+				""
+				"&7[They also look quite nice on their own.]&f"
+			]
+			id: "3B1C0DC00EC8C081"
+			rewards: [
+				{
+					id: "0DDBABFC59722CED"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "别忘了你的扳手!&7[Don't forget your wrench!]&f"
+			tasks: [
+				{
+					id: "4A678660A4D55785"
+					item: "create:industrial_iron_block"
+					type: "item"
+				}
+			]
+			title: "极佳的脚手架&7[Shockingly Good Scaffolding]&f"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E780FBECE1F61E6"]
+			description: [
+				"原理图是建筑的 &9\"蓝图\"&r,记录了每个方块的位置."
+				"&e机械动力&r 提供了创建和部署原理图的方法."
+				""
+				"首先,获取一个 &b蓝图与笔和墨&r,然后选择两个对角来标记您想要制作原理图的建筑区域."
+				"之后可以手动微调这个区域."
+				""
+				"当选区大小正确后,再次使用 &b蓝图与笔和墨&r 来命名您的原理图并保存."
+				""
+				"&d您可以在另一个世界中完成此操作,以引入您建造或发现的建筑.(我们不会评判)"
+				"{@pagebreak}"
+				"保存原理图后,拿一个 &b空白原理图&r 和一张 &e原理图桌&r."
+				""
+				"打开 &e原理图桌&r,您可以看到所有已保存原理图的列表."
+				"将 &b空白原理图&r 放入并选择一个原理图,会将其写入,从而得到一张 &b已填充的原理图&r."
+				""
+				"之后,前往您想放置原理图的地方,使用 &b原理图物品&r 来放置一个 &d\"虚影\"&r 的建筑."
+				"微调位置后,您就可以 &e最终开始手动逐个放置方块了.&r"
+				""
+				"&a……开个玩笑!&r 好吧,您确实可以那样做,但有办法可以 &2自动化&r 这个过程."
+				""
+				""
+				"&7[Schematics are the \"blueprint\" of a building, a map of where each block goes.]&f"
+				"&7[Create offers methods to create and deploy schematics.]&f"
+				""
+				"&7[To begin, acquire a schematic and quill, then select two opposite corners to mark the area of the building you want to make a schematic of.]&f"
+				"&7[This area can be manually fine-tuned afterwards.]&f"
+				""
+				"&7[After the selection area is at the correct size, use the schematic and quill again to name your schematic and save it.]&f"
+				""
+				"&7[You can do this in a separate world to bring in a building you made or found. (We won't judge)]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[After saving the schematic, grab an empty schematic and a schematic table.]&f"
+				""
+				"&7[Opening the schematic table, you can see a list of all saved schematics.]&f"
+				"&7[Adding the empty schematic and selecting a schematic will write it down, giving you a filled schematic.]&f"
+				""
+				"&7[Afterwards, head to where you want to place down the schematic, and use the schematic item to place a \"ghost\" of your building.]&f"
+				"&7[After fine-tuning the position, you can finally go ahead and start manually placing blocks one by one.]&f"
+				""
+				"&7[...just kidding! Well, you CAN do that, but there's ways to automate this process.]&f"
+			]
+			icon: "create:schematic_and_quill"
+			id: "570E5A9796C52276"
+			rewards: [
+				{
+					id: "2F31E16D3AD414AC"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "头脑风暴在哪里？&7[Where is brainstorm?]&f"
+			tasks: [
+				{
+					id: "002AEF9094ACAF86"
+					item: "create:empty_schematic"
+					type: "item"
+				}
+				{
+					id: "5823FFDABB223EC3"
+					item: "create:schematic_and_quill"
+					type: "item"
+				}
+				{
+					id: "3BE8F5436AC3E4D2"
+					item: "create:schematic_table"
+					type: "item"
+				}
+			]
+			title: "这是蓝图——等等,这不是小丑牌.&7[It's Blueprint- oh wait this isn't Balatro.]&f"
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["570E5A9796C52276"]
+			description: [
+				"&e原理图大炮&r 是一个紧凑的解决方案,用于放置原理图."
+				""
+				"要使用它,请将其放置下来,并给它以下东西:"
+				"- 一个设置了位置的 &b原理图&r"
+				"- 一些 &c火药&r(每400个方块一个)"
+				"- 一个放在旁边的存储容器,里面装有所需的方块."
+				""
+				"给它所有需要的东西后，按下 &e开始 [➤]&r 按钮。"
+				""
+				"&a然后它就会开始发射方块，将它们放置到正确的位置。&r"
+				"{@pagebreak}"
+				"给 &a大炮&r 一本 &e书&r 或一个 &e剪贴板&r 会记录下一份 &d材料清单&r。"
+				""
+				"这份 &d清单&r 会列出建造原理图所需但 &e在相连存储中不存在&r 的所有方块。"
+				""
+				"我们建议使用 &e剪贴板&r 而不是书，因为它 &a能显示方块的样子&r 并且 &b允许手动勾选已供应的物品。&r"
+				""
+				"&d将同一本书/剪贴板再次放入会覆盖内容，更新清单。&r"
+				""
+				""
+				"&7[The schematicannon is a compact solution for placing down schematics.]&f"
+				""
+				"&7[To use it, place it down and give it the following things.]&f"
+				"&7[- A Schematic with a set position]&f"
+				"&7[- Some gunpowder (One per 400 blocks)]&f"
+				"&7[- A storage container placed next to it with the required blocks.]&f"
+				""
+				"&7[After giving it everything it needs, press the Start [➤] button.]&f"
+				""
+				"&7[It will then start shooting blocks to place them in the correct position.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Giving the cannon a book or a clipboard will write down a material checklist.]&f"
+				""
+				"&7[This checklist will list out all the blocks that are needed to build the schematic but are not present in the connected storage.]&f"
+				""
+				"&7[We recommend using a clipboard over a book, since it shows what the blocks look like and allows to manually check off items as they get supplied.]&f"
+				""
+				"&7[Feeding the same book/clipboard back in will overwrite the contents with the updated checklist.]&f"
+			]
+			icon: "create:schematicannon"
+			id: "70BB746D3E0C4D05"
+			rewards: [
+				{
+					id: "63DE30C5DBEC47EB"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "试试我们的配套产品——化妆霰弹枪!&7[Try our companion product the makeup shotgun!]&f"
+			tasks: [
+				{
+					id: "555D0ADE04B94E62"
+					item: "create:schematicannon"
+					type: "item"
+				}
+				{
+					id: "3A01B70DC203534B"
+					item: "create:clipboard"
+					type: "item"
+				}
+			]
+			title: "是的,用于建造的大炮&7[Yes, a cannon for construction]&f"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"570E5A9796C52276"
+				"08D3D407B57B7B3B"
+				"1B848B67E7A9EBD6"
+				"4719463793B59AD7"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"[W] 要思索！&r"
+				""
+				"&d图案原理图&r 是 &b原理图&r 的一个特殊版本。"
+				""
+				"无论使用何种方法将方块放置到定义区域的边缘后，&a它都会环绕并再次开始建造！&r"
+				""
+				"这可以用来在长距离上平铺特定部分。"
+				""
+				"桥梁和墙壁只是它能做的一些东西。"
+				""
+				"&c如果某物发生了意外，它也可能有助于就地重建机器。&r"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[The pattern schematic is a specialized version of the schematic]&f"
+				""
+				"&7[After whichever method used to place the blocks down reaches the edge of the defined area, it will wrap around and start building it again!]&f"
+				""
+				"&7[This can be used to tile a specific section over a long stretch.]&f"
+				""
+				"&7[Bridges and walls are just some of the things it can make.]&f"
+				""
+				"&7[It could also prove useful for rebuilding a machine in place should something happen to it.]&f"
+			]
+			id: "2C3A7E7B4C0FDB11"
+			rewards: [
+				{
+					id: "09929AB988D30123"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "远处回形针折叠声永不停息&7[The ever growing sound of paperclips folding in the distance]&f"
+			tasks: [
+				{
+					id: "4A59E776AC0709FE"
+					item: "create_pattern_schematics:empty_pattern_schematic"
+					type: "item"
+				}
+			]
+			title: "&o粉&r印？&7[Pinkprint?]&f"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6875017F7DCC9969"]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"&l火车？！在第0级？！&r"
+				""
+				"是的！虽然火车在 &e基础设施成本&r 方面是一个相当大的跳跃，但不可否认火车可以处理 &a广泛的应用场景&r，同时看起来 &o&e很酷&r。"
+				""
+				"机械动力的火车拥有许多自动化能力，更多信息请查看下面的任务以及这个任务稍微 &a向左&f 的一个，名为 &b[高飞钢铁之舞]&r。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[lTrains?! In Tier 0?!]&f"
+				""
+				"&7[Yes! While trains are a quite a jump up in terms of infrastructure cost it is impossible to deny the wide use-cases trains can deal with while looking awesome at the same time.]&f"
+				""
+				"&7[Create trains have many automation capacities, more listed in the quest below and slightly to the left of this one named [A Ballet Of High Moving Steel].]&f"
+			]
+			icon: "railways:track_monorail"
+			id: "08D3D407B57B7B3B"
+			rewards: [
+				{
+					id: "65EC5144AD4986F2"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "我们会带您到火车外面,也会带您到火车里面,同样也会&7[we'll take you outside of a train and also inside of one also as well]&f"
+			tasks: [
+				{
+					id: "732E54E1A118170E"
+					item: "create:controls"
+					type: "item"
+				}
+			]
+			title: "科技佬的螃蟹&7[Techbro's Crab]&f"
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["08D3D407B57B7B3B"]
+			description: [
+				"[W] To Ponder!&r"
+				""
+				"&6Trains&r are great for long range transportation and logistics."
+				"&eBut what about normal minecart tracks?&r"
+				""
+				"The &6cart assembler&r lets you build a contraption &eon top of a minecart&r"
+				""
+				"To use it, place it on a minecart track, then build the contraption on top of it."
+				"&aRemember to glue it all up!&r"
+				""
+				"To assemble the contraption, place a &7minecart&r inside, and apply a &credstone&r signal to the assembler."
+				"{@pagebreak}"
+				"To disassemble the contraption, &cpunch out&r the &7minecart,&r or have it ride over an &cUNPOWERED&r assembler."
+				""
+				"By using a &6wrench,&r a &6cart contraption&r can be &apicked up, and placed back down elsewhere&r. &cHaving certain blocks on board will disallow picking up the contraption &4AT ALL.&r &c(Like mob spawners)&r"
+				"&3These blocks can still be moved by moving the minecart normally."
+				""
+				"Overall, &6cart contraptions&r are great for farms where the circular rotation of a &6mechanical bearing&r &edoesn't quite cut it&r, or setups arranged in a straight line."
+				"{@pagebreak}"
+				"&dTip:&r A &6mechanical plough&r can &epick up rails&r., while a &6deployer&r &ecan place them&r."
+				""
+				""
+				"{ \"text\":\"这两样东西可以组合成一个装置……\",\"underlined\":\"true\",\"hoverEvent\": {\"action\":\"show_text\",\"value\":\"There's a video URL here...\"},\"clickEvent\": { \"action\":\"open_url\",\"value\":\"https://www.youtube.com/watch?v=ss8LtGKxCx8\" } }"
+			]
+			icon: "create:cart_assembler"
+			id: "4719463793B59AD7"
+			rewards: [
+				{
+					id: "3A03D494014B9B15"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "非常适合彻底摧毁你的世界"
+			tasks: [
+				{
+					id: "57D4507A796778B1"
+					item: "create:cart_assembler"
+					type: "item"
+				}
+				{
+					id: "015F20DA68E4313A"
+					item: "minecraft:minecart"
+					type: "item"
+				}
+			]
+			title: "重回正轨"
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4FB68561130B82C9"]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"保险库在供应链中作为 &n缓冲器&r 非常有效。"
+				""
+				"它们可以通过与 &a库存连接、火花&r 或 &a存储总线&r 交互来用作通用存储，但建议限制使用此功能，因为它会导致 &c大规模卡顿&r。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[Vaults work very well in supply chains as buffers.]&f"
+				""
+				"&7[They can be used as generic storage by interfacing with stock links, sparks or storage buses but it's recommended to limit use of this functionality as it can cause lag at larger scales.]&f"
+			]
+			icon: "create:item_vault"
+			id: "0D97FCEA76ACC0D1"
+			rewards: [
+				{
+					id: "0E56F16B7DBFEE4C"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "B&eg 箱子&7[Beeeeg Chest]&f"
+			tasks: [
+				{
+					id: "7FA3A7776F013717"
+					item: "create:item_vault"
+					type: "item"
+				}
+				{
+					id: "1BFA418B332E0723"
+					item: "create:item_hatch"
+					type: "item"
+				}
+			]
+			title: "大蓝块&7[Big Blue Bulk]&f"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4FB68561130B82C9"]
+			description: [
+				"[W] To Ponder!&r"
+				""
+				"&dCorporea&r and &6EMI&r have integrations with each other that can streamline pre-automation construction of your base!"
+				""
+				"{image:compression:textures/quests/corporea_emi.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"Firstly you don't necessarily need to type in chat to request items. By &apinning an item to your bookmark&r &7(press [A] while hovering it)&r you can hover the bookmarked item and press c &7(by default)&r to request the item."
+				""
+				"{image:compression:textures/quests/add_bookmark_corp.png width:185 height:76 align:center}"
+				""
+				"{@pagebreak}"
+				"Pressing &b[C]&r by itself requests 1 item"
+				""
+				"{image:compression:textures/quests/c_request.png width:140 height:130 align:center}"
+				""
+				"{@pagebreak}"
+				"Pressing &b[Shift + C]&r will request an entire stack of that item."
+				""
+				"{image:compression:textures/quests/c_shift_request.png width:140 height:130 align:center}"
+				""
+				"{@pagebreak}"
+				"This mechanic also works with the &6recipe tree viewer&r!"
+				""
+				"As an example lets craft some &nfurnaces&r."
+				""
+				""
+				"{image:compression:textures/quests/tree_crafting.png width:296 height:160 align:center}"
+				""
+				"By toggling the view to &6[Crafting Recipe Tree]&r the items in the tree will display as &abookmarks&r."
+				"{@pagebreak}"
+				"From here you can simply &arequest items&r in the same way shown prior."
+				""
+				"{image:compression:textures/quests/tree_crafting_bookmark.png width:197 height:33 align:center}"
+				""
+				"By doing things this way you can entirely cut out &cwasted time&r looking for items!"
+			]
+			icon: "botania:corporea_index"
+			id: "4979C4345BF49D59"
+			rewards: [
+				{
+					id: "2CE49CF94C2B834B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "惊为天人之力"
+			tasks: [
+				{
+					count: 2L
+					id: "515E0C9B12798724"
+					item: "botania:corporea_spark"
+					type: "item"
+				}
+				{
+					id: "034650C98D533FD8"
+					item: "botania:corporea_index"
+					type: "item"
+				}
+				{
+					id: "31EA85F95BC1C334"
+					item: "botania:corporea_spark_master"
+					type: "item"
+				}
+			]
+			title: "过敏原AE"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4979C4345BF49D59"]
+			description: [
+				"[W] To Ponder!&r"
+				""
+				"Goodness it's only Tier 0 and it's getting somewhat tricky to keep track of these production lines! &dWhat to do ‽&r"
+				""
+				"By sticking &ndisplay links on smart observers on the output buffers of automated setups&r you can build a &acentralized area&r showcasing the current stock of all items."
+				""
+				"This at a glance will showcase areas of the base &cbottlenecking or failing to produce&r, saving you a lot of wandering about."
+				"{@pagebreak}"
+				"The displays can also be &ddyed&r for fun."
+				""
+				"{image:compression:textures/quests/display.png width:185 height:100 align:center}"
+			]
+			icon: "create:display_board"
+			id: "06082D1481C77AC6"
+			rewards: [
+				{
+					id: "6C2E87BC4B007BC7"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "嗯,是的,扳手市场本季度看起来形势大好"
+			tasks: [
+				{
+					id: "596751B37EBF78B8"
+					item: "create:redstone_link"
+					type: "item"
+				}
+				{
+					id: "15BE6FE464CF417C"
+					item: "create:display_link"
+					type: "item"
+				}
+				{
+					id: "3CAE9AD102D1E579"
+					item: "create:content_observer"
+					type: "item"
+				}
+				{
+					id: "20851C53B7AB67D4"
+					item: "create:display_board"
+					type: "item"
+				}
+			]
+			title: "状态报告!"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3B1C0DC00EC8C081"
+				"3BEACE9F3F1EC3AA"
+			]
+			description: [
+				"到处都是这么多建筑!该怎么处理它们？"
+				""
+				"因为开发团队 &7(一个人)&r 疯了,所有装饰性方块现在都受 &e拆解系统&r 支配!"
+				"{@pagebreak}"
+				"建筑中的装饰元素有 &n2种处理途径&r."
+				""
+				"&l1)&r &b锯切&r 成指定类型的 &e物质球&r."
+				""
+				"&l2)&r &b粉碎&r 成其组成部件."
+				"{@pagebreak}"
+				"&n锯切和粉碎&r 之间的区别确保了任何装饰元素都可以 \"&a重新加工&r\" 成其各自 \"等级&r\" 中的任何其他装饰元素."
+				"{@pagebreak}"
+				"这也意味着装饰元素可以有 &a等级限制&r 的配方,但仍然保持一定的可访问性."
+				""
+				"这里真正的乐趣在于,只要 &b足够幸运地找到&r,你就可以获得远 &cb&e&ey&ao&bn&d&r 你科技水平的材料."
+				""
+				""
+				"&7[So many structures strwen about! What to do with them?]&f"
+				""
+				"&7[Because the dev team (one person) is insane, all decorative blocks are now subject to a scrapping system!]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Decorative elements in structures have 2 routes to processing them.]&f"
+				""
+				"&7[l1) Sawing them into a matter ball of a designated flavor.]&f"
+				""
+				"&7[l2) Smashing them into their component parts.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[The distinction between sawing and smashing ensures that any decorative element can be \"re-rolled\" into any other decorative element of its respective \"level\".]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[This also means decorative elements can have tier-gated recipes but still remain somewhat accessible.]&f"
+				""
+				"&7[The real treat from this as well is that given a lucky enough find you can gain access to materials well beyond your tech level.]&f"
+			]
+			id: "4A8BE783CC23F0B5"
+			rewards: [
+				{
+					id: "2781E3A082852204"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "战利品哥布林的天堂&7[Loot goblin paradise]&f"
+			tasks: [
+				{
+					id: "637001F426E416B8"
+					item: "nyagibits_bytes:ball_plastic_i"
+					type: "item"
+				}
+			]
+			title: "拆解所有战利品&7[Scrapping all that loot]&f"
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4A8BE783CC23F0B5"]
+			description: [
+				"使用切石机或过滤过的机械动力锯,你可以将你的物质球兑换成几乎任何与之相关的其他装饰性方块."
+				""
+				"务必仔细查看JEI!"
+				""
+				""
+				"&7[With a stone cutter or filtered create saw you can exchange your matter balls for practically any other decorative block related to it. ]&f"
+				""
+				"&7[Be sure to check JEI carefully!]&f"
+			]
+			id: "265FD28756CCF3E2"
+			rewards: [
+				{
+					id: "709A6C39D29929FB"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "神奇的 \"拾取输出\" 合成界面&7[The magic \"pick output\" crafting UI]&f"
+			tasks: [
+				{
+					id: "073E7C7C420295D7"
+					item: "minecraft:stonecutter"
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6875017F7DCC9969"]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"滑轮是你在基地中 &n上下移动&r 的低科技解决方案。"
+				""
+				"这些滑轮在创建 \"楼层&r\" 时固有地带有 &c局限性&r，但对于两层建筑来说已经足够好了。"
+				""
+				"&o&7可能在某种巨石采矿活动中很有用&r。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[Pulleys are your low-ish tech solution to getting up and down your base.]&f"
+				""
+				"&7[These inherently come with limitations when it comes to creating \"floors\" but work well enough for 2 story buildings.]&f"
+				""
+				"&7[Probably useful in certain boulder mining activities.]&f"
+			]
+			id: "6413C35ADFAB6CF0"
+			rewards: [
+				{
+					id: "21FBD01587BB7B29"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "……必须先有上升&7[...Must have gone up at some point]&f"
+			tasks: [
+				{
+					id: "006EB1E8E93939B6"
+					item: "create:rope_pulley"
+					type: "item"
+				}
+			]
+			title: "有上升就有……&7[What Goes Down...]&f"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6413C35ADFAB6CF0"]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"通过给绳索滑轮 &e装上黄铜&r，你可以得到一个 &d电梯滑轮&r！"
+				""
+				"电梯滑轮的主要好处是能够 &a创建楼层并直接前往它们&r！请确保 &n仔细查阅这个思索&r。"
+				""
+				"&7&o应该试试以最高速度上升到世界高度然后掉下来，这样你就能在整个下落过程中知道你的末日即将来临&r。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[By brassing up a rope pulley you can get your hands on an elevator pulley!]&f"
+				""
+				"&7[The major benefit of the elevator pulley is the ability to create floors and travel to them directly! Make sure to pay attention to the ponder closely on this one.]&f"
+				""
+				"&7[Should try one at max speed to world height and falling off of it to know your doom is impending the whole way down.]&f"
+			]
+			icon: "create:elevator_pulley"
+			id: "501114EEFCAFA0C6"
+			rewards: [
+				{
+					id: "27F81E2CD4E8BE6A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "充分利用增加的世界高度&7[Taking full advantage of that increased world height]&f"
+			tasks: [
+				{
+					id: "0995503D28F47730"
+					item: "create:elevator_pulley"
+					type: "item"
+				}
+				{
+					id: "5196A2F6F737C5F0"
+					item: "create:contraption_controls"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6794DAE525984B8F"
+					item: "create:redstone_contact"
+					type: "item"
+				}
+			]
+			title: "想去天堂吗？&7[Want to go to Heaven?]&f"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"06082D1481C77AC6"
+				"08D3D407B57B7B3B"
+			]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"火车能够实现完全自动化，&a类似异星工厂风格&r！"
+				""
+				"具体细节取决于你确切的路网布局，嗯，这方面 &c远远超出了一个任务的范围&r。"
+				""
+				"相反，上面的物品有与之关联的 &b思索&r，展示了每个物品在更广泛网络中的作用。"
+				""
+				"根据你希望网络的复杂或简单程度，可以使用 &e部分或全部物品&r 来构建功能性网络。&n&d完全由 &cyou&d！&r"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[Trains have the ability to be fully automated Factorio styled!]&f"
+				""
+				"&7[The specifics of this comes down to your exact network layout and well, that aspect is quite outside the scope of one quest.]&f"
+				""
+				"&7[Instead the items above have ponders tied to them showcasing the roles each plays in a wider network. ]&f"
+				""
+				"&7[Functional networks can be made with a few or all of the items depending on how complex or simple you wish to make it. All up to you!]&f"
+			]
+			icon: "create:schedule"
+			id: "3F078DDC0971F207"
+			rewards: [
+				{
+					id: "5BAAB6C747EECCA7"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "请务必不要让数千吨酸性爆炸物倾倒入环境,谢谢!&7[Be sure to not tip over several thousand tons of acidic exposives into the environment thank you!]&f"
+			tasks: [
+				{
+					id: "46880EB94AE87340"
+					item: "create:track_signal"
+					type: "item"
+				}
+				{
+					id: "1C82CE13C8C30976"
+					item: "create:track_observer"
+					type: "item"
+				}
+				{
+					id: "49D4453B5B8DD5EA"
+					item: "railways:semaphore"
+					type: "item"
+				}
+				{
+					id: "4607D94BAC6DF434"
+					item: "railways:track_coupler"
+					type: "item"
+				}
+				{
+					id: "025179BD5402C5F2"
+					item: "railways:track_switch_andesite"
+					type: "item"
+				}
+				{
+					id: "44646911636ECDFD"
+					item: "railways:buffer"
+					type: "item"
+				}
+				{
+					id: "17A285BB2BDFE4C8"
+					item: "create:schedule"
+					type: "item"
+				}
+				{
+					id: "6DEBC4CDA350F8F9"
+					item: "create:white_postbox"
+					type: "item"
+				}
+				{
+					id: "42973A96C67B2A62"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "高飞钢铁之舞&7[A Ballet Of High Moving Steel]&f"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6875017F7DCC9969"]
+			description: [
+				"&cT&6u&eb&ae&bs&d!&r"
+				""
+				"超级管道是一种&n快速而有趣&r的移动玩家的方式!"
+				"{@pagebreak}"
+				"&d超级管道入口方块&r允许你进入管道,只要其转速至少为&b32&r(&7需256 SU&r)."
+				""
+				"{image:compression:textures/quests/tube_stress.png width:185 height:100 align:center}"
+				""
+				"&a要进入管道&r,只需靠近并按住&n潜行&r,就会被吸进去!"
+				"{@pagebreak}"
+				"或者用&6扳手&r&n右键点击&r管道入口,它会自动抓取你."
+				""
+				"{image:compression:textures/quests/tube_auto.png width:185 height:100 align:center}"
+				""
+				"此模式还会让&e任何生物&r都能进入管道!&7(小心使用)&r"
+				"{@pagebreak}"
+				"管道段本身限制为&n40格&r.放置时只需&n右键点击&r一端,当引导线变&a绿&r时放置另一端即可."
+				""
+				"{image:compression:textures/quests/tube_size.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"管道段可以&6无限连接&r,唯一要求是弯曲处有足够空间."
+				""
+				"{image:compression:textures/quests/tube_chain.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"如果有人想把你困在&c管道地狱&r里,简单&a重新连接&r即可弹出."
+				""
+				"{image:compression:textures/quests/tube_comedy.png width:185 height:100 align:center}"
+				""
+				"&7(这也意味着如果管道在半空中,你或服务器崩溃,你会在半空重生然后很快与地板融为一体.)&r"
+				"{@pagebreak}"
+				"愿你的工厂充满&l&a快乐&r."
+				""
+				"{image:compression:textures/quests/tube_final.png width:185 height:100 align:center}"
+			]
+			id: "47A6AC722E35E179"
+			rewards: [
+				{
+					id: "34DE195E9B1794D2"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "把蜂箱寄给银行前台"
+			tasks: [
+				{
+					id: "094DF6F456402399"
+					item: "create_hypertube:hypertube_entrance"
+					type: "item"
+				}
+				{
+					id: "588FAD2AE37D4DB3"
+					item: "create_hypertube:hypertube"
+					type: "item"
+				}
+			]
+			title: "切,游客"
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["47A6AC722E35E179"]
+			description: [
+				"&d超级管道加速器方块&r通电后会使你在管道中&a移动更快&r."
+				""
+				"{image:compression:textures/quests/tube_hyper.png width:185 height:100 align:center}"
+				""
+				"1)&6加速度&r&n随转速提升&r."
+				""
+				"2)&6可叠加&r."
+				""
+				"3)你可以用惊人的速度&c加载区块&r."
+				""
+				"4)你会被管理员&c&n追杀&r."
+			]
+			id: "375105B06291C374"
+			rewards: [
+				{
+					id: "449E43E0AFD2C627"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "LetsGameItOut 又带来了新一期的《幸福工厂》"
+			tasks: [
+				{
+					id: "5F7FE4445B946230"
+					item: "create_hypertube:hypertube_accelerator"
+					type: "item"
+				}
+			]
+			title: "如何惹毛 &a服务器管理员&f"
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"4979C4345BF49D59"
+				"06082D1481C77AC6"
+				"741704A82A2C1227"
+			]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"虽然这是一笔相当 &e昂贵的投资&r，但这组方块会将你的整个基础设施提升一个档次。"
+				""
+				"与 &d机械动力6.0&r 的物流交互变得相当复杂，我强烈建议仔细研究这些思索。"
+				"{@pagebreak}"
+				"强烈建议在转向ae2之前建立一些 &a基于包裹的物流&r，因为ae2的投资成本更高 &7(第1级开始)。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[While a rather pricy investment, this set of blocks will kick your entire infrastructure up a level.]&f"
+				""
+				"&7[The interactions with Create 6.0's logistics get rather involved, I would highly recommend studying the ponders closely.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[It is highly recommended to set some package-based-logistics before moving to ae2 as the cost investment of ae2 is even higher (start of Tier 1).]&f"
+			]
+			icon: "create:package_frogport"
+			id: "2FC4DA2B196204C7"
+			rewards: [
+				{
+					id: "2F2940A4C5B9AEE9"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "不,你不需要真的青蛙来使用蛙口,请对配方设计有点信心.相反,你奴役了一个雪傀儡&7[No you don't need an actual frog for the frogport, have some faith in the recipe design. Instead you enslave a snow golem]&f"
+			tasks: [
+				{
+					id: "694CECA3FE0BCEE6"
+					item: "create:package_frogport"
+					type: "item"
+				}
+				{
+					id: "2CB2A92F25FA53C9"
+					item: "create:stock_ticker"
+					type: "item"
+				}
+				{
+					id: "72DC1BEC7B1EAADA"
+					item: "create:stock_link"
+					type: "item"
+				}
+				{
+					id: "2860C347798E1663"
+					item: "create:chain_conveyor"
+					type: "item"
+				}
+				{
+					id: "1C4EBEBAF27D5A99"
+					item: "minecraft:chain"
+					type: "item"
+				}
+				{
+					id: "2D05AA019029D54F"
+					item: "create:packager"
+					type: "item"
+				}
+			]
+			title: "稳健物流&7[Robust Logistics]&f"
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2FC4DA2B196204C7"]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"为了进一步运行基于包裹的物流，并真正感受到工厂精神的活力，&d工厂仪表盘&r 将确保工业交响乐生机勃勃。"
+				""
+				"请确保仔细研究 &e思索&r！"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[To further run your package-based-logistics and truly feel the spirit of the factory come to life the Factory Gauge will ensure the symphony of industry is alive and well.]&f"
+				""
+				"&7[Make sure to study the ponder closely!]&f"
+			]
+			id: "652CCCC43895CC57"
+			rewards: [
+				{
+					id: "63CAFB70A2A989CF"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "我们怎么没早点想到这个？&7[Why didn't we think of this sooner?]&f"
+			tasks: [
+				{
+					id: "718E2C3069A3A83B"
+					item: "create:factory_gauge"
+					type: "item"
+				}
+			]
+			title: "72小时工作日&7[72 Hour Work Days]&f"
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"652CCCC43895CC57"
+				"4FB68561130B82C9"
+			]
+			description: [
+				"1个驱动器可存储&a10个单元&r"
+				""
+				"每个单元可携带&n63种独特物品&r."
+				"{@pagebreak}"
+				"单元还可以在&d单元工作台&r中进行升级."
+				""
+				"{image:compression:textures/quests/cell_workbench.png width:185 height:49 align:center}"
+				""
+				"{@pagebreak}"
+				""
+				"这里的&4溢出卡&r与存储总线的工作方式类似,多余输入会&c销毁&r物品并产生&e污染&r."
+				""
+				"{@pagebreak}"
+				""
+				"&d模糊卡&r和&d反相卡&r在工作台的&b单元分区&r机制中发挥作用."
+				""
+				"&b分区&r驱动器意味着它只存储内部过滤器中列出的物品,如下所示."
+				""
+				"{image:compression:textures/quests/partition.png width:185 height:49 align:center}"
+				""
+				"&d模糊卡&r在过滤时会忽略耐久和NBT."
+				""
+				"&d反相卡&r允许磁盘存储过滤器中列出的物品以外的所有物品."
+				"{@pagebreak}"
+				"单元独有的升级是&d均衡分配卡&r."
+				""
+				"{image:compression:textures/quests/equal_distribution.png width:185 height:78 align:center}"
+				""
+				"默认情况下它&c什么都不做&r.但是!当驱动器中&a有两个或更多&r单元时,奇迹就会发生."
+				"{@pagebreak}"
+				"物品会分布!&e大概吧&r……"
+				""
+				"{image:compression:textures/quests/distribute_one.png width:139 height:101 align:center}"
+				"{image:compression:textures/quests/distribute_two.png width:139 height:101 align:center}"
+				""
+				"有点&c磕碜&r,但大部分时候工作得不错."
+				"{@pagebreak}"
+				"哦,驱动器也有&a优先级设置&r,与&b存储总线&r类似.更多细节请查看&n←左侧←&r的任务."
+			]
+			icon: "ae2:item_cell_housing"
+			id: "0BCC4B5B144C4EFA"
+			rewards: [
+				{
+					id: "0821D3D493066DED"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "所有问题都能靠更多存储解决"
+			tasks: [
+				{
+					id: "3B266EAFB1FE7BF2"
+					item: "ae2:drive"
+					type: "item"
+				}
+				{
+					id: "2D638CB27EEBBD14"
+					item: "ae2:item_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "物品类型地狱"
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0D97FCEA76ACC0D1"]
+			description: [
+				"存储总线用于将&b外部容器&r(如&n箱子、包裹&r或&n保险库&r)连接到AE2系统,以便访问其中的物品."
+				""
+				"存储总线还有一些&a独特技巧&r,例如&n优先级指定、过滤&r,甚至&n溢出自动化&r."
+				"{@pagebreak}"
+				"设置优先级只需点击界面&a右上角&r:"
+				""
+				"{image:compression:textures/quests/storage_bus_inv_ui.png width:153 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"然后选择&a数字&r."
+				""
+				"{image:compression:textures/quests/storage_bus_pri_ui.png width:141 height:100 align:center}"
+				""
+				"&b数字越大&r,&n\"优先\"&r,会先尝试将物品&o放入&r容器,&o最后提取&r."
+				""
+				"&d数字越小&r,&c行为相反&r."
+				"{@pagebreak}"
+				"过滤只需从&n物品栏&r或&nJEI&r中将物品拖入界面中的槽位即可."
+				""
+				"这会过滤存储总线&e允许交互&r的物品/流体,&7想必不言自明&r."
+				"{@pagebreak}"
+				"将&c反相卡&r放入升级槽会&n反转&r此行为,允许交互&a所有物品&r&o除了&r过滤器中列出的."
+				""
+				"加入&6模糊卡&r可让你&a切换设置&r,决定存储总线是否将&c不同耐久&r或&cNBT&r的&a相同物品&r视为同类."
+				""
+				"模糊卡的主要用途之一是处理生物农场产出的工具或盔甲等物品."
+				"{@pagebreak}"
+				"加入&4溢出卡&r会自动销毁多余物品."
+				""
+				"如果存储总线&c配置不当&r,这很容易&n意外&r&c删除&r大量物品,因为当驱动器满时,所有新输入都会被&c永久删除&r."
+				""
+				"销毁物品还会产生&e污染&r的问题……"
+				"{@pagebreak}"
+				"&6容量卡&r……就是那么个东西."
+				""
+				"你可以过滤更多物品.就这样."
+				"{@pagebreak}"
+				"存储总线已经能做很多事情了,界面&a←左侧←&r的按钮还有独特功能!"
+				"{@pagebreak}"
+				"&d分区存储&r(显示为&n扳手图标&r)可以通过查看容器内已有的物品来设置总线过滤器."
+				""
+				"{image:compression:textures/quests/storage_bus_partition.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"&d报告不可访问物品&r是&n是/否&r开关,让你选择网络中是否仍能查看容器中不属于过滤器的物品."
+				""
+				""
+				"{image:compression:textures/quests/storage_bus_report_no.png width:185 height:100 align:center}"
+				"{image:compression:textures/quests/strorage_bus_report_yes.png width:185 height:79 align:center}"
+				""
+				"{@pagebreak}"
+				"&d过滤操作&r可在以下模式间切换:"
+				""
+				"&n导入和导出时均过滤&r"
+				""
+				"{image:compression:textures/quests/storage_bus_filter__both.png width:185 height:100 align:center} "
+				""
+				"&n仅导入时过滤&r"
+				""
+				"{image:compression:textures/quests/storage_bus_filter_out.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"最后是&d输入输出模式&r."
+				"可在以下模式间切换:"
+				""
+				"&n双向&r"
+				""
+				"{image:compression:textures/quests/storage_bus_io_bi.png width:185 height:100 align:center}"
+				""
+				"&n仅插入&r"
+				""
+				"{image:compression:textures/quests/storage_bus_io_insert.png width:185 height:100 align:center}"
+				""
+				"&n仅提取&r"
+				""
+				"{image:compression:textures/quests/storage_bus_io_extract.png width:185 height:100 align:center}"
+			]
+			id: "5CD2858BBC7FAF3A"
+			rewards: [
+				{
+					id: "3F71F6E733E77645"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "不,不是那样!别往歪处想"
+			tasks: [
+				{
+					id: "1E560294F6CE7C6A"
+					item: "ae2:storage_bus"
+					type: "item"
+				}
+			]
+			title: "暴露你的库存"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"5CD2858BBC7FAF3A"
+				"0BCC4B5B144C4EFA"
+			]
+			description: [
+				"存储总线已经够强了,它们还与&6接口&r有着另一个&a独特且非常强大&r的交互方式."
+				""
+				"&c子&6网&eb&a网&be&dt&cs&r!"
+				""
+				"{image:compression:textures/quests/subnetting.png width:177 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				""
+				"{image:compression:textures/quests/subnetting.png width:177 height:100 align:center}"
+				""
+				"这里展示的是两个网络."
+				"&b蓝色&r和&c红色&r."
+				""
+				"&b蓝色&r网络通过&a存储总线&r连接到&c红色&r网络上的一个接口.两个网络本身是分离的,仅通过&6石英纤维&r&7(仅供电)&r桥接."
+				"{@pagebreak}"
+				"在此例中,&b蓝色&r网络可以看到&c红色&r网络有驱动器,并能从中提取物品."
+				""
+				"{image:compression:textures/quests/subnetting.png width:177 height:100 align:center}"
+				""
+				"而&c红色&r网络无法看到&b蓝色&r网络,因为子网交互是单向的."
+				"{@pagebreak}"
+				"此机制有许多用途.主要用途之一是&n扩展主控制器的一个通道能做的事情&r,几乎达到&6无限&r."
+				""
+				"无需从主控制器直接连接,&n单个通道&r可用于子网连接到另一个&a专用于某个流程&r的系统."
+				"{@pagebreak}"
+				"这也意味着子网可以&6无限链接&r到更多子网."
+				""
+				"请小心使用,嵌套过深会导致&c性能问题&r.大多数情况下子网应保持&n1-2层&r深度."
+			]
+			id: "7936F216A34BA9EC"
+			rewards: [
+				{
+					id: "37019D69C91CC504"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "超级Soaryn驱动器!TPS:&c1.07"
+			tasks: [
+				{
+					id: "0B00CA2ABD4BC850"
+					item: "ae2:interface"
+					type: "item"
+				}
+				{
+					id: "67B02B8DAFC5EEB2"
+					item: "ae2:storage_bus"
+					type: "item"
+				}
+			]
+			title: "子网中的子网中的子网中的……"
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["438276B3F0F5F994"]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"机械动力自带其自己的 &cw&eo&en&ad&be&dr&cf&eu&el &a&b&d&ci&et&ei&ao&bn&ds&r 红石系统。"
+				""
+				"请务必查看它们的 &l思索&r，了解 &a关于如何建造&f 来使用它们！"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[Create comes with its own wonderful additions to redstone.]&f"
+				""
+				"&7[Be sure to check out their lponders for information on how to use them!]&f"
+			]
+			id: "21EAF6135B6C068F"
+			rewards: [
+				{
+					id: "47C56625B34C48AE"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "一旦开始使用这些,你就停不下来了&7[Once you start using these you won't stop]&f"
+			tasks: [
+				{
+					id: "0D93A5357B9F9243"
+					item: "create:pulse_repeater"
+					type: "item"
+				}
+				{
+					id: "59A3BB1C8403BF29"
+					item: "create:pulse_extender"
+					type: "item"
+				}
+				{
+					id: "2DFF00145953BD4D"
+					item: "create:pulse_timer"
+					type: "item"
+				}
+				{
+					id: "1A1506A9773C66B3"
+					item: "create:powered_latch"
+					type: "item"
+				}
+				{
+					id: "46BB3875899E7C24"
+					item: "create:analog_lever"
+					type: "item"
+				}
+			]
+			title: "机械动力是一个红石模组&7[Create is a Redstone Mod]&f"
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["21EAF6135B6C068F"]
+			description: [
+				"红石固然不错,但有时其物理 &c体积&r 会妨碍现有机器."
+				""
+				"别担心,有一种叫做 &e&n&a红石模块&f&r 的小东西可以被切割成令人眼花缭乱的紧凑逻辑红石组件.更多信息请查看 &a← 左侧 ←&r 的任务."
+				""
+				"该模块本身自带一个 &l思索&r,解释与 &b老式改进&r 机械的交互."
+				""
+				""
+				"&7[Redstone is fine and all but sometimes the physical bulk can get in the way of existing machines.]&f"
+				""
+				"&7[Worry not for the a little item known as a Redstone Module can be cut up into a dizzying array of compact logical redstone components. More in the quest on the ← left ←.]&f"
+				""
+				"&7[The module itself comes with a lponder explaining interactions with Vintage Improvement machinery.]&f"
+			]
+			id: "55D9685F3A80E054"
+			rewards: [
+				{
+					id: "6704DAF9F9B6581B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "祝你好运,配方&7[Good luck with the recipe]&f"
+			tasks: [
+				{
+					id: "62450779B19290E7"
+					item: "vintageimprovements:redstone_module"
+					type: "item"
+				}
+			]
+			title: "获取一些严肃红石&7[Getting Some SERIOUSstone]&f"
+			x: 5.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"438276B3F0F5F994"
+				"0BCC4B5B144C4EFA"
+			]
+			description: [
+				"&d电平发射器&r用于根据AE2系统中&a直接&r存储的物品/流体数量来激活或停用设备."
+				""
+				"此处以&6红石卡&r和&6输出总线&r为例.但请记住,这同样适用于其他可插入红石卡的红石或总线/IO设备."
+				"{@pagebreak}"
+				"Level Emitters themselves do not consume channels &7(More information on channels in Tier 1 [The Heart and the Brain])&r."
+				""
+				"This allows them to be slapped &6basically anywhere&r in your network, opening up a lot of &aautomation&r capacity."
+				"{@pagebreak}"
+				"For this usecase we have this setup where a &n&6level emitter&r&r is pointed &oat&r an &n&bexport bus&r&r."
+				""
+				"{image:compression:textures/quests/level_emitter.png width:185 height:100 align:center}"
+				""
+				"&7The purple block is a creative mode block, you can ignore that&r"
+				"{@pagebreak}"
+				"Here we have a level emitter set to look at the amount of &acharcoal&r in the system. The amount of charcoal is set to &n100&r."
+				""
+				"{image:compression:textures/quests/level_emitter_no_hover.png width:185 height:70 align:center}"
+				""
+				"The behavior the level emitter is dependent on the setting toggled on the little &credstone torch&r to the left."
+				""
+				"{@pagebreak}"
+				"The default mode is to emit a signal when the amount of the item in the system is &b≥(n)&r where &b(n)&r is the number you set the emitter to."
+				""
+				"{image:compression:textures/quests/level_emitter_above_or_equal.png width:185 height:70 align:center}"
+				""
+				"In this case this means the &dlevel emitter&r will send out a &credstone signal&r when &o100 &o&nor more&r&r charcoal is in the network."
+				"{@pagebreak}"
+				"Toggling the torch gives you inverted behavior where the signal will be sent when the amount of items is &b<(n)&r."
+				""
+				"{image:compression:textures/quests/level_emitter_below.png width:185 height:65 align:center}"
+				""
+				"It is important to note here that it is strictly only &o&6less than&r&r and not &o&eless than or equal to&r."
+				""
+				"{@pagebreak}"
+				""
+				"Now for the actual interaction with the &bexport bus&r."
+				""
+				"{image:compression:textures/quests/export_redstone_card.png width:185 height:83 align:center}"
+				""
+				"For the export bus to respond to the &dlevel emitter&r it will need a redstone card installed."
+				"{@pagebreak}"
+				""
+				"The &bexport bus&r itself has several &7(4)&r ways to respond to a redstone signal. The next few pages will go over them."
+				""
+				"{@pagebreak}"
+				"First mode &6Always Active&r will &centirely ignore redstone&r. For this example this is entirely useless, but is the default mode."
+				""
+				"{image:compression:textures/quests/export_redstone_card_one.png width:185 height:84 align:center}"
+				""
+				"{@pagebreak}"
+				"Second mode &6Active Without Signal&r will &cdisable&r the export bus whenever a signal is applied. &7And visa-versa it will &aenable&r &7the export bus on the lack of a signal."
+				""
+				"{image:compression:textures/quests/export_redstone_card_two.png width:185 height:84 align:center}"
+				""
+				"{@pagebreak}"
+				"Third mode &6Active With Signal&r is the inverted behavior of the second mode where the export bus will be &aenabled&r only when a signal is applied and &cdisabled&r otherwise."
+				""
+				"{image:compression:textures/quests/export_redstone_card_three.png width:185 height:84 align:center}"
+				""
+				"{@pagebreak}"
+				"Fourth mode &6Activate Once Per Pulse&r will trigger the export bus to run &e&nonly once&r per pulse of signal."
+				""
+				"{image:compression:textures/quests/export_redstone_card_four.png width:185 height:84 align:center}"
+				""
+				"It is important to note here that the amount of &bAcceleration Cards&r will change the actual volume of items sent during the pulse."
+				"{@pagebreak}"
+				"Minor note, the &dlevel emitter&r can also take &bfuzzy cards&r that work much in the same way as other devices mentioned prior."
+			]
+			id: "5453F57FB425DD00"
+			rewards: [
+				{
+					id: "3609C6F14F20ACDE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "万物有序,各归其位"
+			tasks: [
+				{
+					id: "1C32D7418CD7F182"
+					item: "ae2:redstone_card"
+					type: "item"
+				}
+				{
+					id: "730888D8C47F5A08"
+					item: "ae2:level_emitter"
+					type: "item"
+				}
+			]
+			title: "数字红石"
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["06082D1481C77AC6"]
+			description: [
+				"当缓冲区输出满时,&d比较器&r可以帮助你&e关闭机器&r."
+				""
+				"&l为什么这很重要？&r"
+				"很多设置不会&c自动停止&r,因为它们会在世界中生成&b物品实体&r,而电脑&o&e在物理上受到宇宙定律的限制&r&r,无法处理&c地上几万块圆石&r,导致服务器管理员会&o把他们的拇指插进你的眼眶&r."
+				""
+				"&n下一页的简单设置.&r"
+				"{@pagebreak}"
+				"这个简单设置需要&b1个比较器&r和&b1个模拟拉杆&r."
+				""
+				"{image:compression:textures/quests/simple_comparator.png width:185 height:100 align:center}"
+				""
+				"如图所示,比较器设为&6&n比较模式&r&r,侧面信号强度为15时,只有箱子&a完全装满才会输出&r."
+				""
+				"如果希望箱子里物品较少时机器就停止,只需将比较器切换到&6&n减法模式&r并降低拉杆的输出信号即可."
+				"{@pagebreak}"
+				"看到了吧,并不难.现在,请别搞崩服务器 <3"
+				""
+				"&7注意:&a铁箱子&f无法与比较器兼容,抱歉!"
+			]
+			icon: "minecraft:comparator"
+			id: "438276B3F0F5F994"
+			rewards: [
+				{
+					id: "3551546A1D0AB000"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "这里有张图,别怕比较器.它们咬不了你多少."
+			tasks: [
+				{
+					id: "297D2B5DD1C8BCD1"
+					item: "minecraft:comparator"
+					type: "item"
+				}
+				{
+					id: "156B31FFCDDDC275"
+					item: "create:analog_lever"
+					type: "item"
+				}
+			]
+			title: "预防卡顿机"
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["438276B3F0F5F994"]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"有一个与比较器不兼容的容器？或者只是想要更 &a紧凑的监控&r？"
+				""
+				"&d阈值开关&r 和 &d智能观察器&r 可以满足你的需求。&b查看这些思索吧！&r"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[Have an inventory that doesn't play well with comparators? Or simply want more compact monitoring?]&f"
+				""
+				"&7[The Threshold Switch and Smart Observer have got you covered. Check out the ponders!]&f"
+			]
+			icon: "create:content_observer"
+			id: "1D17CE10B4749AD8"
+			rewards: [
+				{
+					id: "52F487B5C88DCBDD"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "显然它们能做的更多,但这里主要是关于红石逻辑&7[These do more obviously, but here, it's about redstone logic]&f"
+			tasks: [
+				{
+					id: "0552579817C9D71E"
+					item: "create:stockpile_switch"
+					type: "item"
+				}
+				{
+					id: "7CC5261A4B91B134"
+					item: "create:content_observer"
+					type: "item"
+				}
+			]
+			title: "防卡顿,但紧凑&7[Anti-Lag, but Compact]&f"
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["55D9685F3A80E054"]
+			description: [
+				"&d红石计划&r 提供了多种 &b单方块逻辑&r 组件."
+				""
+				"&e最终这些会获得合适的思索&r,但为了不 &c重写计算机科学教科书的章节&r,对于这些门电路,简单地谷歌搜索 &n&l真值表&r 并从那里开始会很有帮助."
+				""
+				"祝你好运!"
+				""
+				""
+				"&7[ProjectRed comes equiped with a wide selection of single-block-logic components.]&f"
+				""
+				"&7[Eventually these will get proper ponders but in the effort to not re-write sections of a comp sci textbook it will be helpful to simply google lTruth Tables and go from there for these gates.]&f"
+				""
+				"&7[Good luck!]&f"
+			]
+			id: "60DF2A2BCD2D9D93"
+			rewards: [
+				{
+					id: "36792512483A7010"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "所有组件合成方式相同!尽情享受!&7[All components crafted the same! Enjoy!]&f"
+			tasks: [
+				{
+					id: "33F7ADA68AD3F667"
+					item: "projectred_integration:timer_gate"
+					type: "item"
+				}
+			]
+			title: "紧凑逻辑之美&7[Compact Logic Goodness]&f"
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["48A8F46D3E54FD28"]
+			description: [
+				"&b红色合金线&r,&7尤其是其 \"框架\" 版本&r,在你的工厂中是&a无价之宝&r,原因很简单."
+				""
+				"{image:compression:textures/quests/pr_wire.png width:185 height:100 align:center}"
+				""
+				"红色合金线没有信号衰减!"
+			]
+			id: "636384B8E591917C"
+			rewards: [
+				{
+					id: "3243C9BD45FC5440"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "在1级时这些非常便宜"
+			tasks: [
+				{
+					id: "4A36239C4C798D6F"
+					item: "projectred_transmission:red_alloy_wire"
+					type: "item"
+				}
+			]
+			title: "屋顶和墙上的红石"
+			x: 6.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["438276B3F0F5F994"]
+			description: [
+				"&6齿轮方块&r是一种有用的组件,允许红石信号向任意方向传递."
+				""
+				"{image:compression:textures/quests/sup_cog_1.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"只要齿轮方块&6互相接触&r,信号就会传播."
+				""
+				"{image:compression:textures/quests/sup_cog_2.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"需要注意的是一个&e重要限制&r:齿轮方块仍然会&c按方块损失信号强度&r,和普通红石粉一样."
+				""
+				"{image:compression:textures/quests/sup_cog_3.png width:185 height:100 align:center}"
+			]
+			id: "48A8F46D3E54FD28"
+			rewards: [
+				{
+					id: "79BB2A3F33D1CCC3"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "嘿嘿,齿轮方块"
+			tasks: [
+				{
+					id: "4E8C34538ABD0DAB"
+					item: "supplementaries:cog_block"
+					type: "item"
+				}
+			]
+			title: "红石,但是做成方块"
+			x: 6.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"55D9685F3A80E054"
+				"636384B8E591917C"
+				"1405F87224E16FB7"
+			]
+			description: [
+				"即使有16种颜色的线并排放置,&n物理占用空间&r仍然是个问题."
+				""
+				"幸运的是,将&c红石模块&r放入切石机处理一下,就能得到捆绑线."
+				"{@pagebreak}"
+				"捆绑线&7如下图所示&r,可以连接绝缘线并承载来自这些线的信号."
+				""
+				"{image:compression:textures/quests/pr_wire_bundled.png width:185 height:100 align:center}"
+				""
+				"捆绑线可以同时承载所有颜色类型的&a独立信号&r,从而实现非常紧凑的红石布线."
+				"{@pagebreak}"
+				"此外,捆绑线本身还可以通过&b炼金催化剂魔力池&r处理,为捆绑线指定一种颜色类型."
+				""
+				"以防你出于某些原因需要将一个4x4的通道中传输&6256种独立的红石信号&r……"
+			]
+			id: "1D2A5BA88EDCE162"
+			rewards: [
+				{
+					id: "2D4AFB2F530ECF13"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "这信息密度肯定够了吧？"
+			tasks: [
+				{
+					id: "12ACD7DDC5F3B591"
+					item: "projectred_transmission:neutral_bundled_wire"
+					type: "item"
+				}
+			]
+			title: "总线上的数据发出 &a哔波哔波&f 嘀"
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["636384B8E591917C"]
+			description: [
+				"线缆混搭在游戏早期虽然不错,但很快就会达到&c无法管理&r的程度."
+				""
+				"{image:compression:textures/quests/pr_wire_color.png width:185 height:100 align:center}"
+				""
+				"幸运的是,将线浸入带有&6炼金催化剂&r的&b魔力池&r中,可以给线包上彩色绝缘层.再次浸泡会&n改变&r颜色."
+				"{@pagebreak}"
+				"&n两种不同颜色&r的线会保持分离,从而实现更&a紧凑的布线&r."
+				""
+				"{image:compression:textures/quests/pr_wire_color.png width:185 height:100 align:center}"
+			]
+			icon: "botania:alchemy_catalyst"
+			id: "1405F87224E16FB7"
+			rewards: [
+				{
+					id: "010FFD04B10233E4"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "听着,如果你需要这么多红石能量,你现在肯定已经搭建好植物魔法了"
+			tasks: [
+				{
+					id: "3CF9BB99F42ACF95"
+					item: "botania:alchemy_catalyst"
+					type: "item"
+				}
+				{
+					id: "484B2DBBE0F0E5B3"
+					item: "projectred_transmission:white_insulated_wire"
+					type: "item"
+				}
+			]
+			title: "多彩技术线"
+			x: 6.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6875017F7DCC9969"]
+			description: [
+				"探索时随身携带滑翔翼非常有用,因为各个生物群系中&e地形起伏不定、突然变化&r."
+				""
+				"滑翔翼与&6营火&r还有独特的互动:营火产生的上升气流可以被&a乘着上升&r."
+				"{@pagebreak}"
+				"值得注意的是,&e尽管烟雾看起来更大&r,但底部放有&6干草捆&r的营火&c并不会提供更高的上升高度&r."
+				""
+				"{image:compression:textures/quests/glider_air_lift.png width:185 height:100 align:center}"
+			]
+			id: "2051A8DBD7855C03"
+			rewards: [
+				{
+					id: "5C5CAF83CCE94AFD"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "你是雷云中那把带着钥匙的风筝"
+			tasks: [
+				{
+					id: "1DE7B6AA12C90895"
+					item: "minecraft:campfire"
+					type: "item"
+				}
+				{
+					id: "7A03957DD5B97DD4"
+					item: {
+						Count: 1
+						id: "vc_gliders:paraglider_netherite"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "娱乐性坠落"
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4979C4345BF49D59"]
+			description: [
+				"[W] 要思索！&r"
+				""
+				"这组方块是你使用Corporea移动物品的骨干。"
+				""
+				"每个单独的方块都相当复杂，但多亏了 &dReal_Septicake&r，它们都有了思索。尽情享受吧！"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[This set of blocks is your backbone to moving items around with corporea.]&f"
+				""
+				"&7[Each individual block is rather involved but thanks to Real_Septicake they have ponders. Enjoy!]&f"
+			]
+			icon: "botania:corporea_crystal_cube"
+			id: "5BE8366BFF85CE9D"
+			rewards: [
+				{
+					id: "39A08D4CEF78D9E1"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "只是有点复杂&7[Only Slightly Complicated]&f"
+			tasks: [
+				{
+					id: "4484931282F0D171"
+					item: "botania:corporea_funnel"
+					type: "item"
+				}
+				{
+					id: "58900661C886EA6B"
+					item: "botania:corporea_interceptor"
+					type: "item"
+				}
+				{
+					id: "796BBD9A4B116A3E"
+					item: "botania:corporea_retainer"
+					type: "item"
+				}
+				{
+					id: "31DA431650FD5D93"
+					item: "botania:corporea_crystal_cube"
+					type: "item"
+				}
+			]
+			title: "这里那里无处不在&7[This There Overthere Everywhere]&f"
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7936F216A34BA9EC"]
+			description: [
+				"有趣的是,存储总线&o并非唯一&r能暴露AE网络内容的物品."
+				""
+				"接口上的&d火花&r&7(来自植物魔法)&r可以暴露该网络的整个库存."
+				""
+				"{image:compression:textures/quests/spark_interface.png width:185 height:100 align:center}"
+				""
+				"在接口中存放特定物品会导致火花&o只&r看到这些物品,而不是整个库存."
+			]
+			id: "37122B138026B67F"
+			rewards: [
+				{
+					id: "549904E916AE1441"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "不,我是说科技与科技的交叉.&d植物魔法&f是一个科技模组"
+			tasks: [
+				{
+					id: "5EA961A021F19294"
+					item: "ae2:interface"
+					type: "item"
+				}
+				{
+					id: "6C7C9CC02E9C884E"
+					item: "botania:corporea_spark"
+					type: "item"
+				}
+			]
+			title: "魔法科技交叉"
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5453F57FB425DD00"]
+			description: [
+				"&d&aP2P通道&f&r,也称为&n点对点隧道&r,是一种通过你的网络将各种东西传输&a任意远距离&r的方法."
+				""
+				"本任务重点介绍其在&c红石信号&r方面的用途,但值得注意,P2P隧道可以配合多种不同的&b\"介质\"&r."
+				""
+				"&7Attachment types can be viewed by clicking the p2p in the quest above and looking for the JEI entry &n[P2P Tunnel Attunement]&r."
+				"{@pagebreak}"
+				"&lSo why care about p2p redstone?&r"
+				""
+				"Bases here tend to &eswell in size&r very very quickly, and many &abiome-specific interactions&r will cause sprawling infrastructure many &dhundreds or thousands of blocks&r from the centralized area."
+				""
+				"Create's redstone link has a &crange limit&r of &n256 blocks in radius&r. Which, while usually fine for bases, &cwon't be enough long term&r."
+				"{@pagebreak}"
+				"In this example we will simply be pointing a &dlevel emitter&r into a &bp2p tunnel on the &n← left ←&r with the other side of the &6tunnel off to the &n→ right →&r. "
+				""
+				"{image:compression:textures/quests/p2p_redstone.png width:185 height:100 align:center}"
+				""
+				"This distance can be &aarbitrarily long&r or even &athrough quantum rings&r. But for the sake of the diagram, it is nearby."
+				""
+				"{@pagebreak}"
+				""
+				"By default a placed p2p tunnel will be attuned to connect to &nae2 cables&r. "
+				""
+				"To change this to &credstone attunement&r, simply &nright click&r the p2p tunnel with any listed item under the &aredstone-attunement-forge-tag&r as seen on the &nfollowing pages&r or in JEI."
+				"{@pagebreak}"
+				"{image:compression:textures/quests/p2p_redstone_tag_one.png width:130 height:185 align:center}"
+				"{image:compression:textures/quests/p2p_redstone_tag_two.png width:130 height:185 align:center}"
+				"{@pagebreak}"
+				"{image:compression:textures/quests/p2p_redstone_tag_three.png width:130 height:185 align:center}"
+				"{image:compression:textures/quests/p2p_redstone_tag_four.png width:130 height:185 align:center}"
+				"{@pagebreak}"
+				"{image:compression:textures/quests/p2p_redstone_tag_five.png width:130 height:185 align:center}"
+				""
+				"&6Note:&r This tag list is significantly expanded from base Ae2 and is subject to updates."
+				"{@pagebreak}"
+				"With that out of the way let's actually &ouse&r these tunnels!"
+				""
+				"You'll want to place &62&r P2P tunnels onto an ME cable line and &nattune&r them to redstone signals"
+				""
+				"{image:compression:textures/quests/p2p_memory_one.png width:185 height:100 align:center}"
+				""
+				"&7Their exact positions does not matter but they &l&n&amust&r &7exist on the same network. P2P tunnels also &c&nwill not function&r &7between subnets."
+				""
+				"{@pagebreak}"
+				""
+				"By default the tunnels &cdon't know to talk to each other&r. To link them together you'll use a &bmemory card&r."
+				""
+				"{image:compression:textures/quests/p2p_memory_two.png width:185 height:100 align:center}"
+				""
+				"To use the memory card simply &nshift + right-click&r the side of the tunnel you wish to be the &ainput&r. &7More on this later&r."
+				"{@pagebreak}"
+				"When you do this you will see a &npopup&r letting you know a new configuration has been &acreated and copied&r to the memory card. You will also see a visual update on the &ncard and tunnel&r showing the frequency that has been copied."
+				""
+				"{image:compression:textures/quests/p2p_memory_four.png width:185 height:100 align:center}"
+				""
+				"You can also see above on the \"what am I looking at\" overlay that the tunnel itself has a frequency listed. Here it is &l0&a5&8F&e4&r."
+				""
+				"{image:compression:textures/quests/p2p_jade.png width:185 height:78 align:center}"
+				"{image:compression:textures/quests/p2p_memory_five.png width:185 height:67 align:center}"
+				"{@pagebreak}"
+				"To designate an &coutput&r side simply &nright-click&r another tunnel."
+				""
+				"{image:compression:textures/quests/p2p_memory_three.png width:185 height:100 align:center}"
+				""
+				"Something to note here. The redstone line &cdidn't instantly update&r. This will happen sometimes and requires the &ainput&r side to be updated to register properly."
+				"{@pagebreak}"
+				"When &bproperly updated&r you now have a tunnel of redstone signal!"
+				""
+				"{image:compression:textures/quests/p2p_memory_six.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"A fun feature of p2p tunnels is, despite only allowing 1 &ainput&r, you can have an &6arbitrary amount of &r&coutputs&r!"
+				""
+				"{image:compression:textures/quests/p2p_memory_seven.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"Another &efeature/limitation&r of p2p redstone is the fact that the tunnels are &emonodirectional&r in their signal sending. Meaning a side designated as &coutput&r can not send the signal backwards. &n&lOnly&r the &ainput&r side can send a signal through."
+				""
+				"{image:compression:textures/quests/p2p_memory_eight.png width:185 height:100 align:center}"
+				"{@pagebreak}"
+				"An important note to make is that modded redstone items can often have &eweird and inconsistent behavior&r with p2p tunnels. It is &nvery important&r to test these interactions before planning out a build."
+				"{image:compression:textures/quests/p2p_weird_connections.png width:185 height:100 align:center}"
+			]
+			id: "4E29F03DB5A55935"
+			rewards: [
+				{
+					id: "31B6E549B18E16FD"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "适用于你不小心把超级计算机建在基地错误一侧的所有情况"
+			tasks: [
+				{
+					count: 2L
+					id: "1FA8F14AB2CD039F"
+					item: "ae2:me_p2p_tunnel"
+					type: "item"
+				}
+				{
+					id: "23FF54A829B4335B"
+					item: "ae2:memory_card"
+					type: "item"
+				}
+			]
+			title: "超级&a魔法木告示牌&f虫洞"
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["55D9685F3A80E054"]
+			description: [
+				"&c红线&r方块是一种相当神秘而高级的方式来对接基地中的自动化设施."
+				""
+				"这组方块能够链接到&6&n范围内&r&r的方块,并根据绑定容器的类型以不同方式与这些方块交互."
+				"{@pagebreak}"
+				"重要的是,&c红线方块&r &n不能&r互相链接.讽刺的是,这反而成了它们的&a一个优点&r,稍后会详述."
+				"{@pagebreak}"
+				"为了演示,手中会拿着一把&a森林法杖&r,以渲染连接到示例容器/方块的&c红线连接&r."
+				"{@pagebreak}"
+				"&c红线容器&r可以连接到容器&7(如箱子)&r,基本上&a可以假装成那个容器&r."
+				""
+				"{image:compression:textures/quests/rs_cont_one.png width:185 height:100 align:center}"
+				""
+				"实际上,这意味着&c红线容器&r现在可以作为容器的&b输入/输出&r,而容器本身不会被漏斗或其他东西触碰."
+				"{@pagebreak}"
+				"有趣的一点是:如果&c红线容器&r和箱子&n都&r有输出漏斗,&c默认的原版规则&r仍然适用."
+				""
+				"{image:compression:textures/quests/rs_cont_two.png width:185 height:100 align:center}"
+				""
+				"如上图所示,物品将优先根据&b原版漏斗规则从箱子侧输出&r."
+				""
+				"如果物品&a直接大量&r存入箱子,物品甚至会平分到两个输出端."
+				""
+				"&7附带说明:因为红石是魔鬼发明的,输出行为可能会在重新登录后改变.&r"
+				""
+				"{@pagebreak}"
+				"&c红线容器&r还能处理各种模组物流系统的输入/输出."
+				""
+				"{image:compression:textures/quests/rs_cont_three.png width:185 height:100 align:center}"
+				"{@pagebreak}"
+				"&c红线发射器&r是&c红线容器&r的一个特殊版本,可以与&6发射器&r和&6投掷器&r交互."
+				""
+				"{image:compression:textures/quests/rs_disp.png width:185 height:100 align:center}"
+				""
+				"除了物品输入输出外,这个方块在被充能时&b可以激活&r发射器和投掷器——&a远程激活&r!"
+				"{@pagebreak}"
+				"&c红线比较器&r可以获取所连接容器的&6比较器输出&r."
+				""
+				"{image:compression:textures/quests/rs_comp.png width:185 height:100 align:center}"
+				""
+				"在容器的每个面都已被其他东西占用的情况下,这尤其有用."
+				"{@pagebreak}"
+				"&c红线施肥器&r有点另类.这个方块可以远程&a对作物使用骨粉&r."
+				""
+				"{image:compression:textures/quests/rs_nutr_one.png width:185 height:100 align:center}"
+				""
+				"这里展示的一个重要细节是:&c施肥器&r瞄准的是&b作物&r,而&n不是&r&6耕地&r."
+				"{@pagebreak}"
+				"这看起来可能没什么用,但要记住,原版中各种树木常常因为&e晦涩的方向规则&r而无法正常生长.此外,许多模组树木在生长时倾向于&c覆盖掉一些方块&r."
+				""
+				"{image:compression:textures/quests/rs_nutr_two.png width:185 height:100 align:center}"
+				""
+				"所以,通过一些&c红线发射器&r的链式连接,实际的生长机制可以与作物分离开.&4不知道之后会不会有什么特别危险的东西需要用到这个……&r"
+				"{@pagebreak}"
+				"&c红线欺骗器&r比其他红线组件复杂得多,以至于本任务线的一半内容都是关于&c欺骗器&r的."
+				""
+				"{image:compression:textures/quests/rs_spoof_one.png width:185 height:100 align:center}"
+				""
+				"简而言之,欺骗器可以&a将一朵花的效果&r转移到另一朵花或蘑菇上."
+				""
+				"上面你可以看到一朵&b小型变形花&r被欺骗到一朵&6神秘白花&r上."
+				""
+				"但实际上,事情变得&e复杂起来&r……&7(这是提示你翻页了)&r"
+				"{@pagebreak}"
+				"首先要搞清楚一个重要事实:&e功能花或产能花&r &n不能&r被&e欺骗&r."
+				""
+				"{image:compression:textures/quests/rs_spoof_two.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"如下图所示,&n正在产能或功能的花&r会被其他欺骗器&c忽略&r,转而瞄准它们前方的花&7(如果在范围内)&r."
+				""
+				"{image:compression:textures/quests/rs_spoof_three.png width:185 height:100 align:center}"
+				"{@pagebreak}"
+				"最初的一个绝佳用途是将花朵自动化中的&c危险部分&r与你的&6昂贵花朵&r分离开."
+				""
+				"{image:compression:textures/quests/rs_entro_one.png width:185 height:100 align:center}"
+				""
+				"上图是一朵&b熵玫瑰&r被欺骗到白花上.在这朵白花旁引爆TNT,其效果&n与&b熵玫瑰&r本身旁爆炸&n完全相同&r."
+				"{@pagebreak}"
+				"更进一步,由于欺骗器&7(或一般意义上的红线容器)&r不能互相链接,你可以&n将它们排成一排&r,多个欺骗器指向同一朵花,因为它们会互相忽略."
+				""
+				"{image:compression:textures/quests/rs_entro_two.png width:185 height:100 align:center}"
+				""
+				"看到这里,某只&6水禽&r可能会忍不住问……它&c堆&6叠&e吗&a？&b它&d堆&c叠&6吗&e？&a它&b堆&c叠&r？"
+				"{@pagebreak}"
+				"答案是:&6&o是的,当然可以&r.最多8格远&7(红线方块的范围限制)&r."
+				""
+				"{image:compression:textures/quests/rs_goose.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"回到熵玫瑰的话题上.没错,&c衰变&r仍然按预期工作.设置时请记住这一点."
+				""
+				"{image:compression:textures/quests/rs_entro_three.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"似乎欺骗器做的还不够.还有……"
+				"&l&c多&6重&e欺&a骗&b!&d&r &e:thunder_sound_effect:&r"
+				""
+				"{image:compression:textures/quests/rs_multi_one.png width:185 height:100 align:center}"
+				""
+				"上面我们看到一朵白花上&n被欺骗了两种不同的花&r."
+				""
+				"一朵&b小型变形花&r和一朵&6云草花&r."
+				"{@pagebreak}"
+				"坦白说,这是一个糟糕的机制演示,因为&6云草花&r没有按预期被欺骗.这个例子更多是为了激发&d脑洞&r."
+				""
+				"{image:compression:textures/quests/rs_multi_two.png width:185 height:100 align:center}"
+				""
+				"{@pagebreak}"
+				"最后是最奇怪的红线方块——&c红线拦截器&r."
+				""
+				"{image:compression:textures/quests/rs_int_one.png width:185 height:100 align:center}"
+				""
+				"拦截器基本上充当一个&n远程观察者&r,每当玩家与一个\"&e足够高级的方块&r\"进行交互时,它会发出一个1刻的脉冲."
+				"{@pagebreak}"
+				"这里\"&e足够高级的方块&r\"是一个比通常触发观察者的范围更广的术语.下面我们可以看到&a一个熔炉&r被绑定到了拦截器上,&n而通常&r打开熔炉并不会触发观察者."
+				""
+				"{image:compression:textures/quests/rs_int_two.png width:185 height:100 align:center}"
+				""
+				"拦截器的用途相对有限,但嘿,你可以用它设计出&6疯狂的隐藏激活机制&r."
+				""
+				"&4不知道还有谁也想到了这个……&r"
+			]
+			id: "69D6CF09D736CADE"
+			rewards: [
+				{
+					id: "354DE937F34AF952"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "我想如果命运是真实的,决定论一定成立？那要怎么改变它呢……"
+			tasks: [
+				{
+					id: "28BBB5BC146B99FD"
+					item: "botania:red_string_container"
+					type: "item"
+				}
+				{
+					id: "1DFC60CA4599148C"
+					item: "botania:red_string_dispenser"
+					type: "item"
+				}
+				{
+					id: "13E1BB43ACD16412"
+					item: "botania:red_string_fertilizer"
+					type: "item"
+				}
+				{
+					id: "25A58AFC61D59F70"
+					item: "botania:red_string_comparator"
+					type: "item"
+				}
+				{
+					id: "4C4333BA6315675D"
+					item: "botania:red_string_relay"
+					type: "item"
+				}
+				{
+					id: "07E021D81C0F0473"
+					item: "botania:red_string_interceptor"
+					type: "item"
+				}
+			]
+			title: "决定性命运"
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"69D6CF09D736CADE"
+				"37122B138026B67F"
+			]
+			description: [
+				"&l&c此功能尚未实现,暂时忽略这段文字&r"
+				""
+				""
+				"&7[lThis feature is not implemented yet, disregard text for now]&f"
+			]
+			id: "40F696D29393D212"
+			rewards: [
+				{
+					id: "20397C926ADE4B89"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "玩得开心,笑死&7[Have fun lmao]&f"
+			tasks: [
+				{
+					id: "01B364078DB74A92"
+					item: "entangled:block"
+					type: "item"
+				}
+				{
+					id: "40F467206A14284D"
+					item: "entangled:item"
+					type: "item"
+				}
+			]
+			title: "这玩意儿一点都不平衡&7[This Sh*t is Not Balanced]&f"
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4FB68561130B82C9"
+				"741704A82A2C1227"
+			]
+			description: [
+				"包裹是对单一物品最强大的&a批量存储&r方案."
+				""
+				"包裹可以像&a原版潜影盒加载器&r一样与设备交互,但既然是模组版,自然有更好的方式来填充/拆解它们."
+				""
+				""
+				"&7[Packages are your most powerful bulk storage option for single items.]&f"
+				""
+				"&7[Packages can interface with setups much in the same way as a vanilla shulkerbox loader, but this being modded, there are better options for filling/breaking them up.]&f"
+			]
+			id: "5F55D2A02633D838"
+			rewards: [
+				{
+					id: "30F9BF99DA3AA217"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "同样适用于原版潜影盒加载器!&7[Works in vanilla shulker loaders as well!]&f"
+			tasks: [
+				{
+					id: "6ADE7385A7A08455"
+					item: "packages:package_maker"
+					type: "item"
+				}
+			]
+			title: "我的抽屉去哪儿了？&7[Where Are My Drawers?]&f"
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5F55D2A02633D838"
+				"6D738741AA3A32BC"
+			]
+			description: [
+				"&l&c此功能尚未实现,暂时忽略这段文字&r"
+				""
+				""
+				"&7[lThis feature is not implemented yet, disregard text for now]&f"
+			]
+			icon: "ae2:quantum_entangled_singularity"
+			id: "6A33FE01EADE00C3"
+			rewards: [
+				{
+					id: "29A0A2F4DD2FADCC"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "一次性全合成,笑死&7[Just craft them all at once lmao]&f"
+			tasks: [
+				{
+					id: "2517658489331D1F"
+					title: "傻乎乎的扩展方式"
+					type: "checkmark"
+				}
+				{
+					id: "44217E837A8D7D76"
+					item: "nyagibits_bytes:flake"
+					type: "item"
+				}
+			]
+			title: "↑ 超级并行合成 ↑&7[↑ Hyper Parallel Crafting ↑]&f"
+			x: -1.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5F55D2A02633D838"]
+			description: [
+				"一个包裹本身最多只能存放&l8组&r物品,&o&n但&r&r它们可以相互嵌套,最多&b4层&r."
+				""
+				"{image:compression:textures/quests/packages.png width:177 height:100 align:center}"
+				""
+				"&c&l512个物品&r"
+				"&6&l4,096个物品&r"
+				"&e&l32,768个物品&r"
+				"&a&l262,144个物品&r"
+			]
+			icon: "minecraft:bowl"
+			id: "6D738741AA3A32BC"
+			rewards: [
+				{
+					id: "133FE698208120C6"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "厚实存储"
+			tasks: [
+				{
+					id: "3A76C83A42DCA49C"
+					title: "明白了吗？好,很好"
+					type: "checkmark"
+				}
+			]
+			title: "包裹嵌套"
+			x: -1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["570E5A9796C52276"]
+			description: [
+				"在&b蓝图&r上设置好位置后,可以将其作为&e部署器&r的过滤物品."
+				""
+				"然后将&e部署器&r安装在&e动态装置&r上,并让该装置能够访问包含建筑所需方块的存储空间."
+				""
+				"&e部署器&r只会&b在与蓝图位置匹配时放置方块&r."
+				"换句话说,&a它变成了一个3D打印机&r!"
+				""
+				"至于如何移动它来放置建筑的所有层……&c那就交给建造者自己琢磨了&r."
+				""
+				""
+				"&7[After setting the position on a schematic, you can set it as the filter item on a deployer]&f"
+				""
+				"&7[Then mount the deployer on a contraption, and giving said contraption access to storage containing the blocks that make up the building.]&f"
+				""
+				"&7[The deployer will only place blocks if they match the position of the schematic.]&f"
+				"&7[In other words, it turns into a 3d printer!]&f"
+				""
+				"&7[As for how to move it around to place all layers of the building...that is for the builder to figure out.]&f"
+			]
+			id: "1B848B67E7A9EBD6"
+			rewards: [
+				{
+					id: "1C60833025CD0D81"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "末影人3,现在带着弯曲的Z轴螺杆!&7[EnderMan3, now with a bent z-rod!]&f"
+			tasks: [
+				{
+					id: "4C6FA88BEEA291F5"
+					item: "create:deployer"
+					type: "item"
+				}
+			]
+			title: "这个不需要切片机&7[No slicer needed for this one]&f"
+			x: 2.0d
+			y: -4.5d
+		}
+	]
+	subtitle: ["&f那些愚蠢的虫子占了我的油田!"]
+	title: "&f工厂必须扩张"
+}

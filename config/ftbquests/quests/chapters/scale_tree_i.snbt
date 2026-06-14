@@ -1,0 +1,4239 @@
+{
+	autofocus_id: "4B88B2632966F946"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "scale_tree_i"
+	group: "65E17C337454D8E2"
+	icon: "ae2:spatial_storage_cell_2"
+	id: "5CB694F6C0BDC24B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["71143467829FD119"]
+			description: [
+				"没错!为了让前期游戏更容易,纸现在用树皮而不是甘蔗."
+				""
+				"&b每次合成2张纸"
+				""
+				""
+				"&7[Thats right! To make early game easier paper now takes bark instead of sugar cane.]&f"
+				""
+				"&7[2 Paper per craft]&f"
+			]
+			id: "6F9A0CC233865374"
+			rewards: [
+				{
+					id: "681EECB0B921C22A"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "06A8E789FD59632B"
+					item: "farmersdelight:tree_bark"
+					type: "item"
+				}
+			]
+			title: "用树皮做纸!&7[Bark for Paper!]&f"
+			x: -8.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"12356B8E644A1A52"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是纸的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for paper]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:paper"
+			id: "71143467829FD119"
+			rewards: [
+				{
+					id: "7967B891E06CB2CF"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1B16C6E258F534A8"
+					title: "纸树"
+					type: "checkmark"
+				}
+			]
+			title: "这个不能是电子的吗？&7[Can't this just be electronic?]&f"
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"6F9A0CC233865374"
+				"177A2060FFFA6932"
+				"2529C782076D8C7C"
+			]
+			description: [
+				"复杂得多,但纸张产量很棒!"
+				""
+				"&b每次合成16张纸"
+				""
+				""
+				"&7[Quite a bit more involved but the yield on paper is awesome!]&f"
+				""
+				"&7[16 Paper per craft]&f"
+			]
+			id: "2350536CFA972596"
+			rewards: [
+				{
+					id: "7B4DD0BCB637CB2A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "221175E94F821BB6"
+					item: "chemlib:cellulose"
+					type: "item"
+				}
+				{
+					id: "05C07E1B4305B4BB"
+					item: "nyagibits_bytes:pulp"
+					type: "item"
+				}
+			]
+			title: "碎屑植物&7[Mulched Plants]&f"
+			x: -9.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"12356B8E644A1A52"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是书的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for books]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:book"
+			id: "58CE0C7BD7398413"
+			rewards: [
+				{
+					id: "201ABE7DD5D76C5B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "53C719E154F57187"
+					title: "书树"
+					type: "checkmark"
+				}
+			]
+			title: "很多纸,但带字&7[Many paper, but with words]&f"
+			x: -7.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["58CE0C7BD7398413"]
+			description: [
+				"皮革在游戏前期真难获取!幸好一些编织的干植物同样能把纸装订起来."
+				""
+				"&b每次合成1本书"
+				""
+				""
+				"&7[Leather is such a pain early game to acquire! Thankfully some woven dried plants are able to bind paper together just as well]&f"
+				""
+				"&7[1 Book per craft]&f"
+			]
+			id: "07E8A1B7E0B721E2"
+			rewards: [
+				{
+					id: "3F208B6C156C9D6B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4F34F377BDD9999B"
+					item: "farmersdelight:canvas"
+					type: "item"
+				}
+			]
+			title: "发痒的纸&7[Itchy Paper]&f"
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["07E8A1B7E0B721E2"]
+			description: [
+				"话虽如此,皮革确实能把书装订得更牢固,因此所需的总原材料更少."
+				""
+				"&b每次合成4本书"
+				""
+				""
+				"&7[That being said about leather it does hold the books together a lot more firmly and thus less total raw material is needed]&f"
+				""
+				"&7[4 Books per craft]&f"
+			]
+			id: "63EDC0EBBEFA483E"
+			rewards: [
+				{
+					id: "4C885919353802D6"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5FF2E63F75BA3B15"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			title: "一张牛皮&7[The Skin of a Cow]&f"
+			x: -9.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"02903DDEA28657F2"
+				"4B88B2632966F946"
+			]
+			description: [
+				"最基本的机器部件,树的起点.原版配方产出."
+				""
+				""
+				"&7[The most basic of machine components, the start of the tree. Vanilla recipe yields]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "464E07BF8ADBFB35"
+			rewards: [
+				{
+					id: "28CD4EBA037DDE32"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "799A208725585A74"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+			]
+			title: "这不就是木头和石头？怎么会用在机器里？&7[This is just wood and rock? How is this in machines?]&f"
+			x: -6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"464E07BF8ADBFB35"
+				"741704A82A2C1227"
+			]
+			description: [
+				"大多数先前使用安山岩外壳的功能性方块现在可以用这个,使你每台机器获得的机器数量翻倍!"
+				""
+				"&b大多数机械动力机器方块:x2"
+				""
+				""
+				"&7[Most functional blocks that utilized andesite casings prior can take this to double the amount of machines you get per machine!]&f"
+				""
+				"&7[Most Create Machine Blocks: x2]&f"
+			]
+			id: "14810CA3118F5F1A"
+			rewards: [
+				{
+					id: "39A4B8E47DE37A27"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6E612AF8BF044A14"
+					item: "create:brass_casing"
+					type: "item"
+				}
+			]
+			title: "你能听到里面的扳手声&7[You can hear the wrench inside]&f"
+			x: -7.0d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"0601DBB1C7FD9207"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是硫化橡胶的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for cured rubber]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "thermal:cured_rubber"
+			id: "33F886E51F20B0F5"
+			rewards: [
+				{
+					id: "32F1F5B17BD1BE07"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "78B20C0E8767BE4E"
+					type: "checkmark"
+				}
+			]
+			title: "嘣嘣嘣&7[Boing Boing Boing]&f"
+			x: -6.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["5B376416775C4131"]
+			description: [
+				"硫磺使橡胶能够硫化,从而大幅提升产量"
+				""
+				"&b4 &a硫化橡胶&f 每份合成"
+				""
+				""
+				"&7[Sulfur allows the rubber to undergo vulcanization, boosting yields significantly]&f"
+				""
+				"&7[4 Cured Rubber per craft]&f"
+			]
+			id: "15DA31C6CA7363E4"
+			rewards: [
+				{
+					id: "29D9C3448D77EA07"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7DDB5F848193087B"
+					item: "chemlib:sulfur"
+					type: "item"
+				}
+			]
+			title: "真难闻&7[It stinks]&f"
+			x: -8.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["33F886E51F20B0F5"]
+			description: [
+				"把一些生料扔进熔炉,直接搞定"
+				""
+				"&b1 &a硫化橡胶&f 每份合成"
+				""
+				""
+				"&7[Chuck some of that raw stuff into a furnace, cures it right up]&f"
+				""
+				"&7[1 Cured Rubber per craft]&f"
+			]
+			id: "5B376416775C4131"
+			rewards: [
+				{
+					id: "3492801562232D5E"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "18C411E455AF2897"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+			]
+			title: "烧焦的&a弹跳球&f&7[Burnt Bouncy Ball]&f"
+			x: -7.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"71D2EEB0AA5125EC"
+				"14810CA3118F5F1A"
+			]
+			description: [
+				"又是一倍？!真是荒谬"
+				""
+				"&b大多数机械动力机器方块:x4"
+				""
+				""
+				"&7[Another doubling?! How ludicrous]&f"
+				""
+				"&7[Most Create Machine Blocks: x4]&f"
+			]
+			id: "1454C26B845826FE"
+			rewards: [
+				{
+					id: "0FDC1A140C120E21"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B78DF042202A713"
+					item: "nyagibits_bytes:steel_casing"
+					type: "item"
+				}
+			]
+			title: "美丽又坚固&7[Beautifully Robust]&f"
+			x: -8.0d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"63EDC0EBBEFA483E"
+				"5CBD2601022F5420"
+			]
+			description: [
+				"粗制塑料增强使得相同数量的皮革能制成双倍的书"
+				""
+				"&b16 本书 每份合成"
+				""
+				""
+				"&7[Crude plastic reinforcing allows for the same quantity of leather to yield a doubling on books]&f"
+				""
+				"&7[16 Books per craft]&f"
+			]
+			id: "3500F16244BD9D6C"
+			rewards: [
+				{
+					id: "223C5AB348E16F96"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4EEED133697A5313"
+					item: "immersiveengineering:plate_duroplast"
+					type: "item"
+				}
+				{
+					id: "4921F163CAAAEC9D"
+					item: "immersiveengineering:hemp_fabric"
+					type: "item"
+				}
+			]
+			title: "可能对环境更糟&7[Probably worse for the environment]&f"
+			x: -10.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"5B109E7F50E8EBC2"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是不锈钢的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for stainless steel]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:steel_stainless"
+			id: "387DFD801FA80B99"
+			rewards: [
+				{
+					id: "36CD297AC2C3F4D8"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72AD02D38ED2A512"
+					title: "不锈钢树"
+					type: "checkmark"
+				}
+			]
+			title: "锈迹退散!&7[Rust Begone!]&f"
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["387DFD801FA80B99"]
+			description: [
+				"铬是你烹饪不锈钢的标准入门点.其他钢种无法缩放.&e值得注意的是,不锈钢的缩放是为了减少每单位制造的微量元素使用,而并非无中生有地获得材料."
+				""
+				""
+				"&7[Chromium is your standard entry point to cooking up some stainless steel. The other steel flavors don't scale. Something to note, the scaling for stainless steel is to reduce trace element use per unit made and not necessarily for gaining material out of nothing.]&f"
+			]
+			id: "37F088321E6173EF"
+			rewards: [
+				{
+					id: "4408767994FFA56D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1053AE88636EF0E7"
+					item: "chemlib:chromium"
+					type: "item"
+				}
+			]
+			title: "铬铬铬&7[Chromominomium]&f"
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["37F088321E6173EF"]
+			description: [
+				"添加一些更稀有的钼,可以大大减少其他元素的用量"
+				""
+				""
+				"&7[With the addition of some rarer molybdenum the quantities of the other elements can be reduced rather dramatically]&f"
+			]
+			id: "6010CF0C03A9D607"
+			rewards: [
+				{
+					id: "7B4AA935833BF450"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4E594DC2F8FB8F61"
+					item: "chemlib:molybdenum"
+					type: "item"
+				}
+			]
+			title: "就像给钢加味精&7[Like MSG for Steel]&f"
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"7063B8BCE64899C9"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是AE2处理器的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for ae2 processors]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "ae2:logic_processor"
+			id: "031EFEA90E87FC96"
+			rewards: [
+				{
+					id: "24525A44CA098F26"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "736CAA8E762D29B0"
+					title: "处理器树"
+					type: "checkmark"
+				}
+			]
+			title: "应用能源2的思考部分&7[The thinky bits of Ae2]&f"
+			x: -9.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"08A009A673DC1A89"
+				"46FF0B8D87309F93"
+			]
+			description: [
+				"通过将废料压制到印刷硅片上,可以更高效地制造处理器"
+				""
+				"&b2 处理器 每份合成"
+				""
+				""
+				"&7[By pressing on the duds to a sheet of printed silicon processors can be made more efficiently]&f"
+				""
+				"&7[2 Processors per craft]&f"
+			]
+			id: "2B60ADFF135962EB"
+			rewards: [
+				{
+					id: "5A343B3F57BEB77A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "43E84BAB3ED33DD4"
+					item: "ae2:printed_silicon"
+					type: "item"
+				}
+			]
+			title: "这么多沙子……&7[So much sand...]&f"
+			x: -11.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["031EFEA90E87FC96"]
+			description: [
+				"简单的冲压材料就能完成工作,尽管效率相当低"
+				""
+				"&b1 处理器 每份合成"
+				""
+				""
+				"&7[Simple stamped material gets the job done albeit rather inefficiently]&f"
+				""
+				"&7[1 Processor per craft]&f"
+			]
+			id: "08A009A673DC1A89"
+			rewards: [
+				{
+					id: "1282F34EEDEB9718"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3EBA9ADEFFD3A8A8"
+					item: "nyagibits_bytes:logic_dud"
+					type: "item"
+				}
+				{
+					id: "454DF67FC3EE42C8"
+					item: "nyagibits_bytes:calculation_dud"
+					type: "item"
+				}
+				{
+					id: "5DE794265FAC0630"
+					item: "nyagibits_bytes:engineering_dud"
+					type: "item"
+				}
+			]
+			title: "废料但不傻&7[Duds but not Dumb(s)]&f"
+			x: -10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"7063B8BCE64899C9"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是石英玻璃的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for quartz glass]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "ae2:quartz_glass"
+			id: "368547EA5877E132"
+			rewards: [
+				{
+					id: "65654AF6A9EB871D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "787B74CD9625469B"
+					title: "&a石英玻璃&f Tree"
+					type: "checkmark"
+				}
+			]
+			title: "玻璃,但是更强&7[Glass but more stronger]&f"
+			x: -3.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["368547EA5877E132"]
+			description: [
+				"与常规缩放树不同,在石英玻璃生产中,目标是通过使用更好的玻璃来大幅减少&3赛特斯石英&r的使用.甚至可能减少玻璃本身的使用"
+				""
+				"&b1 &a石英玻璃&f 每份合成"
+				"&c100%概率消耗赛特斯石英"
+				""
+				""
+				"&7[Unlike regular scale trees in quartz glass production the aim is to dramatically reduce useage of certus quartz by using better glasses. May even reduce the use of the glass itself]&f"
+				""
+				"&7[1 Quartz Glass per craft]&f"
+				"&7[100% chance to consume certus quartz]&f"
+			]
+			id: "0AB5EE0F094264AB"
+			rewards: [
+				{
+					id: "3B8FA1063219D307"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6E412D97B7306438"
+					item: "minecraft:glass"
+					type: "item"
+				}
+			]
+			title: "好样的老玻璃&7[Good ol' Glass]&f"
+			x: -2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0AB5EE0F094264AB"]
+			description: [
+				"&b1 &a石英玻璃&f 每份合成"
+				"&c50%概率消耗赛特斯石英"
+				""
+				""
+				"&7[1 Quartz Glass per craft]&f"
+				"&7[50% chance to consume certus quartz]&f"
+			]
+			id: "672E4CF1853FC9E8"
+			rewards: [
+				{
+					id: "2634D88D6AB50932"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0EAED61FA2B33BF0"
+					item: "quark:framed_glass"
+					type: "item"
+				}
+			]
+			title: "强化与精炼~&7[Reinforced and Refined~]&f"
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"4FFC0930D0539B28"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是蔷薇石英的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for rose quartz]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "create:rose_quartz"
+			id: "1C8AA0B6AF089D28"
+			rewards: [
+				{
+					id: "70052FA9D50E724F"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0856DBBE7B90BDA4"
+					title: "&a蔷薇石英&f Tree"
+					type: "checkmark"
+				}
+			]
+			title: "嘿,我可以提一个SU梗&7[Hey I could make an SU refrence]&f"
+			x: -8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"12356B8E644A1A52"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是所有纯雏菊转化的缩放树"
+				""
+				"&e\"缩放\"与纯雏菊转化有关的是速度.更具体地说,使用更多建造的方块参与这个过程,既能减少时间又能增加产量"
+				""
+				""
+				"&7[This is the scale tree for all pure daisy conversions]&f"
+				""
+				"&7[The \"scaling\" with pure daisy conversion has to do with SPEED. More specifically using more constructed blocks to engage in the process that both take less time and yield more product]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "botania:pure_daisy"
+			id: "600D1BF0A4506C5F"
+			rewards: [
+				{
+					id: "2D4E1C991287D1DD"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "711910964A4F1A90"
+					title: "活方块树"
+					type: "checkmark"
+				}
+			]
+			title: "更多花？不,让它更快&7[More Flower? No make it faster]&f"
+			x: -5.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["1C8AA0B6AF089D28"]
+			description: [
+				"普通的石英可以染成红色,如果你眯起眼睛,它看起来有点像蔷薇"
+				""
+				"&b1 &a蔷薇石英&f 每份合成"
+				""
+				""
+				"&7[Generic quartz can be painted red and if you squint your eyes kinda right it's rose-ish]&f"
+				""
+				"&7[1 Rose Quartz per craft]&f"
+			]
+			id: "5174EC26A86B7461"
+			rewards: [
+				{
+					id: "139467154F083DCE"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "47DF24C3A6366E01"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+			]
+			title: "来自地狱的石英&7[Quartz from HELL]&f"
+			x: -9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"5174EC26A86B7461"
+				"2410D97DAF875C6D"
+			]
+			description: [
+				"好吧,上一个任务太傻了,我们用一块真正的蔷薇石英吧"
+				""
+				"&b8 &a蔷薇石英&f 每份合成"
+				""
+				""
+				"&7[Ok last quest was silly lets use an actual piece of rose quartz here]&f"
+				""
+				"&7[8 Rose Quartz per craft]&f"
+			]
+			id: "747C27A7093EF8E8"
+			rewards: [
+				{
+					id: "71A79FC7E55168BF"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "288F25F701E2A2CD"
+					item: "nyagibits_bytes:raw_rose_quartz"
+					type: "item"
+				}
+			]
+			title: "等等,哪个才是真正的蔷薇石英？&7[Wait which is the real rose quartz?]&f"
+			x: -10.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["600D1BF0A4506C5F"]
+			description: [
+				"&a平滑石头&f → 活石"
+				"原木 → 活木"
+				"埃瑟木 → 活&d根源魔法&f"
+				"安山岩 → 活安山岩"
+				""
+				"&b1x &a处理&f 时间 (60 &a秒&f)"
+				""
+				""
+				"&7[Smooth Stone --> Living Stone]&f"
+				"&7[Logs --> Living Wood]&f"
+				"&7[Ethced Wood --> Living Roots]&f"
+				"&7[Andesite --> Livisite]&f"
+				""
+				"&7[1x Processing Time (60 Seconds)]&f"
+			]
+			id: "07E1088AA73FF590"
+			rewards: [
+				{
+					id: "5E6CD061A2554E7B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "102FDDF086D3C9E1"
+					item: "minecraft:smooth_stone"
+					type: "item"
+				}
+				{
+					id: "74469C51B4CE3ED7"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+				{
+					id: "2461F4F8C8CA834A"
+					item: "nyagibits_bytes:etched_living_wood"
+					type: "item"
+				}
+				{
+					id: "6CF02CF3494A0231"
+					item: "minecraft:andesite"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["672E4CF1853FC9E8"]
+			description: [
+				"&b1 &a石英玻璃&f 每份合成"
+				"&c25%概率消耗赛特斯石英"
+				"&e20%概率获得二次玻璃产出"
+				""
+				""
+				"&7[1 Quartz Glass per craft]&f"
+				"&7[25% chance to consume certus quartz]&f"
+				"&7[10% chance for secondary glass yield]&f"
+			]
+			id: "76E72BB76B2C6C27"
+			rewards: [
+				{
+					id: "1C837E6416DCCA72"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1082F5CCE87AE2A2"
+					item: "botania:mana_glass"
+					type: "item"
+				}
+			]
+			title: "沐浴在那种美好中&7[Dripping in that goodness]&f"
+			x: -0.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3500F16244BD9D6C"]
+			description: [
+				"通常这东西是动物产品的替代品,但加入一些皮革似乎能显著提升品质,所以……别告诉别人"
+				""
+				"&b24 本书 每份合成"
+				""
+				""
+				"&7[Normally this stuff is a replacement for animal products, however putting some leather in seems to make it significantly better so... dont tell anyone]&f"
+				""
+				"&7[24 Books per craft]&f"
+			]
+			id: "2B20D94B8A64EBBC"
+			rewards: [
+				{
+					id: "43795FF6F7FA4A0E"
+					item: "nyagibits_bytes:tier_two_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0287E933FF0E55D5"
+					item: "immersiveengineering:ersatz_leather"
+					type: "item"
+				}
+			]
+			title: "\"纯素\"皮革&7[\"Vegan\" Leather]&f"
+			x: -11.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1454C26B845826FE"]
+			description: [
+				"又是一倍？这太荒谬了"
+				""
+				"&b大多数机械动力机器方块:x8"
+				""
+				""
+				"&7[Yet another doubling? This is absurd]&f"
+				""
+				"&7[Most Create Machine Blocks: x8]&f"
+			]
+			id: "363457859440AC27"
+			rewards: [
+				{
+					id: "1885910A6B08DD38"
+					item: "nyagibits_bytes:tier_two_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2D086F46431D660B"
+					item: "nyagibits_bytes:mana_infused_casing"
+					type: "item"
+				}
+			]
+			title: "魔幻壮丽!&7[Magically Magnificent! ]&f"
+			x: -9.0d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"76E72BB76B2C6C27"
+				"032BFD25F2C4C145"
+			]
+			description: [
+				"事实证明,用硼砂烧制可以直接提高石英玻璃产量,同时保留回收赛特斯粉尘的机会,nice!"
+				""
+				"&b2 &a石英玻璃&f 每份合成"
+				"&c25%概率消耗赛特斯石英"
+				"&e20%概率获得二次玻璃产出"
+				""
+				""
+				"&7[As it turns out baking with borax will outright increase the quartz glass yields while preserving the chance to regain the certus dust, nice!]&f"
+				""
+				"&7[2 Quartz Glass per craft]&f"
+				"&7[25% chance to consume certus quartz]&f"
+				"&7[20% chance for secondary glass yield]&f"
+			]
+			id: "42E9322C352073DC"
+			rewards: [
+				{
+					id: "68E4C51C94A9B66F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5508FB4EE0241EE6"
+					item: "nuclearcraft:borax_dust"
+					type: "item"
+				}
+			]
+			title: "加一点铍&7[A dash of beryllium]&f"
+			x: 0.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"5E7D0899ECE970A7"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是木炭的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for charcoal]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:charcoal"
+			id: "7B696C8A5735DFAE"
+			rewards: [
+				{
+					id: "0CF0C951F7176AC4"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2DC0D518C84C7230"
+					title: "木炭树"
+					type: "checkmark"
+				}
+			]
+			title: "可再生污染!&7[Renewable Pollution!]&f"
+			x: -5.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["7B696C8A5735DFAE"]
+			description: [
+				"你知道的,把木头像土拨鼠扔木头那样扔进熔炉"
+				""
+				"&b1 木炭 每份合成"
+				""
+				""
+				"&7[You know how this goes, chuck the wood like a wood chuck that can chuck wood into a furnace]&f"
+				""
+				"&7[1 Charcoal per craft]&f"
+			]
+			id: "463A269B4504D42B"
+			rewards: [
+				{
+					id: "3DB966F7C81336F2"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6D54CA48B151A9D3"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+			]
+			title: "缺氧&7[Deprived of oxygen]&f"
+			x: -4.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["463A269B4504D42B"]
+			description: [
+				"在炼焦炉中烧木头!不仅每根原木能产出更多木炭,还能收集&e粗制&a木醋酸&f&r和&e&a木灰&f&r"
+				""
+				"&b4 木炭 每份合成"
+				""
+				""
+				"&7[Blast that wood in a coke oven! Not only will it crush into more charcoal per log, you will also collect Raw Wood Vinegar and Wood Ash]&f"
+				""
+				"&7[4 Charcoal per craft]&f"
+			]
+			id: "54D5EDDCDE01DD9F"
+			rewards: [
+				{
+					id: "0A2A85B2CC976425"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7F2A4E3774CC4FC2"
+					item: "immersiveengineering:cokebrick"
+					type: "item"
+				}
+				{
+					id: "464B498370788AD1"
+					item: "architects_palette:charcoal_block"
+					type: "item"
+				}
+			]
+			title: "就像熔炉,但更大&7[It's like a furnace, but larger]&f"
+			x: -3.0d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"5E7D0899ECE970A7"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是带釉陶瓦的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for glazed terracottas]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:white_glazed_terracotta"
+			id: "35280773B6BDF401"
+			rewards: [
+				{
+					id: "2BD0EBFAA48166FE"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "61C38C4F8D16BEAF"
+					title: "陶瓦树"
+					type: "checkmark"
+				}
+			]
+			title: "这和砖块有什么不同？&7[How is this different from bricks?]&f"
+			x: -4.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["35280773B6BDF401"]
+			description: [
+				"这和原版一样,去熔炉吧!"
+				""
+				"&b1 &a带釉陶瓦&f 每份合成"
+				""
+				""
+				"&7[This is identical to vanilla, to the furnace you go!]&f"
+				""
+				"&7[1 Glazed Terracotta per craft]&f"
+			]
+			id: "26BE76EBF0443F6D"
+			rewards: [
+				{
+					id: "52DB95383C1A39CA"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1494CDAA36BC8B9E"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+			]
+			title: "嗨,没错,又是熔炉&7[Hi yes, furnace again]&f"
+			x: -3.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"26BE76EBF0443F6D"
+				"003A50BF60A4F905"
+				"4CBFDFBD1A71E6B4"
+			]
+			description: [
+				"通过用白垩烧制陶瓦,可以更高效地釉化表面.别问第二块从哪来,我们会开枪的"
+				""
+				"&b2 &a带釉陶瓦&f 每份合成"
+				""
+				""
+				"&7[By baking the terracotta with chalk you can much more efficiently glaze the surface. Dont ask where the 2nd block comes from, we will shoot you]&f"
+				""
+				"&7[2 Glazed Terracotta per craft]&f"
+			]
+			id: "127AB531315B4210"
+			rewards: [
+				{
+					id: "34E2889739BDE54D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "42A59812E408E389"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+				{
+					id: "4412C6576629239F"
+					item: "nyagibits_bytes:raw_chalk"
+					type: "item"
+				}
+			]
+			title: "愤怒的工业陶艺&7[Angry Industrial Pottery]&f"
+			x: -2.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["127AB531315B4210"]
+			description: [
+				"进一步去除白垩中的杂质,使其釉化效率更高"
+				""
+				"&b4 &a带釉陶瓦&f 每份合成"
+				""
+				""
+				"&7[Further removing impurities from the chalk lets it glaze with much more efficiency]&f"
+				""
+				"&7[4 Glazed Terracotta per craft]&f"
+			]
+			id: "2E4F74F9B09EAD6C"
+			rewards: [
+				{
+					id: "684E8653D449E25C"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "05B31A8CAD7811B0"
+					item: "nyagibits_bytes:de_mineralized_chalk"
+					type: "item"
+				}
+			]
+			title: "清洗岩石&7[Clean the rock]&f"
+			x: -1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"4ABA1A64E5BE1E94"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是熔剂混合物的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for flux mixture]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:flux_mixture"
+			id: "62C78DBE446214A4"
+			rewards: [
+				{
+					id: "4A64AC51D31D9D7D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6EDA627F57CA9853"
+					title: "助熔剂混合物树"
+					type: "checkmark"
+				}
+			]
+			title: "金属熔融混合物&7[Metal Melty Mixture]&f"
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"256F108BD683D592"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是低温焊料的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for low temperature solder]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:low_temperature_solder"
+			id: "0BF07A3A2129E4A1"
+			rewards: [
+				{
+					id: "4641E74C1DBD2B5F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "59D873177764F5CC"
+					title: "&a低温&f 焊料树"
+					type: "checkmark"
+				}
+			]
+			title: "灰色的金属!我的最爱!&7[Gray metal! My favorite!]&f"
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"4CBFDFBD1A71E6B4"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是陶瓷的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for ceramic]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:ceramic"
+			id: "4FDE3B132728A444"
+			rewards: [
+				{
+					id: "4A916515E9F1E7D1"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1BB3E173DD1C1077"
+					title: "陶瓷树"
+					type: "checkmark"
+				}
+			]
+			title: "那么如果黏土,但更好呢？&7[So what if clay, but better?]&f"
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4FDE3B132728A444"]
+			description: [
+				"制作优质陶瓷需要更多投入,但&e石英粉&r是重点,因为它是强化成分"
+				""
+				"&b1 陶瓷 每份合成"
+				""
+				""
+				"&7[More goes into the creation of a good quality ceramic but the quartz dust is a focus due to it being the strengthening component]&f"
+				""
+				"&7[1 Ceramic per craft]&f"
+			]
+			id: "57680DC6C96A3793"
+			rewards: [
+				{
+					id: "38A77A7F32BA1FFE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7A70900A92F1432E"
+					item: "thermal:quartz_dust"
+					type: "item"
+				}
+			]
+			title: "想象一下如果沙子能割伤你&7[Imagine if sand could cut you]&f"
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["57680DC6C96A3793"]
+			description: [
+				"虽然长石是一种&c不可再生&r矿石,但它作为一种非常强效的陶瓷成分,能带来高得多的产量"
+				""
+				"&b8 陶瓷 每份合成"
+				""
+				""
+				"&7[While being a non-renewable ore Feldspar offers far greater yields as it is a very strong ceramic component]&f"
+				""
+				"&7[8 Ceramic per craft]&f"
+			]
+			id: "0C2CBC42460B3006"
+			rewards: [
+				{
+					id: "5FD0E344CDF53EFE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "734FCDF98B4519C5"
+					item: "nyagibits_bytes:raw_feldspar"
+					type: "item"
+				}
+			]
+			title: "我希望你没加工过这个,笑死&7[I hope you didnt process this lmao]&f"
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"28B78F18CDBAEB65"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是工业级焦炭的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for industrial grade coke]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:industrial_grade_coke"
+			id: "056F9E4C1BDBC15C"
+			rewards: [
+				{
+					id: "6F26FCBAB0B52495"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "45BC504C40F1BF74"
+					title: "工业焦炭树"
+					type: "checkmark"
+				}
+			]
+			title: "*咳嗽* 清洁空气是给软蛋 *呃啊* 准备的&7[*coughing* Clean air is for comm *ghuhh* mmies]&f"
+			x: -10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["62C78DBE446214A4"]
+			description: [
+				"将一些&e燃料&r和&e石灰石&r打包在一起,是获得冶金用熔剂的简单方法"
+				""
+				"&b2 熔剂混合物 每份合成"
+				""
+				""
+				"&7[Packing together some fuel and limestone is an easy way to get metallurically capable flux]&f"
+				""
+				"&7[2 Flux Mixture per craft]&f"
+			]
+			id: "52B5AE7518D4ADEE"
+			rewards: [
+				{
+					id: "48C42EE924B942D4"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "48F204A516EA817E"
+					item: "nyagibits_bytes:low_grade_coke"
+					type: "item"
+				}
+				{
+					id: "358EF7D3F8E9B74C"
+					item: "create:limestone"
+					type: "item"
+				}
+			]
+			title: "M&m 烟气&7[Mmmmmm fumes]&f"
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"52B5AE7518D4ADEE"
+				"28208E9BB8763E5C"
+			]
+			description: [
+				"滑石在冶金中具有极好的润滑特性,使锻造更容易,并产生更高质量的&e(数量)&r熔剂"
+				""
+				"&b6 熔剂混合物 每份合成"
+				""
+				""
+				"&7[Talc has this wonderful property of acting as a lubricant in metallurgic situations making forging easier and producing higher quality (quantity) flux]&f"
+				""
+				"&7[6 Flux Mixture per craft]&f"
+			]
+			id: "3E49771C9A1AF11D"
+			rewards: [
+				{
+					id: "6065A44573DEFF43"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2469C92932D26AA3"
+					item: "botania:metamorphic_plains_stone"
+					type: "item"
+				}
+			]
+			title: "用于金属的岩石&7[Rocks for metal]&f"
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3E49771C9A1AF11D"]
+			description: [
+				"硼砂是冶金熔剂的另一个绝佳添加物,因为它能结合氧化物,使炉渣管理更容易"
+				""
+				"&b10 熔剂混合物 每份合成"
+				""
+				""
+				"&7[Borax is another wonderful addition to metallurgic flux as it is able to bind to oxides making slag management much easier]&f"
+				""
+				"&7[10 Flux Mixture per craft]&f"
+			]
+			id: "4F92642E74D96EA7"
+			rewards: [
+				{
+					id: "1D29640C5BE9AF44"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2869E1265BAEA576"
+					item: "nuclearcraft:borax_dust"
+					type: "item"
+				}
+			]
+			title: "别把这个和小苏打搞混了&7[Do not confuse this for baking soda]&f"
+			x: 0.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0BF07A3A2129E4A1"]
+			description: [
+				"自然,对于一种容易释放蒸气的合金,你希望它含有&e铅&r.它还含有&e锡&r和&e锑&r,但这些没那么有趣"
+				""
+				"&b2 &a低温&f 合金 每份合成"
+				""
+				""
+				"&7[Naturally with an alloy that releases vapors easily you want it to contain lead. It also has tin and antimony but those arn't as funny]&f"
+				""
+				"&7[2 Low Temperature Alloy per craft]&f"
+			]
+			id: "0867383E03CF03AB"
+			rewards: [
+				{
+					id: "08A6C9C6654433B4"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "63DE701528C2717F"
+					item: "chemlib:lead_plate"
+					type: "item"
+				}
+				{
+					id: "02CA2DFE596C685C"
+					item: "chemlib:tin_plate"
+					type: "item"
+				}
+				{
+					id: "13DEF95E74C48C80"
+					item: "chemlib:antimony_dust"
+					type: "item"
+				}
+			]
+			title: "杀脑细胞蒸气&7[Braincell Killing Vapors]&f"
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0867383E03CF03AB"]
+			description: [
+				"撒入一些&e硼砂&r有助于驱除一些氧化物,并给你稍多一点的可用合金."
+				""
+				"什么？你想要更多产量？死吧"
+				""
+				"&b3 &a低温&f 合金 每份合成"
+				""
+				""
+				"&7[Sprinkling in some borax helps drive away some oxides and gives you slightly more useable alloy.]&f"
+				""
+				"&7[What? You want it to yield more? Die]&f"
+				""
+				"&7[3 Low Temperature Alloy per craft]&f"
+			]
+			id: "1FFE90CAD37B830E"
+			rewards: [
+				{
+					id: "7C59C2AF19A57E16"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2602CC75F292456E"
+					item: "nuclearcraft:borax_dust"
+					type: "item"
+				}
+			]
+			title: "我发誓上面的任务也是这个……&7[Could of sworn the quest above is also this..]&f"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["056F9E4C1BDBC15C"]
+			description: [
+				"工业焦炭需要工业品质!只有最好的煤才合格"
+				""
+				"&b4 工业级焦炭 每份合成(使用&e无烟煤)"
+				""
+				"&b2 工业级焦炭 每份合成(使用&e烟煤)"
+				""
+				"&b1 工业级焦炭 每份合成(使用&e次烟煤)"
+				""
+				""
+				"&7[Industrial coke requires industrial quality! Only the best coals will do]&f"
+				""
+				"&7[4 Industrial Grade Coke per craft using Anthracite]&f"
+				""
+				"&7[2 Industrial Grade Coke per craft using Bituminous]&f"
+				""
+				"&7[1 Industrial Grade Coke per craft using Subbituminous]&f"
+			]
+			id: "4D7272D83F1C5B28"
+			rewards: [
+				{
+					id: "49A1624B04F29C93"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5C58EC3269355742"
+					item: "immersiveengineering:cokebrick"
+					type: "item"
+				}
+				{
+					id: "1F4E4A68D39A42BD"
+					item: "nyagibits_bytes:raw_anthracite"
+					type: "item"
+				}
+				{
+					id: "78FFB37E717BD48F"
+					item: "nyagibits_bytes:raw_bituminous"
+					type: "item"
+				}
+				{
+					id: "011B5C2CAFE3E55E"
+					item: "nyagibits_bytes:raw_subbituminous"
+					type: "item"
+				}
+			]
+			title: "不是鼻子里的那种糖&7[Not the nose candy type]&f"
+			x: -11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4D7272D83F1C5B28"]
+			description: [
+				"通过用滚烫的氢氧化钠溶液猛烈烧煤,可以去除杂质,既提高产量又使一种新煤——&e烛煤&r——也能产出工业级焦炭"
+				""
+				"&b16 工业级焦炭 每份合成(使用&e脱矿无烟煤)"
+				""
+				"&b8 工业级焦炭 每份合成(使用&e脱矿烟煤)"
+				""
+				"&b4 工业级焦炭 每份合成(使用&e脱矿次烟煤)"
+				""
+				"&b2 工业级焦炭 每份合成(使用&e脱矿烛煤)"
+				""
+				""
+				"&7[By roasting the living hell out of coal with boiling hot sodium hydroxide solution you can pull impurities out both increasing yield and allowing a new type of coal, Cannel Coal, to yield industrial grade coke]&f"
+				""
+				"&7[16 Industrial Grade Coke per craft using De-mineralized Anthracite]&f"
+				""
+				"&7[8 Industrial Grade Coke per craft using De-mineralized Bituminous]&f"
+				""
+				"&7[4 Industrial Grade Coke per craft using De-mineralized Subbituminous]&f"
+				""
+				"&7[2 Industrial Grade Coke per craft using De-mineralized Cannel Coal]&f"
+			]
+			id: "20B3D9878F0E9B15"
+			rewards: [
+				{
+					id: "7AFDC7144A77D4D6"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0AB03771249A5AFB"
+					item: "nyagibits_bytes:de_mineralized_anthracite"
+					type: "item"
+				}
+				{
+					id: "0C6BE030AE782AF7"
+					item: "nyagibits_bytes:de_mineralized_bituminous"
+					type: "item"
+				}
+				{
+					id: "5C5B10EDF29BABBA"
+					item: "nyagibits_bytes:de_mineralized_subbituminous"
+					type: "item"
+				}
+				{
+					id: "5447DF52EF6B2EE9"
+					item: "nyagibits_bytes:de_mineralized_cannel_coal"
+					type: "item"
+				}
+			]
+			title: "它们灰扑扑的,拿润肤露来!&7[They ashy, get the moisturizer!]&f"
+			x: -12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"472213B0CD3A8117"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是灭菌石英玻璃的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for sterilized quartz glass]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:sterilized_quartz_glass"
+			id: "30B109F8DC8FC981"
+			rewards: [
+				{
+					id: "4F6B66827DC17AC6"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "317EA0C2E238BF86"
+					title: "消毒 &a石英玻璃&f 树"
+					type: "checkmark"
+				}
+			]
+			title: "美丽又洁净&7[Beautiful and clean]&f"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["30B109F8DC8FC981"]
+			description: [
+				"虽然不算最精密的清洁剂,但&e醋&r足以清洁玻璃以供使用"
+				""
+				"&b4 灭菌&a石英玻璃&f 每份合成"
+				""
+				""
+				"&7[While not the most sophisticated cleaner, vinegar will do enough of a job cleaning up the glass for use]&f"
+				""
+				"&7[4 Sterilized Quartz Glass per craft]&f"
+			]
+			id: "62A9A86EAB0AAEB2"
+			rewards: [
+				{
+					id: "496F7C596F45158B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "363DF23E7E46AC82"
+					item: "nyagibits_bytes:bottle_of_vinegar"
+					type: "item"
+				}
+				{
+					id: "27624E2D699C188F"
+					item: "create:deployer"
+					type: "item"
+				}
+			]
+			title: "稀释的&a乙酸&f&7[Diluted Acetic Acid]&f"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"62A9A86EAB0AAEB2"
+				"004C5BBDCDBA33BA"
+			]
+			description: [
+				"添加&e2-苯氧乙醇&r可以去除更多杂质,进一步减少微生物,从而得到更多可用件"
+				""
+				"&b6 灭菌&a石英玻璃&f 每份合成"
+				""
+				""
+				"&7[With the addition of 2-Phenoxyethanol a few more impurities are able to be removed and further reduce microbial life, giving more useable pieces]&f"
+				""
+				"&7[6 Sterilized Quartz Glass per craft]&f"
+			]
+			id: "44C0BEF8F0F014CF"
+			rewards: [
+				{
+					id: "766E0BF9FBF16538"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "366089499C3C2AB2"
+					item: "nyagibits_bytes:sample_2_phenoxyethanol"
+					type: "item"
+				}
+			]
+			title: "二-苯-氧-基-乙-醇&7[two-ph-eno-thy-eth-anol]&f"
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"472213B0CD3A8117"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是培养皿的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for petri dishes]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:petri_dish_empty"
+			id: "4E623870E1DDAFB7"
+			rewards: [
+				{
+					id: "113DA2F3475D0A14"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "48F7E6FA180E46E8"
+					title: "&a培养皿&f 树"
+					type: "checkmark"
+				}
+			]
+			title: "臭艺术的画布&7[A canvas for smelly art]&f"
+			x: -10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4E623870E1DDAFB7"]
+			description: [
+				"给玻璃用的一级浆果？好吧,拿着,闭嘴"
+				""
+				"&b1 &a培养皿&f 每份合成"
+				""
+				""
+				"&7[A tier 1 berry for glass? Yeah just take it shut up]&f"
+				""
+				"&7[1 Petri Dish per craft]&f"
+			]
+			id: "0AFCF27ED154C2A1"
+			rewards: [
+				{
+					id: "4712174E1CB33731"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1D786293928EBFCB"
+					item: "minecraft:glass"
+					type: "item"
+				}
+			]
+			title: "想必你已经自动化了这个&7[Surely you automated this by now]&f"
+			x: -11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0AFCF27ED154C2A1"]
+			description: [
+				"完全相同的工艺,但用更强的玻璃可以获得更多"
+				""
+				"&b2 &a培养皿&f 每份合成"
+				""
+				""
+				"&7[Exact same process, but with stronger glass you can get more]&f"
+				""
+				"&7[2 Petri Dish per craft]&f"
+			]
+			id: "30C925626880DF9E"
+			rewards: [
+				{
+					id: "10271EF7B068FFC3"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "379A2BBD60E79DFC"
+					item: "ae2:quartz_glass"
+					type: "item"
+				}
+			]
+			title: "玻璃,但由强晶体制成&7[Glass, but made of strong crystals]&f"
+			x: -12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"472213B0CD3A8117"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是粗制硅锭的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for crude silicon boules]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:crude_silicon_boule"
+			id: "6407F47B14260E92"
+			rewards: [
+				{
+					id: "5DE3FCAE2D7CB377"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "556C96FDE247C668"
+					title: "粗制 &a硅晶&f 树"
+					type: "checkmark"
+				}
+			]
+			title: "奔腾x86品质&7[Pentium x86 Quality]&f"
+			x: -8.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6407F47B14260E92"]
+			description: [
+				"真正的多晶&a硅晶&f需要非常精确的纯化工艺,但谢天谢地,在这个现实中,在存储这一具体情况下,物质转化为能量可以用你能生产出的最糟糕的不纯硅来完成!呃……别想太多"
+				""
+				"&b1 粗制&a硅晶&f"
+				""
+				""
+				"&7[Proper Polycrystalline Silicon Boules require very precise pure processes but thankfully in this reality converting matter into energy in the explicit case of storage can be done with the most god awful impure silicon you can produce! Eh... dont think about it too hard]&f"
+				""
+				"&7[1 Crude Silicon Boule]&f"
+			]
+			id: "4716EA96FF568B68"
+			rewards: [
+				{
+					id: "386E56F7CD6A91FC"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4BFFFD54830B216C"
+					item: "minecraft:sand"
+					type: "item"
+				}
+				{
+					id: "1DF81B7B477C8B9F"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "从Scar的店里买一些&7[Buy some from Scar's shop]&f"
+			x: -9.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"7F547C6C8CC1328F"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是多晶碳化硅的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for polycrystalline silicon carbide]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:polycrystalline_silicon_carbide"
+			id: "551C5D4153F3D8D1"
+			rewards: [
+				{
+					id: "2BC29C4A67AE649E"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "78E4CE6D1E9B15D8"
+					title: "多晶 &a碳化硅&f 树"
+					type: "checkmark"
+				}
+			]
+			title: "嘎嘣脆的锭&7[Crunchy Boule]&f"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["551C5D4153F3D8D1"]
+			description: [
+				"由于替换配方中气体的选项有限,这个配方有很高的失败几率,因为大气中存在氧气"
+				""
+				"&c10%概率获得1个&b多晶&a碳化硅&f锭 每份合成"
+				""
+				""
+				"&7[Due to the limited options for replacing gasses in recipes, this recipe has a high chance of failing due to oxgyen in the atmosphere]&f"
+				""
+				"&7[10% chance of 1 Polycrystalline Silicon Carbide Boule per craft]&f"
+			]
+			id: "24FCC7B3C250F2D8"
+			rewards: [
+				{
+					id: "41B9EC01D0FA7AF1"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0D780F4935217EBB"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+				{
+					id: "709B01F660F622F1"
+					item: "chemlib:carbon_dust"
+					type: "item"
+				}
+			]
+			title: "赌博&7[Gambling]&f"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24FCC7B3C250F2D8"]
+			description: [
+				"终于!在如此密集的基础设施之后,我们有了惰性气体来烹饪这些"
+				""
+				"&b2 多晶&a碳化硅&f锭 每份合成"
+				""
+				""
+				"&7[Finally! After so much intensive infrastructure we have a nobel gas to cook these under]&f"
+				""
+				"&7[2 Polycrystalline Silicon Carbide Boules per craft]&f"
+			]
+			id: "62218F8A9EBA26E0"
+			rewards: [
+				{
+					id: "132F4815946E3262"
+					item: "nyagibits_bytes:tier_two_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "30D4758316FB6C30"
+					item: "chemlib:argon_bucket"
+					type: "item"
+				}
+			]
+			title: "我们的问题氩(gone)了&7[Our problems Argon(e)]&f"
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4B88B2632966F946"]
+			description: [
+				"这是矿渣沙砾的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for slag gravel]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "immersiveengineering:slag_gravel"
+			id: "6E25827A414FCAC6"
+			rewards: [
+				{
+					id: "1E1C71CB88CB5698"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "702534410FBB2A9A"
+					title: "&a矿渣沙砾&f Tree"
+					type: "checkmark"
+				}
+			]
+			title: "自制沙砾&7[Homemade Gravel]&f"
+			x: -12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6E25827A414FCAC6"]
+			description: [
+				"虽然能在&e铁砾石&r上找到,但混凝土生产还是得自己造!"
+				""
+				"&b1 &a矿渣沙砾&f 每份合成"
+				""
+				""
+				"&7[While able to be found on Iron Boulders you'll want to make your own for concrete production!]&f"
+				""
+				"&7[1 Slag Gravel per craft]&f"
+			]
+			id: "75BDDB33D26E3E34"
+			rewards: [
+				{
+					id: "5093BDDB63B7AE38"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4D34A144FBF6636D"
+					item: "thermal:slag"
+					type: "item"
+				}
+			]
+			title: "矿渣？不,你才是矿渣&7[Slag? No you're a slag]&f"
+			x: -13.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["75BDDB33D26E3E34"]
+			description: [
+				"富矿渣通常产生于&e炼钢过程&r,因此本身含有更多金属,使其更适合混凝土生产……不知怎的？"
+				""
+				"&b4 &a矿渣沙砾&f 每份合成"
+				""
+				""
+				"&7[Rich slag is often produced in the steel making process and thus itself has more metal making it better for concrete production... somehow?]&f"
+				""
+				"&7[4 Slag Gravel per craft]&f"
+			]
+			id: "453CA3F8C9869151"
+			rewards: [
+				{
+					id: "422EAA8CA5F31F3A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "129EE3ED0C875095"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+			]
+			title: "矿渣但资产阶级&7[Slag but Bourgeoisie]&f"
+			x: -14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"472213B0CD3A8117"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是铅酸电池的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for lead acid cells]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:lead_acid_cell"
+			id: "6A60597D0E27046C"
+			rewards: [
+				{
+					id: "1BE7EED3B9C2249E"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52E8D40872E8FC19"
+					title: "铅酸电池树"
+					type: "checkmark"
+				}
+			]
+			title: "非常适合水族箱&7[Perfect for aquariums]&f"
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6A60597D0E27046C"]
+			description: [
+				"高效生产这样的电池需要一定程度的&e电力基础设施&r,很遗憾这意味着你的第一批电池将&c效率低得可怕&r"
+				""
+				""
+				"&7[Producing cells like this efficiently requires some degree of electrical infrastructure and sadly means your first cells will be horribly inefficient to produce]&f"
+			]
+			id: "4412A953C2422FBE"
+			rewards: [
+				{
+					id: "58F60EDF5D530816"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B9EDE7343EC4D73"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "18665C00D743AC7F"
+					item: "nyagibits_bytes:raw_lead_sulphide"
+					type: "item"
+				}
+				{
+					id: "09835217167417C0"
+					item: "nyagibits_bytes:raw_volcanic_sulfur"
+					type: "item"
+				}
+				{
+					id: "2043D67A1E7291AB"
+					item: "nyagibits_bytes:chemically_inert_wood"
+					type: "item"
+				}
+			]
+			title: "打包好并祈祷它不会爆炸&7[Pack it in and pray it doesnt explode]&f"
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4412A953C2422FBE"]
+			description: [
+				"现在有了电,我们可以生产工业级硫酸了"
+				""
+				"&b1 铅酸电池 每份合成"
+				""
+				""
+				"&7[Now with electricity we can produce industrial quality sulfuric acid]&f"
+				""
+				"&7[1 Lead Acid Cell per craft]&f"
+			]
+			id: "2DEEE445F3A650A2"
+			rewards: [
+				{
+					id: "395235783339A2C6"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E00ECFC6EE16E6D"
+					item: "chemlib:sulfuric_acid"
+					type: "item"
+				}
+			]
+			title: "这么多硫磺……&7[So much sulfurrrrrr]&f"
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"2DEEE445F3A650A2"
+				"5CBD2601022F5420"
+			]
+			description: [
+				"使用一些非常粗糙的塑料,酸液泄漏就不那么令人担心了,这意味着相同体积的材料可以生产更多电池"
+				""
+				"&b2 铅酸电池 每份合成"
+				""
+				""
+				"&7[With some very crude plastic acid leaking out is less of a concern, meaning the same volume of material lets you produce more cells]&f"
+				""
+				"&7[2 Lead Acid Cell per craft]&f"
+			]
+			id: "2BD3D4A7AB8A7CB8"
+			rewards: [
+				{
+					id: "5BA388ACE267A8A3"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6C765015A9E7051B"
+					item: "immersiveengineering:plate_duroplast"
+					type: "item"
+				}
+			]
+			title: "也很毒&7[Also quite toxic]&f"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"472213B0CD3A8117"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是天盾护盾的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for skystone shielding]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:skystone_shielding"
+			id: "27D593107293F670"
+			rewards: [
+				{
+					id: "1F30DD81B89CF9CE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6BE1B7BBB58DFA72"
+					title: "陨石护盾树"
+					type: "checkmark"
+				}
+			]
+			title: "任何东西都能当盾牌,只要你说是&7[Anything is a shield if you say it is]&f"
+			x: -9.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1FD280C41EA83219"]
+			description: [
+				"将硅锭包裹在液态天石中比想象中棘手得多.话虽如此,效率的提升是巨大的."
+				""
+				"拿着它也很疼,哎哟"
+				""
+				"&b8 天盾护盾 每份合成"
+				""
+				""
+				"&7[Encrusting a boule in liquified skystone proves to be quite a bit trickier than one would expect. That being said the increase in efficiency is huge.]&f"
+				""
+				"&7[It also hurts to hold this, ouchie]&f"
+				""
+				"&7[8 Skystone Shielding per craft]&f"
+			]
+			id: "4E5CA1A01137DED8"
+			rewards: [
+				{
+					id: "314C8D18059CA92F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "67A29720DE6B9B22"
+					item: "nyagibits_bytes:skystone_encrusted_boule"
+					type: "item"
+				}
+			]
+			title: "这基本上就是另一种岩石&7[This is basically another type of rock]&f"
+			x: -11.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["27D593107293F670"]
+			description: [
+				"这是一块岩石板,但岩石来自太空,因此是魔法"
+				""
+				"&b1 天盾护盾 每份合成"
+				""
+				""
+				"&7[This is a slab of rock, but the rock is from space, therefore, magical]&f"
+				""
+				"&7[1 Skystone Shielding per craft]&f"
+			]
+			id: "1FD280C41EA83219"
+			rewards: [
+				{
+					id: "1A246536759936F5"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72495E71FBB790C4"
+					item: "create:deployer"
+					type: "item"
+				}
+				{
+					id: "14C2E5278990F97C"
+					item: "ae2:sky_stone_slab"
+					type: "item"
+				}
+				{
+					id: "3C21CB0C1B65308F"
+					item: "ae2:sky_dust"
+					type: "item"
+				}
+				{
+					id: "6DB3250C7F3CE6CE"
+					item: "chemlib:iron_plate"
+					type: "item"
+				}
+			]
+			title: "这完全合理&7[This makes perfect sense]&f"
+			x: -10.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"4CBFDFBD1A71E6B4"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是墨水的缩放树"
+				""
+				""
+				"&7[This is the scaling tree for ink]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:ink"
+			id: "06A7C4F97B02E62B"
+			rewards: [
+				{
+					id: "17020DDF286F8DF5"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0559FE5333D8148A"
+					title: "墨水树"
+					type: "checkmark"
+				}
+			]
+			title: "哦天哪,我的手上沾满了墨渍&7[Oh god I stained the hell out of my hands]&f"
+			x: -4.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["06A7C4F97B02E62B"]
+			description: [
+				"在锅里煮沸并搅拌一些鱿鱼的器官……等等,我们是女巫吗？"
+				""
+				"&b2 墨水 每份合成"
+				""
+				""
+				"&7[Boil and spin up some organs from a squid in a cauldron... Wait are we witches?]&f"
+				""
+				"&7[2 Ink per craft]&f"
+			]
+			id: "7AFFA55BBF8B8AEF"
+			rewards: [
+				{
+					id: "17EBE65B83F02641"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "390640725C70ABFB"
+					item: "minecraft:ink_sac"
+					type: "item"
+				}
+				{
+					id: "44BB2919DFDC24E9"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+				{
+					id: "51C18220BCB2235D"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "辛勤与烦恼；火焰燃烧,大锅冒泡&7[Toil and trouble; fire burn and cauldron bubble]&f"
+			x: -3.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3B5BF8BC78509E4D"]
+			description: [
+				"经过一些工业规模的石油精炼和数以千计的钢锭之后,我们终于可以更高效地处理墨水了"
+				""
+				"&b12 墨水 每份合成"
+				""
+				""
+				"&7[With some industrial scale oil refinement and many thousands of steel ingots later, we can finally process ink more efficiently]&f"
+				""
+				"&7[12 Ink per craft]&f"
+			]
+			id: "0D62B2C09E734557"
+			rewards: [
+				{
+					id: "41EDF519730C4A31"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4936099D0C088696"
+					item: "nyagibits_bytes:bucket_of_acetone"
+					type: "item"
+				}
+			]
+			title: "我的指甲油 D:&7[My nail polish D:]&f"
+			x: -1.5d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"01E0198651D2A78F"
+				"4B88B2632966F946"
+			]
+			description: [
+				"&c这是你"
+				"{@pagebreak}"
+				"&4ctc&agtc tagagccacc gtccagggag caggtagctg ctgggctccg gggacacttt"
+				"&4gcgttcgggc tgggagcgtg ctttccacga cggtgacacg cttccctgga ttggcagcca"
+				"&4gactgccttc cgggtcactg ccatggagga gccgcagtca gatcctagcg tcgag&c"
+				"&4tctgagtcag gaaacatttt cagacctatg gaaactactt cctg&aca acgttctgtc"
+				"&4&cttgccg tcccaagcaa tggatgattt gatgctgtcc ccggacgata ttgaacaatg"
+				"&4gttcactgaa gacccaggtc cagatgaagc tcccagaatg ccagaggctg ct&cgt"
+				"&4gg&ctgca ccagcagctc ctacaccggc gg&ctgca ccag&ct cctgg&ct"
+				"&4gtcatcttct gtcccttccc ag&accta ccagggcagc tacggtttcc gtctgggctt"
+				"&4cttgcattct gggacagcca agtctgtgac ttgcacgtac t&ctgccc tcaacaagat"
+				"&4gttttgccaa ctggccaaga cctgccctgt gcagctgtgg gttgattcca ca&cgcc"
+				"&4cggcacccgc gtccgcgcca tggccatcta caagcagtca cagcacatga cggaggttgt"
+				"&4gaggcgctgc &caccatg agcgctgctc agatagcgat ggtctggccc ctcctcagca"
+				"&4tcttatccga gtggaaggaa atttgcgtgt ggagtatttg gatgacagaa acacttttcg"
+				"&4acatagtgtg gtggtgccct atgagccgcc tgaggttggc tctgactgta ccaccatcca"
+				"&4ctacaactac atgtgtaaca gttcctgcat gggcggcatg aaccggaggc ccatcctcac"
+				"&4catcatcaca ctggaagact ccagtggtaa tctactggga cggaacagct ttgaggtgcg"
+				"&4tgtttgtgcc tgtcctggga gagaccggcg cacagaggaa gagaatctcc gcaagaaagg"
+				"&4ggagcctcac cacgagctgc &cagggag cactaagcga gcactgccca acaacaccag"
+				"&4ctcctctccc cagccaaaga agaaaccact ggatggagaa tatttcaccc ttcagatccg"
+				"&4tgggcgtgag cgcttcgaga tgttccgaga gctgaatgag gccttggaac tcaaggatgc"
+				"&4ccaggctggg aaggagccag gggggagcag ggctcactcc agccacctga agtcc&a"
+				"&4gggtcagtct acctcccgcc at&act catgttcaag acagaagggc ctgactcaga"
+				"&4ctgacattct ccacttcttg tt&cactg acagcctccc a&catct ctccct&c"
+				"&4tgccattttg ggttttgggt ctttgaaccc ttgcttgcaa taggtgtgcg tcagaagcac"
+				"&4ccaggacttc catttgcttt gtcccggggc tccactgaac aagttggcct gcactggtgt"
+				"&4tttgttgtgg ggaggaggat ggggagtagg acataccagc ttagatttta aggtttttac"
+				"&4tgtgagggat gtttgggaga tgtaagaaat gttcttgcag ttaagggtta gtttacaatc"
+				"&4agccacattc taggtagggg cccacttcac cgtactaacc agggaagctg tccctcactg"
+				"&4ttgaattttc tctaacttca aggcccatat ctgtgaaatg ctggcatttg cacctacctc"
+				"&4acagagtgca ttgtgagggt taatgaaata atgtacatct ggccttgaaa ccacctttta"
+				"&4ttacatgggg tctagaactt ga&cttg agggtgcttg ttccctctcc ctgttggtcg"
+				"&4gtgggttggt agtttctaca gttgggcagc tggttaggta gagggagttg tcaagtctct"
+				"&4gctggcccag ccaaaccctg tctgacaacc tcttggtgaa ccttagtacc t&aggaaa"
+				"&4tctca&ca tcccacaccc tggaggattt catctcttgt atatgatgat ctggatccac"
+				"&4caagacttgt tttatgctca gggtcaattt cttttttctt tttttttttt ttttttcttt"
+				"&4ttctttgaga ctgggtctcg ctttgttgcc caggctggag tggagtggcg tgatcttggc"
+				"&4ttactgcagc ctttgcctcc ccggctcgag cagtcctgcc tcagcctccg gagtagctgg"
+				"&4gaccacaggt tcatgccacc atggccagcc aacttttgca tgttttgtag agatggggtc"
+				"&4tcacagtgtt gcccaggctg gtctcaaact cctgggctca ggcgatccac ctgtctcagc"
+				"&4ctcccagagt gctgggatta caattgtgag ccaccacgtc cagctggaag ggtcaacatc"
+				"&4ttttacattc tgcaagcaca tctgcatttt ca&caccc tt&ctcct tctccctttt"
+				"&4tatatcccat ttttatatcg atctcttatt ttacaataaa actttgctgc ca"
+				""
+				""
+				"&7[This Is You]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[ctcaaaagtc tagagccacc gtccagggag caggtagctg ctgggctccg gggacacttt]&f"
+				"&7[gcgttcgggc tgggagcgtg ctttccacga cggtgacacg cttccctgga ttggcagcca]&f"
+				"&7[gactgccttc cgggtcactg ccatggagga gccgcagtca gatcctagcg tcgagccccc]&f"
+				"&7[tctgagtcag gaaacatttt cagacctatg gaaactactt cctgaaaaca acgttctgtc]&f"
+				"&7[ccccttgccg tcccaagcaa tggatgattt gatgctgtcc ccggacgata ttgaacaatg]&f"
+				"&7[gttcactgaa gacccaggtc cagatgaagc tcccagaatg ccagaggctg ctccccccgt]&f"
+				"&7[ggcccctgca ccagcagctc ctacaccggc ggcccctgca ccagccccct cctggcccct]&f"
+				"&7[gtcatcttct gtcccttccc agaaaaccta ccagggcagc tacggtttcc gtctgggctt]&f"
+				"&7[cttgcattct gggacagcca agtctgtgac ttgcacgtac tcccctgccc tcaacaagat]&f"
+				"&7[gttttgccaa ctggccaaga cctgccctgt gcagctgtgg gttgattcca cacccccgcc]&f"
+				"&7[cggcacccgc gtccgcgcca tggccatcta caagcagtca cagcacatga cggaggttgt]&f"
+				"&7[gaggcgctgc ccccaccatg agcgctgctc agatagcgat ggtctggccc ctcctcagca]&f"
+				"&7[tcttatccga gtggaaggaa atttgcgtgt ggagtatttg gatgacagaa acacttttcg]&f"
+				"&7[acatagtgtg gtggtgccct atgagccgcc tgaggttggc tctgactgta ccaccatcca]&f"
+				"&7[ctacaactac atgtgtaaca gttcctgcat gggcggcatg aaccggaggc ccatcctcac]&f"
+				"&7[catcatcaca ctggaagact ccagtggtaa tctactggga cggaacagct ttgaggtgcg]&f"
+				"&7[tgtttgtgcc tgtcctggga gagaccggcg cacagaggaa gagaatctcc gcaagaaagg]&f"
+				"&7[ggagcctcac cacgagctgc ccccagggag cactaagcga gcactgccca acaacaccag]&f"
+				"&7[ctcctctccc cagccaaaga agaaaccact ggatggagaa tatttcaccc ttcagatccg]&f"
+				"&7[tgggcgtgag cgcttcgaga tgttccgaga gctgaatgag gccttggaac tcaaggatgc]&f"
+				"&7[ccaggctggg aaggagccag gggggagcag ggctcactcc agccacctga agtccaaaaa]&f"
+				"&7[gggtcagtct acctcccgcc ataaaaaact catgttcaag acagaagggc ctgactcaga]&f"
+				"&7[ctgacattct ccacttcttg ttccccactg acagcctccc acccccatct ctccctcccc]&f"
+				"&7[tgccattttg ggttttgggt ctttgaaccc ttgcttgcaa taggtgtgcg tcagaagcac]&f"
+				"&7[ccaggacttc catttgcttt gtcccggggc tccactgaac aagttggcct gcactggtgt]&f"
+				"&7[tttgttgtgg ggaggaggat ggggagtagg acataccagc ttagatttta aggtttttac]&f"
+				"&7[tgtgagggat gtttgggaga tgtaagaaat gttcttgcag ttaagggtta gtttacaatc]&f"
+				"&7[agccacattc taggtagggg cccacttcac cgtactaacc agggaagctg tccctcactg]&f"
+				"&7[ttgaattttc tctaacttca aggcccatat ctgtgaaatg ctggcatttg cacctacctc]&f"
+				"&7[acagagtgca ttgtgagggt taatgaaata atgtacatct ggccttgaaa ccacctttta]&f"
+				"&7[ttacatgggg tctagaactt gacccccttg agggtgcttg ttccctctcc ctgttggtcg]&f"
+				"&7[gtgggttggt agtttctaca gttgggcagc tggttaggta gagggagttg tcaagtctct]&f"
+				"&7[gctggcccag ccaaaccctg tctgacaacc tcttggtgaa ccttagtacc taaaaggaaa]&f"
+				"&7[tctcacccca tcccacaccc tggaggattt catctcttgt atatgatgat ctggatccac]&f"
+				"&7[caagacttgt tttatgctca gggtcaattt cttttttctt tttttttttt ttttttcttt]&f"
+				"&7[ttctttgaga ctgggtctcg ctttgttgcc caggctggag tggagtggcg tgatcttggc]&f"
+				"&7[ttactgcagc ctttgcctcc ccggctcgag cagtcctgcc tcagcctccg gagtagctgg]&f"
+				"&7[gaccacaggt tcatgccacc atggccagcc aacttttgca tgttttgtag agatggggtc]&f"
+				"&7[tcacagtgtt gcccaggctg gtctcaaact cctgggctca ggcgatccac ctgtctcagc]&f"
+				"&7[ctcccagagt gctgggatta caattgtgag ccaccacgtc cagctggaag ggtcaacatc]&f"
+				"&7[ttttacattc tgcaagcaca tctgcatttt caccccaccc ttcccctcct tctccctttt]&f"
+				"&7[tatatcccat ttttatatcg atctcttatt ttacaataaa actttgctgc ca]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "5829CD62BB33D143"
+			rewards: [
+				{
+					id: "3779152E21A8FB1E"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "被压制...&7[Supressed...]&f"
+			tasks: [
+				{
+					id: "0CBA622ABC4767F5"
+					item: "nyagibits_bytes:inert_god_heart"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"5829CD62BB33D143"
+				"013A60BF61FBD960"
+			]
+			description: [
+				"&c一首与使命共鸣的歌"
+				""
+				""
+				"&7[A song resonating with purpose]&f"
+			]
+			id: "203EE5CC6CE5D9F9"
+			rewards: [
+				{
+					id: "6FE608CE13CA4FC5"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "仇恨的和谐&7[Harmony of hate]&f"
+			tasks: [
+				{
+					id: "6C121EA13D8E0040"
+					item: "nyagibits_bytes:faintly_resonating_god_heart"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"472213B0CD3A8117"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是活性炭的规模树"
+				""
+				""
+				"&7[This is the scaling tree for activated charcoal]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:activated_charcoal"
+			id: "4D3DF93F34A14E87"
+			rewards: [
+				{
+					id: "7B24F35CDE68A8DE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "565041BE8B90FF2E"
+					title: "&a活性炭&f 树"
+					type: "checkmark"
+				}
+			]
+			title: "请勿与药物同服!!!!&7[Do Not Take With Medicine!!!!]&f"
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4D3DF93F34A14E87"]
+			description: [
+				"通过将木炭置于热酸性条件下,我们可以使其更具多孔性,从而使其能够过滤许多化合物"
+				""
+				"&b4 &a活性炭&f/每次合成"
+				""
+				""
+				"&7[By subjecting charcoal to hot acidic conditions we can make it more porous allowing it to act as a filter for many compounds]&f"
+				""
+				"&7[4 Activated Charcoal per craft]&f"
+			]
+			id: "5838A626ED8F0E27"
+			rewards: [
+				{
+					id: "72C41D9D40B3CD4C"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3F7E5B4AF2241B99"
+					item: "nyagibits_bytes:bottle_of_malic_and_citric_acid"
+					type: "item"
+				}
+			]
+			title: "好了,让我们开始煮吧&7[Alr lets get ya boilin']&f"
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5838A626ED8F0E27"]
+			description: [
+				"使用更烈的酸可以大幅提高活性炭的产量"
+				""
+				"&b16 &a活性炭&f/每次合成"
+				""
+				""
+				"&7[Using some spicier acid we can dramatically improve the yield of activated charcoal]&f"
+				""
+				"&7[16 Activated Charcoal per craft]&f"
+			]
+			id: "177953D7870B9364"
+			rewards: [
+				{
+					id: "4B847E96E11BABE2"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1E64C497FFC0E339"
+					item: "chemlib:phosphoric_acid"
+					type: "item"
+				}
+			]
+			title: "更强的酸&7[Acid but more]&f"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"472213B0CD3A8117"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是化学惰性木的规模树"
+				""
+				""
+				"&7[This is the scaling tree for chemically inert wood]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:chemically_inert_wood"
+			id: "15B68BB7170FFDFE"
+			rewards: [
+				{
+					id: "3C47AA0292F74F81"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1BABC68D81AADD6E"
+					title: "化学惰性木材树"
+					type: "checkmark"
+				}
+			]
+			title: "点燃我的桌子&7[Setting my table on fire]&f"
+			x: -11.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["15B68BB7170FFDFE"]
+			description: [
+				"通过在木材上利用酸形成一层碳,可以保护其免受进一步的化学侵蚀"
+				""
+				"&b1 化学惰性木/每次合成"
+				""
+				""
+				"&7[By forming a layer of carbon on wood with acid you can protect it against further chemical attack]&f"
+				""
+				"&7[1 Chemically Inert Wood per craft]&f"
+			]
+			id: "19227E0CFD95F157"
+			rewards: [
+				{
+					id: "2442A2BD7A0506D9"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "065E100607F58013"
+					item: "nyagibits_bytes:bottle_of_malic_and_citric_acid"
+					type: "item"
+				}
+			]
+			title: "愤怒的&a番茄汁&f&7[Angry Tomato Juice]&f"
+			x: -12.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"639B2FF66B0FB1B4"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是植物魔法的元素符文规模树"
+				""
+				""
+				"&7[This is the scaling tree for botania elemental runes]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "botania:rune_fire"
+			id: "0F19705DACECC023"
+			rewards: [
+				{
+					id: "47D0C4CF4941227A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52745F0093BD8A6F"
+					title: "&d植物魔法&f 元素符文树"
+					type: "checkmark"
+				}
+			]
+			title: "地狱般的物品需求,耶!&7[Hellish item requirements yay!]&f"
+			x: -12.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0F19705DACECC023"]
+			description: [
+				"符文制作可不便宜!有些符文需要将花运行至枯萎"
+				""
+				"&b2 火符文/每次合成,消耗 &a1 火红莲糊&r"
+				""
+				""
+				"&7[Runes are not cheap to make! Some require running flowers to failure]&f"
+				""
+				"&7[2 Fire Runes per craft using 1 Endoflame mush]&f"
+			]
+			id: "1686F2FD5D914DC7"
+			rewards: [
+				{
+					id: "481E9C92898809D3"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7F60A4ABD0366CEA"
+					item: "nyagibits_bytes:endoflame_mush"
+					type: "item"
+				}
+			]
+			title: "植物尸体&7[Plant Corpses]&f"
+			x: -13.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1686F2FD5D914DC7"
+				"50FDF49B52314764"
+			]
+			description: [
+				"通过精炼糊状物,你可以降低符文制作中每单位的消耗.不过你仍然需要承担其他组件的全部成本"
+				""
+				"&b2 火符文/每次合成,消耗 &a1/8 火红莲糊&r"
+				""
+				""
+				"&7[By refining the mush you can lower the per-unit use of it in crafting runes. You will still be eating the full cost of the other components however]&f"
+				""
+				"&7[2 Fire Runes per craft using 1/8th of an Endoflame mush]&f"
+			]
+			id: "6F107C4F7CB38DB4"
+			rewards: [
+				{
+					id: "72D6CE616C4B2946"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1412810BA55D55A2"
+					item: "nyagibits_bytes:everburn_tar"
+					type: "item"
+				}
+			]
+			title: "嘿嘿嘿,它旋转&7[Hehehe, it spin]&f"
+			x: -14.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"66DDC75CB8C3D557"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是灭火器的规模树"
+				""
+				""
+				"&7[This is the scaling tree for fire extinguishers]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:fire_extinguisher"
+			id: "57F177720529C750"
+			rewards: [
+				{
+					id: "5FFFFE4640F3247A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "20D83A92FB9D0187"
+					title: "灭火器树"
+					type: "checkmark"
+				}
+			]
+			title: "等等,我们还要扩大这些？&7[Wait we have to scale these?]&f"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["57F177720529C750"]
+			description: [
+				"&a二氧化碳&f将成为你第一个可用的阻燃材料.它在处理电器和易燃液体方面相当有效."
+				""
+				"&b1 灭火器/每次合成"
+				""
+				""
+				"&7[Carbon Dioxide will be your first available fire retardant material. It is rather effective at handling electrical and flammable liquids.]&f"
+				""
+				"&7[1 Fire Extinguisher per craft]&f"
+			]
+			id: "29346FA747ECB3B9"
+			rewards: [
+				{
+					id: "1159B58B9BD80B82"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6484AB87E7C6E000"
+					item: "chemlib:carbon_dioxide"
+					type: "item"
+				}
+			]
+			title: "只需用力呼气&7[Just breath out really hard]&f"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["29346FA747ECB3B9"]
+			description: [
+				"七氟丙烷是一种非常强大的灭火剂,它能做到二氧化碳所能做的事情,同时还能有效扑灭涉及可燃固体材料的火灾"
+				""
+				"&b2 灭火器/每次合成"
+				""
+				""
+				"&7[Heptafluoropropane is a very powerful agent in smothering fires as it can do what CO2 can while also working very well against fires involving combustable solid materials]&f"
+				""
+				"&7[2 Fire Extinguisher per craft]&f"
+			]
+			id: "016B39760ABA3D50"
+			rewards: [
+				{
+					id: "093ADC3B12D862D6"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "27B0B1BE50039602"
+					item: "nyagibits_bytes:sample_heptafluoropropane"
+					type: "item"
+				}
+			]
+			title: "Hepeptetetptep 搞什么鬼&7[Hepeptetetptep what the hell]&f"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["07E1088AA73FF590"]
+			description: [
+				"每个这些转化与其非微光版本相同."
+				"微光原木/木头 --> 活木"
+				"微光石头 --> 活石"
+				"微光安山岩 --> 锂辉石"
+				""
+				"&b4倍 &a处理&f 时间 (15 &a秒&f)"
+				""
+				""
+				"&7[Each of these converts like its non-glimmering counterpart.]&f"
+				"&7[Glimmering Log/Wood --> Living Wood]&f"
+				"&7[Glimmering Stone --> Living Stone]&f"
+				"&7[Glimmering Andesite --> Livisite]&f"
+				""
+				"&7[4x Processing Time (15 Seconds)]&f"
+			]
+			id: "7C224523A761D075"
+			rewards: [
+				{
+					id: "7CE7EB587A087627"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4DA0A488A20CFB7E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:glimmering_woods"
+						}
+					}
+					title: "任何微光木材"
+					type: "item"
+				}
+				{
+					id: "49D2DEED005AE61A"
+					item: "nyagibits_bytes:glimmering_stone"
+					type: "item"
+				}
+				{
+					id: "0D682A98DEB6C225"
+					item: "nyagibits_bytes:glimmering_andesite"
+					type: "item"
+				}
+			]
+			title: "效率微光&7[Glimmering with Efficiency]&f"
+			x: -5.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["7AFFA55BBF8B8AEF"]
+			description: [
+				"制作钢时产生的所有烟灰残留物都可以加入混合物中,以更高效地制作墨水!"
+				""
+				"然而,它太稀了,不能直接使用,需要某种东西让它稍微凝结……"
+				""
+				"&b6 墨水/每次合成"
+				""
+				""
+				"&7[All that sooty residue from making steel can be added to the mix to make ink far more efficiently!]&f"
+				""
+				"&7[However, it is way too runny to be used as-is, need something to congeal it somewhat...]&f"
+				""
+				"&7[6 Ink per craft]&f"
+			]
+			icon: "nyagibits_bytes:bucket_of_thin_ink"
+			id: "3B5BF8BC78509E4D"
+			rewards: [
+				{
+					id: "3AF94D66146F1F09"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "423D28451DD8C4D0"
+					item: "nyagibits_bytes:carbon_residue"
+					type: "item"
+				}
+				{
+					id: "7FF93481B5126336"
+					item: "nyagibits_bytes:bucket_of_thin_ink"
+					type: "item"
+				}
+			]
+			title: "薄冰——墨.薄墨.&7[On Thin Ic- Ink. Thin Ink.]&f"
+			x: -2.5d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"4D339608203DD4F6"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是醋的规模树"
+				""
+				""
+				"&7[This is the scaling tree for vinegar]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:bottle_of_vinegar"
+			id: "61409154D028F9A4"
+			rewards: [
+				{
+					id: "37E2EC7A5437C6D3"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4233DAB7E6BC1F0F"
+					title: "可惜不是香脂"
+					type: "checkmark"
+				}
+			]
+			title: "(通常)可食用酸&7[(Usually) Edible Acid]&f"
+			x: -11.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["61409154D028F9A4"]
+			description: [
+				"只需将所有东西搅拌在一起,总会有些东西粘住的."
+				"……为什么它发酵得这么快？"
+				""
+				"&b1 瓶醋/每次合成"
+				""
+				""
+				"&7[Just blend it all together and something is bound to stick.]&f"
+				"&7[...why did it ferment so quickly?]&f"
+				""
+				"&7[1 Bottle of Vinegar per craft]&f"
+			]
+			icon: "pneumaticcraft:yeast_culture_bucket"
+			id: "5C72FB750A0192BC"
+			rewards: [
+				{
+					id: "4E80F04440E4A85C"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4AFE167D2DC4BAF1"
+					item: "pneumaticcraft:yeast_culture_bucket"
+					type: "item"
+				}
+				{
+					id: "2A782E5FAF795729"
+					item: "nyagibits_bytes:bottle_of_malic_and_citric_acid"
+					type: "item"
+				}
+				{
+					id: "0F59CEEB685A47F8"
+					item: "minecraft:sugar"
+					type: "item"
+				}
+			]
+			title: "家酿&7[Homebrewing]&f"
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C72FB750A0192BC"]
+			description: [
+				"醋酸菌培养物可以让你制作醋引子."
+				""
+				"喂养醋引子以获得更多,然后分出一部分并加热以杀死其中的细菌,得到醋,然后装瓶."
+				""
+				"&c制作初始引子并不容易!不要全部用完!"
+				""
+				"&b8 瓶醋/每次合成*"
+				""
+				"&7*(一次合成指利用醋引子的净增量来制作醋)"
+				""
+				""
+				"&7[A culture of Acetobacter will let you make Vinegar starter.]&f"
+				""
+				"&7[Feed the vinegar starter to get more, then split some of it off and cook it to kill the bacteria inside and get vinegar, which you can then bottle up.]&f"
+				""
+				"&7[Making the initial starter is not easy! Do not use it all up!]&f"
+				""
+				"&7[8 Bottles of Vinegar per craft*]&f"
+				""
+				"&7[*(A craft means using the net gain of vinegar starter to make vinegar)]&f"
+			]
+			icon: "nyagibits_bytes:petri_dish_acetobacter"
+			id: "170BE4DB9EBBA2E6"
+			rewards: [
+				{
+					id: "1935F132ED398DDC"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "69640773EF129B9F"
+					item: "nyagibits_bytes:petri_dish_acetobacter"
+					type: "item"
+				}
+				{
+					id: "75C5AAC9A032D90A"
+					item: "nyagibits_bytes:bucket_of_vinegar_starter"
+					type: "item"
+				}
+				{
+					id: "2D30D54A38D3A59B"
+					item: "chemlib:ethanol"
+					type: "item"
+				}
+			]
+			title: "冲洗并重复&7[Rinse and Repeat]&f"
+			x: -13.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["170BE4DB9EBBA2E6"]
+			description: [
+				"使用经过处理的饕餮菇糊代替方糖(并加入更多酵母培养物),每次批次可以得到更多的醋引子."
+				""
+				"事实上,在扣除返回循环的部分后,你能得到8倍的产量!"
+				""
+				"&b64 瓶醋/每次合成*"
+				""
+				"&7*(一次合成指利用醋引子的净增量来制作醋)"
+				""
+				""
+				"&7[Using processed munchdew mush instead of sugar cubes (and adding a lot more yeast culture) gives way more vinegar starter per batch.]&f"
+				""
+				"&7[In fact, after removing the portion to cycle back in, you get 8 times as much!]&f"
+				""
+				"&7[64 Bottles of Vinegar per craft*]&f"
+				""
+				"&7[*(A craft means using the net gain of vinegar starter to make vinegar)]&f"
+			]
+			id: "0FBF65F88D63B7A8"
+			rewards: [
+				{
+					id: "02208CA1334E714B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "66EFAB8D993231E1"
+					item: "nyagibits_bytes:mana_imbued_glucose_crystal"
+					type: "item"
+				}
+			]
+			title: "&a能量冲击&f(等等,不对,是酸的)&7[Sugar Rush (wait no, it's sour)]&f"
+			x: -14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"37FAB0261BCDF974"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是几丁质样本的规模树"
+				""
+				""
+				"&7[This is the scaling tree for samples of chitin]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "chemlib:chitin"
+			id: "3530206414F3F62A"
+			rewards: [
+				{
+					id: "541495252774117A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1F3BE315195369D9"
+					title: "螃蟹化"
+					type: "checkmark"
+				}
+			]
+			title: "派拉斯特汤&7[Parasect Soup]&f"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3530206414F3F62A"]
+			description: [
+				"取一些由Marimorphosis产生的菌丝岩,扔进雾化器."
+				"简单,但产量不高."
+				""
+				"&b15% 几率获得一份几丁质样本"
+				""
+				""
+				"&7[Take some Mycelite produced by the Marimorphosis and toss it in an atomizer.]&f"
+				"&7[Simple, but the yield is not great.]&f"
+				""
+				"&7[15% chance to get a Sample of Chitin]&f"
+			]
+			id: "0BDF4685AD5AA392"
+			rewards: [
+				{
+					id: "5DC89882F7B8F06D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0864F26ED58A3461"
+					item: "botania:metamorphic_fungal_stone"
+					type: "item"
+				}
+			]
+			title: "蘑菇迷幻&7[Stoned on Shrooms]&f"
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0BDF4685AD5AA392"]
+			description: [
+				"将含有几丁质的东西与氢氧化钠和盐酸混合."
+				""
+				"大多数真菌都可以使用,不过一些贝类也行."
+				""
+				"加热一桶所得溶液,得到不纯的&a几丁质粉&f,你可以将其溶解成几丁质样本."
+				""
+				"&b8 份几丁质样本/每桶未漂白溶液*"
+				""
+				"&7*由于后续步骤涉及不同比例,一桶未漂白溶液被用作参考点."
+				""
+				""
+				"&7[Mix together something that contains chitin, with sodium hydroxide and hydrochloric acid.]&f"
+				""
+				"&7[Most fungi can be used, although some shellfish will also work.]&f"
+				""
+				"&7[Heat a bucket of the resulting solution to get Impure Chitin Dust, which you can dissolve into Samples of Chitin.]&f"
+				""
+				"&7[8 Samples of Chitin per bucket of unbleached solution*]&f"
+				""
+				"&7[*Since the next steps involve varying ratios, a bucket of unbleached solution is used as the reference point.]&f"
+			]
+			icon: "nyagibits_bytes:bucket_of_solution_unbleached_chitin"
+			id: "61558C9879828CE9"
+			rewards: [
+				{
+					id: "6A3D6CC660E21B6C"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "790BD6C8EF0B5CE5"
+					item: "nyagibits_bytes:bucket_of_solution_unbleached_chitin"
+					type: "item"
+				}
+				{
+					icon: "minecraft:brown_mushroom"
+					id: "4277CB8A0EB3B746"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:chitin_sources"
+						}
+					}
+					title: "任何几丁质来源"
+					type: "item"
+				}
+				{
+					id: "2BD7E0C95D948E7D"
+					item: "chemlib:chitin_dust"
+					type: "item"
+				}
+			]
+			title: "美味的几丁质&m汤&r溶液&7[Yummy Chitin SoupSolution]&f"
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["61558C9879828CE9"]
+			description: [
+				"用一些&a高锰酸钾&f和少量盐酸纯化几丁质溶液."
+				""
+				"这种转化效率不高,且大部分溶液不可回收,但整体产量仍然提高了."
+				""
+				"&b12.8 份几丁质样本/每桶未漂白溶液"
+				""
+				""
+				"&7[Purify the chitin solution with some Potassium Permanganate and a bit more HCL.]&f"
+				""
+				"&7[This conversion is not efficient and a good chunk of the solution is irrecoverable, but overall yield is still improved.]&f"
+				""
+				"&7[12.8 Samples of Chitin per bucket of unbleached solution]&f"
+			]
+			icon: "nyagibits_bytes:bucket_of_solution_decolorized_chitin"
+			id: "4B80B3418A01F813"
+			rewards: [
+				{
+					id: "2DEB6E514A019428"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2EC71C5507FA7B35"
+					item: "chemlib:potassium_permanganate"
+					type: "item"
+				}
+				{
+					id: "2B17035D679F2E33"
+					item: "nyagibits_bytes:bucket_of_solution_decolorized_chitin"
+					type: "item"
+				}
+			]
+			title: "不再那么好吃了&7[Not so yummy anymore]&f"
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B80B3418A01F813"]
+			description: [
+				"在清理几丁质溶液时加入少量浓缩过氧化氢,可以大幅提高过程效率."
+				""
+				"&b32 份几丁质样本/每桶未漂白溶液"
+				""
+				""
+				"&7[Add a bit of concentrated hydrogen peroxide while cleaning up the chitin solution to drastically increase the efficiency of the process.]&f"
+				""
+				"&7[32 Samples of Chitin per bucket of unbleached solution]&f"
+			]
+			id: "51178277EB505E79"
+			rewards: [
+				{
+					id: "11D293710B6DF510"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "出于法律考虑,那不是实际建议&7[For legal purposes, that is not actual advice]&f"
+			tasks: [
+				{
+					id: "5242E48DCDF58A8F"
+					item: "nyagibits_bytes:bucket_of_hydrogen_peroxide_015"
+					type: "item"
+				}
+			]
+			title: "不确定时,加危险化学品&7[When in doubt, add dangerous chemicals]&f"
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"68300CAEDAC23F73"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是魔力灌注葡萄糖晶体的规模树"
+				""
+				""
+				"&7[This is the scaling tree for mana-imbued glucose crystal]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:mana_imbued_glucose_crystal"
+			id: "1D21362DCA5080A2"
+			rewards: [
+				{
+					id: "20A38F5335096AA9"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0EA507C5B497D490"
+					title: "魔力灌注葡萄糖晶体"
+					type: "checkmark"
+				}
+			]
+			title: "要舔多少次？&7[How Many Licks?]&f"
+			x: -12.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"37FAB0261BCDF974"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是魔力灌注欧不裂的规模树"
+				""
+				""
+				"&7[This is the scaling tree for mana-imbued oobleck]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:mana_imbued_oobleck"
+			id: "703AFBD6C6C2718F"
+			rewards: [
+				{
+					id: "1D5E630D1C35A078"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52C5AEBF124C2F6F"
+					title: "魔力灌注非牛顿流体"
+					type: "checkmark"
+				}
+			]
+			title: "黏糊糊的美味&7[Gooplishious]&f"
+			x: -13.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1D21362DCA5080A2"]
+			description: [
+				"淬灭纤维素使糖重新组织成美丽的蓝色糖晶体"
+				""
+				"&b16 魔力灌注葡萄糖晶体/每次合成"
+				""
+				"&7注意:一次\"合成\"使用一整桶无定形纤维素计算"
+				""
+				""
+				"&7[Quenching the cellulose allows the sugars to re-organize into a beautiful blue sugar crystal]&f"
+				""
+				"&7[16 Mana-Imbued Glucose Crystal per craft]&f"
+				""
+				"&7[Note: A \"Craft\" is counted using the full bucket of Amorphous Cellulose]&f"
+			]
+			id: "15739E27BF75AB24"
+			rewards: [
+				{
+					id: "5B55078172EF0C0F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "68958A2354BA35C2"
+					item: "nyagibits_bytes:bucket_of_amorphous_cellulose"
+					type: "item"
+				}
+				{
+					id: "0E2D24051553131F"
+					item: "chemlib:sodium_hydroxide"
+					type: "item"
+				}
+			]
+			title: "健康网红产品&7[Wellness Influencer Product]&f"
+			x: -13.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["15739E27BF75AB24"]
+			description: [
+				"通过提高温度并加入少量hpa-4,可以实现更好的糖回收率.现在你可能会问&e\"我以为这会变成甲酸？\"&r,通常确实如此,但这里含有魔力,所以它是新且不同的,我说了算."
+				""
+				"&b24 魔力灌注葡萄糖晶体/每次合成"
+				""
+				""
+				"&7[By cranking up the temperature and adding a tiny amount of hpa-4 a better recovery of sugar can be achieved. Now you may be asking \"I thought this turned sugar to formic acid?\" and normally that would be true, but this has mana in it, which means it's new and different and I said so]&f"
+				""
+				"&7[24 Mana-Imbued Glucose Crystal per craft]&f"
+			]
+			id: "063D5E73ECFDB494"
+			rewards: [
+				{
+					id: "527A9DAA36DD9FCD"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4C4C752BFF8C00F5"
+					item: "nyagibits_bytes:sample_hpa_4"
+					type: "item"
+				}
+			]
+			title: "&a重金属&f酸&7[Heavy Metal Acid]&f"
+			x: -14.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["17226B31EC5F9C6C"]
+			description: [
+				"&eDSP&r,即磷酸氢二钠,可以起到增稠剂的作用,让你的糊状物变得更……糊"
+				""
+				"&b6 魔力灌注欧不裂/每次合成"
+				""
+				""
+				"&7[DSP, or disodium phosphate, can act as a thickening agent letting your mush get, well, mushier]&f"
+				""
+				"&7[6 Mana-Imbued Oobleck per craft]&f"
+			]
+			id: "3CD7CF49F7F7C866"
+			rewards: [
+				{
+					id: "6601D2767DC993A4"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3FFCAD4FF764E261"
+					item: "nyagibits_bytes:dsp_dust"
+					type: "item"
+				}
+			]
+			title: "FDA批准&7[FDA Approved]&f"
+			x: -15.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"5CBD2601022F5420"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是低压电容器的规模树 "
+				""
+				""
+				"&7[This is the scaling tree for low voltage capacitors ]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:low_voltage_capacitor"
+			id: "654419675F278563"
+			rewards: [
+				{
+					id: "2D78BC047150D89D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0B07226925F527FB"
+					title: "&a低压&f 电容器树"
+					type: "checkmark"
+				}
+			]
+			title: "小小的电容器——*砰*&7[Itty Bitty Ca- *bang*]&f"
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1C570F4478B123BA"]
+			description: [
+				"&a三氧化钼&f有用的电学特性允许你减少每个电容器中多晶碳化硅的用量,从而总体上制作更多电容器"
+				""
+				"&b4 &a低压&f电容器/每次合成"
+				""
+				""
+				"&7[Molybdenum Trioxide's useful electric properties allows you to use less polycrystalline silicon carbide per individual capacitor, allowing for more capacitors overall]&f"
+				""
+				"&7[4 Low Voltage Capacitors per craft]&f"
+			]
+			id: "511F73CE20F4D98B"
+			rewards: [
+				{
+					id: "55EE044F831F900A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4949BB185AD1B830"
+					item: "nyagibits_bytes:molybdenum_trioxide_dust"
+					type: "item"
+				}
+			]
+			title: "撒上一点&a重金属废料&f&7[A Sprinkle Of Heavy Metal]&f"
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["654419675F278563"]
+			description: [
+				"多晶&a碳化硅&f是一种坚固、高耐久、高导电性的材料,因此对电子产品至关重要"
+				""
+				"&b2 &a低压&f电容器/每次合成"
+				""
+				""
+				"&7[Polycrystalline Silicon Carbide is a robust high durability high conductivity material, making it vital for electronics]&f"
+				""
+				"&7[2 Low Voltage Capacitors per craft]&f"
+			]
+			id: "1C570F4478B123BA"
+			rewards: [
+				{
+					id: "50CF8AAA41A6D617"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "20CB8BB2E758C17C"
+					item: "nyagibits_bytes:polycrystalline_silicon_carbide"
+					type: "item"
+				}
+			]
+			title: "重要得令人痛苦&7[Painfully Important]&f"
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"28208E9BB8763E5C"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是镶天界石晶棒的规模树"
+				""
+				""
+				"&7[This is the scaling tree for skystone encrusted boules]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:skystone_encrusted_boule"
+			id: "4FDB45C6E4D43A98"
+			rewards: [
+				{
+					id: "5443F8C7662A1455"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "32CFD80E48099328"
+					title: "陨石包裹晶锭树"
+					type: "checkmark"
+				}
+			]
+			title: "痛苦得难以握住……&7[Painfully Painful.. to hold]&f"
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4FDB45C6E4D43A98"]
+			description: [
+				"需要冰来快速冷却熔化的天界石,使晶体在硅晶棒上形成"
+				""
+				"&b1 镶天界石晶棒/每次合成"
+				""
+				""
+				"&7[Ice is needed to rapidly cool molten skystone and allow for crystals to form on the silicon boule]&f"
+				""
+				"&7[1 Skystone Encrusted Boule per craft]&f"
+			]
+			id: "0783392C7388549C"
+			rewards: [
+				{
+					id: "2F029AACC23C86B6"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "26AB189C4C39D2E3"
+					item: "nyagibits_bytes:slushy_ice"
+					type: "item"
+				}
+			]
+			title: "完美的冰沙原料&7[Perfect Smoothie Ingredient]&f"
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0783392C7388549C"]
+			description: [
+				"&a干冰&f比普通冰更冷,能让天界石更有效地结晶,从而提高产量"
+				""
+				"&b2 镶天界石晶棒/每次合成"
+				""
+				""
+				"&7[Dry Ice, being colder than regular ice, allows the skystone to crystalize much more effectively, increasing yields]&f"
+				""
+				"&7[2 Skystone Encrusted Boules per craft]&f"
+			]
+			id: "29827CF2AE650CE1"
+			rewards: [
+				{
+					id: "6597BA89B9C7C48F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "76D2C689798698E5"
+					item: "nyagibits_bytes:dry_ice_slab"
+					type: "item"
+				}
+			]
+			title: "砖块中的冻伤&7[Frostbite In A Brick]&f"
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"256F108BD683D592"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是硫酸和三氧化硫样本的规模树"
+				""
+				""
+				"&7[This is the scaling tree for samples of sulfuric acid and sulfur trioxide]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "chemlib:sulfur_trioxide"
+			id: "018C4CE17066E57D"
+			rewards: [
+				{
+					id: "2E0726B242E5A711"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "380B93ED12294043"
+					title: "&a硫酸&f/&a三氧化硫&f Tree"
+					type: "checkmark"
+				}
+			]
+			title: "臭烘烘的工业天堂&7[Stinky Industrial Heaven]&f"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["018C4CE17066E57D"]
+			description: [
+				"&e火山硫磺&r是最容易获得的&d三氧化硫&r原料来源,而三氧化硫是硫酸的主要成分"
+				""
+				"&b&a2桶&f/每份火山硫磺"
+				""
+				"&7注意:输出量将考虑使用一整份火山硫磺,因为三氧化硫仍可从杂质粉尘中获取,但速率较低"
+				""
+				""
+				"&7[Volcanic sulfur is the easiest raw source of sulfur trioxide, a main ingredient of sulfuric acid]&f"
+				""
+				"&7[2 Buckets Per Volcanic Sulfur]&f"
+				""
+				"&7[Note: Outputs will account for the usage of a full volcanic sulfur as sulfur trioxide can still be sourced from impure dust at a lower rate]&f"
+			]
+			id: "4CA5BE4D9B354E6E"
+			rewards: [
+				{
+					id: "06718FC6D078915C"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "45945C75A4E8CA5A"
+					item: "nyagibits_bytes:raw_volcanic_sulfur"
+					type: "item"
+				}
+			]
+			title: "卡瓦伊真火山的恶魔之金&7[Kawah Ijen Devil's Gold]&f"
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4CA5BE4D9B354E6E"]
+			description: [
+				"五氧化二钒在氧气存在下作为二氧化硫转化为三氧化硫的催化剂,大幅提高产量"
+				""
+				"&b3 桶/每份火山硫磺 &7假设使用&a粉碎轮&f处理"
+				""
+				""
+				"&7[Vanadium Pentoxide acts as a catalytic agent for the conversion of sulfur dioxide to sulfur trioxide in the presence of oxygen, dramatically boosting yields]&f"
+				""
+				"&7[3 Buckets Per Volcanic Sulfur Assuming Crushing Wheel Processing]&f"
+			]
+			id: "15D8BD61A1FBF64B"
+			rewards: [
+				{
+					id: "6845BFBD070338BD"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "69320063A70E06B1"
+					item: "nyagibits_bytes:sample_vanadium_pentoxide"
+					type: "item"
+				}
+			]
+			title: "催化臭气&7[Catalytic Stinkyness]&f"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"68300CAEDAC23F73"
+				"4B88B2632966F946"
+			]
+			description: [
+				"这是无定形纤维素的规模树"
+				""
+				""
+				"&7[This is the scaling tree for amorphous cellulose]&f"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:bucket_of_amorphous_cellulose"
+			id: "223044FE2BE7354C"
+			rewards: [
+				{
+					id: "65C4DC242A0D7975"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "23FFDA9F53C725E4"
+					title: "无定形纤维素"
+					type: "checkmark"
+				}
+			]
+			title: "可饮用的植物&7[Drinkable Plants]&f"
+			x: -12.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["223044FE2BE7354C"]
+			description: [
+				"将那些&e饕餮菇糊&r在酸中熔化会得到一些魔法植物焦油"
+				""
+				"&b&a1桶&f 无定形纤维素/每次合成"
+				""
+				""
+				"&7[Melting down that munchdew mush in some acid will give some magical plant tar]&f"
+				""
+				"&7[1 Bucket of Amorphous Cellulose per craft]&f"
+			]
+			id: "26C7BA775DA904BE"
+			rewards: [
+				{
+					id: "20353B7CC92216AE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "492133D3A7CEE871"
+					item: "nyagibits_bytes:munchdew_mush"
+					type: "item"
+				}
+			]
+			title: "衔尾蛇果园&7[Ouroboros Orchard]&f"
+			x: -13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["26C7BA775DA904BE"]
+			description: [
+				"事实证明,你在造纸方面的进步也可以作为有用的额外溶解剂用于魔法植物……我想这并不太令人惊讶"
+				""
+				"&b&a2桶&f 无定形纤维素/每次合成"
+				""
+				""
+				"&7[As it turns out your advances in paper production double up as a useful additional dissolving agent for magical plants... I suppose that's not much of a surprise]&f"
+				""
+				"&7[2 Buckets of Amorphous Cellulose per craft]&f"
+			]
+			id: "6A6E9D6F6C750F8B"
+			rewards: [
+				{
+					id: "17728180B4B93A16"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "71772CA481994F0A"
+					item: "nyagibits_bytes:sample_9_10_anthraquinone"
+					type: "item"
+				}
+			]
+			title: "消化助剂&7[Digestive Aid]&f"
+			x: -14.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2350536CFA972596"]
+			description: [
+				"借助&e9,10-蒽醌&r的化学协助,可以从相同数量的植物原料中制造出更多的纸浆"
+				""
+				"&b64 纸/每次合成"
+				""
+				""
+				"&7[With some chemical assistance from 9,10-Antraquinone much more pulp can be made from the same quantity of plant matter]&f"
+				""
+				"&7[64 Paper per craft]&f"
+			]
+			id: "021CC6257DFE93CB"
+			rewards: [
+				{
+					id: "538824DE7292010B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1F6B4BDDFE6F82CA"
+					item: "nyagibits_bytes:sample_9_10_anthraquinone"
+					type: "item"
+				}
+			]
+			title: "液态白蚁？&7[Liquid Termite?]&f"
+			x: -10.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["703AFBD6C6C2718F"]
+			description: [
+				"向水莲华糊中加入一些&e淀粉&r,它会变成一种耐热低摩擦的黏糊物.可能有用"
+				""
+				"&b4 魔力灌注欧不裂/每次合成"
+				""
+				""
+				"&7[By adding some starch to hydroangea mush it becomes a heat resistant low friction goop. Probably useful]&f"
+				""
+				"&7[4 Mana-Imbued Oobleck per craft]&f"
+			]
+			id: "17226B31EC5F9C6C"
+			rewards: [
+				{
+					id: "19AA372501A24EBB"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1B9BCDE806604A20"
+					item: "nyagibits_bytes:hydroangeas_mush"
+					type: "item"
+				}
+			]
+			title: "自应力球&7[Self Stressing Ball]&f"
+			x: -14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["15D8BD61A1FBF64B"]
+			description: [
+				"通过在氮气气氛下纯化硫磺,可以从矿石中提取出更多的硫(及其他微量元素)"
+				""
+				"&b1&a2桶&f/每份火山硫磺"
+				""
+				""
+				"&7[By purifying the sulfur under a nitrogen atmosphere more sulfur (and other trace elements) can be pulled out of the ore]&f"
+				""
+				"&7[12 Buckets Per Volcanic Sulfur]&f"
+			]
+			id: "56B85C34CD500058"
+			rewards: [
+				{
+					id: "05A26E9A6F08C71D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "239ABF2DDB1149C7"
+					item: "nyagibits_bytes:de_mineralized_volcanic_sulfur"
+					type: "item"
+				}
+			]
+			title: "更多的硫&7[Sulfur But More]&f"
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["01E0198651D2A78F"]
+			description: [
+				"&7要解锁欢迎页面的其余部分,请用上方的勾号确认已阅读本任务."
+				""
+				"欢迎来到&a规模树 I&r."
+				""
+				"这是&n主要进展相关配方&r的概览,展示了如何&7(且应该)&b提高&r生产效率!"
+				""
+				"更多规模树将随着你在&c虚无之路&r或&e教程教程&r中推进而解锁."
+				""
+				""
+				"&7[To unlock the rest of the welcome tab, confirm this quest was read with the checkmark above.]&f"
+				""
+				"&7[Welcome to Scale Tree I.]&f"
+				""
+				"&7[This is an overview of major progression related recipes showcasing how production rate can (and should) be increased!]&f"
+				""
+				"&7[More Scale Trees will open up as you progress either through Path To Null or Tutorial Tutorial.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "botania:corporea_spark_creative"
+			id: "4B88B2632966F946"
+			subtitle: "&a寄生巢穴&f渴望更多&7[The Factory Is Hungry For MORE]&f"
+			tasks: [
+				{
+					id: "1D7CD78E1C2FE1B2"
+					title: "确认你已经阅读了说明"
+					type: "checkmark"
+				}
+			]
+			title: "欢迎来到规模树 I&7[Welcome To Scale Tree I]&f"
+			x: -5.5d
+			y: -3.5d
+		}
+	]
+	subtitle: ["我需要更多东西!"]
+	title: " &a规模树 I"
+}

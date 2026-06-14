@@ -1,0 +1,224 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_8__poking_the_boundaries"
+	group: "6B3B606AC87356A0"
+	icon: "nyagibits_bytes:flake"
+	id: "4DFFC3C2635CAFBA"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["471FED5AA87D2F3B"]
+			description: [
+				"你好!如果你在读这个,那说明你来得太早了!这个整合包还是&eWIP&r(正在开发中)!这里的&a任务&f提供了一个关于开发意图的快速概览."
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			icon: "nyagibits_bytes:flake"
+			id: "5D6B37C16C80D0DB"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2CEB92588C66C16A"
+					type: "checkmark"
+				}
+			]
+			title: "凝固的时空&7[Solidified Spacetime]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2D7CCE62DB65C5C8"]
+			description: [
+				"[私人开发者笔记]"
+				""
+				""
+				"&7[[Private Dev Not]]&f"
+			]
+			icon: "ftbquests:book"
+			id: "0983E4716D144292"
+			tasks: [
+				{
+					id: "4B1C6729CA24A4B2"
+					type: "checkmark"
+				}
+			]
+			title: "够了!&7[Enough!]&f"
+			x: -1.7142857142857153d
+			y: -4.017857142857139d
+		}
+		{
+			dependencies: ["5D6B37C16C80D0DB"]
+			description: [
+				"在这个东西上创造一个小太阳,却只给了我一颗&e尘埃&r？!就这？这本&k&a任务书&r已经浪费了我足够多的时间.&c我&r需要明确的答案."
+				""
+				""
+				"&7[Creating a tiny sun on this stuff gives me nothing but a speck of dust?! Thats it. This questbook has wasted enough of my time. I need clear answers.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "0D89850995C81B70"
+			tasks: [
+				{
+					id: "700CB38088DDDF71"
+					type: "checkmark"
+				}
+			]
+			title: "仅仅一粒尘埃？!&7[A single mote of dust?!]&f"
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0D89850995C81B70"]
+			description: [
+				"这片微不足道的薄片.只能凑合用了.这副躯壳在限制&c我&r."
+				""
+				""
+				"&7[This puny scrap of flake. It will have to do. This shell is limiting me.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "24757BEC8C779A03"
+			tasks: [
+				{
+					id: "2BA12CFC6A2D3470"
+					type: "checkmark"
+				}
+			]
+			title: "灵魂谐振器&7[Soul Resonator]&f"
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["24757BEC8C779A03"]
+			description: [
+				"&l&o&4孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化孵化 "
+				""
+				""
+				"&7[lHATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH HATCH ]&f"
+			]
+			icon: "biomancy:living_flesh"
+			id: "2060F36B11576B88"
+			tasks: [
+				{
+					id: "1661F791F2F5C288"
+					type: "checkmark"
+				}
+			]
+			title: "&k撕掉你的皮&7[tearyourskinoff]&f"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"0D89850995C81B70"
+				"2060F36B11576B88"
+			]
+			description: [
+				"你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的你想的和我想到的"
+				""
+				""
+				"&7[You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think What I Think What You Think]&f"
+			]
+			icon: "supplementaries:checker_block"
+			id: "2D7CCE62DB65C5C8"
+			tasks: [
+				{
+					id: "24F5FF86F24DBCEC"
+					type: "checkmark"
+				}
+			]
+			title: "驴空间&7[Donkey Space]&f"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"0983E4716D144292"
+				"2D7CCE62DB65C5C8"
+			]
+			description: [
+				"[私人开发备注]"
+				""
+				""
+				"&7[[Private Dev Not]]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "05A7B85D1D8716B7"
+			tasks: [
+				{
+					id: "50B6F5EC14A8E06D"
+					type: "checkmark"
+				}
+			]
+			title: "思维混乱&7[Mind Screw]&f"
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["05A7B85D1D8716B7"]
+			description: [
+				"[私人开发备注]"
+				""
+				""
+				"&7[[Private Dev Not]]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "3E7B54FB7FEBE5C9"
+			tasks: [
+				{
+					id: "0EB1E4A6D1C2C7CD"
+					type: "checkmark"
+				}
+			]
+			title: "清晰指引&7[Clear Guidance]&f"
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3E7B54FB7FEBE5C9"
+				"0D89850995C81B70"
+			]
+			description: [
+				"[私人开发备注]"
+				""
+				""
+				"&7[[Private Dev Not]]&f"
+			]
+			icon: "nyagibits_bytes:cosmic_irradiated_flake_fragment"
+			id: "7C09FBB9DD8443EF"
+			tasks: [
+				{
+					id: "676B88220B603AE1"
+					type: "checkmark"
+				}
+			]
+			title: "调谐入内&7[Tunned In]&f"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C09FBB9DD8443EF"]
+			description: [
+				"围绕鳞片本身不断加深的玄学科学循环"
+				""
+				""
+				"&7[A loop of ever increasing esoteric science on the flake itself]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "1C225FA55CDFFC14"
+			tasks: [
+				{
+					id: "6353E289A900AE12"
+					type: "checkmark"
+				}
+			]
+			title: "灵液学&7[Ichorology]&f"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["&c我能听到它在对我低吟"]
+	title: " &6第8级&b - 试探边界"
+}

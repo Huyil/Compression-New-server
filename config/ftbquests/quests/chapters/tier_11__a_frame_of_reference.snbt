@@ -1,0 +1,35 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_11__a_frame_of_reference"
+	group: "6B3B606AC87356A0"
+	icon: "quark:black_framed_glass"
+	id: "53F1B65D010D76A6"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3BEACE9F3F1EC3AA"]
+			description: [
+				"你好!如果你看到这条消息,说明你来早了!整合包还在&e开发中&r!这里的&a任务&r只是为开发者提供快速概览"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			id: "43D4102FC348F335"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6C80912C22E8741F"
+					item: "compactcrafting:field_projector"
+					type: "item"
+				}
+			]
+			title: "&c打破规则&7[Bending the rules]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["无限乃反常"]
+	title: " &6阶段 11&b - 参照系"
+}

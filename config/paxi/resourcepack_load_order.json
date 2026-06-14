@@ -1,0 +1,6 @@
+{
+  "loadOrder": [
+    "compression",
+    "compression_cit"
+  ]
+}

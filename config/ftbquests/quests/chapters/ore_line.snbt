@@ -1,0 +1,6306 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ore_line"
+	group: "65E17C337454D8E2"
+	icon: {
+		Count: 1
+		id: "botania:manasteel_pick"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "5FE84C9F9284B2D7"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["55F62F8F0F606A69"]
+			description: [
+				"这条任务线将引导你完成提升宝石类处理产量的关键步骤"
+				""
+				""
+				"&7[This line of quests will guide you towards major key steps in increasing yields in gemstone-type processing]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:diamond"
+			id: "35494E3A757EA660"
+			rewards: [
+				{
+					id: "04E4B62FF9E165C0"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5DC0F82CAB8513F1"
+					title: "宝石处理"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["55F62F8F0F606A69"]
+			description: [
+				"这条任务线将引导你完成提升金属类处理产量的关键步骤"
+				""
+				""
+				"&7[This line of quests will guide you towards major key steps in increasing yields in metal-type processing]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:raw_iron"
+			id: "0F2BCC8D3D977D1E"
+			rewards: [
+				{
+					id: "48C52A2CF0C20CDA"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "24C5EF9613BDACB9"
+					title: "金属处理"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"没有比这更简单的了"
+				""
+				"&b每矿石1个掉落"
+				""
+				""
+				"&7[Doesn't get simpler than this]&f"
+				""
+				"&7[1 drop per ore]&f"
+			]
+			hide_until_deps_complete: true
+			id: "531EE69871EFB610"
+			rewards: [
+				{
+					id: "52220145E67B81DA"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1CBF03206F76DA8B"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["531EE69871EFB610"]
+			description: [
+				"已经能四倍你的矿石了!感觉不错吧？"
+				""
+				"&b每矿石共4个掉落"
+				""
+				""
+				"&7[Quadruplicating your ores already! Feels nice ey?]&f"
+				""
+				"&7[4 total drops per ore]&f"
+			]
+			id: "301DE6C093EF12D1"
+			rewards: [
+				{
+					id: "61CC18DE9C1A3C6E"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 2L
+					id: "7F349AD8BCDB269E"
+					item: "create:crushing_wheel"
+					type: "item"
+				}
+			]
+			x: -7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"铁晶洞上层常见的近乎纯铁.&e从内部世界挤压而出,岩浆和玄武岩般炽热"
+				""
+				"&d更深层需要更好的工具才能裂开"
+				""
+				""
+				"&7[Generic mostly pure iron found on the upper layer of iron geodes. Extruded from the inner world, boiling hot with magma and basalt]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:iron_ingot"
+			id: "2345F14F53AF22A6"
+			rewards: [
+				{
+					id: "501BDCDF040DA7F3"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "26E9BF0BEBE36732"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2345F14F53AF22A6"]
+			description: [
+				"水合铁.按质量计算含铁量低于纯样,但可能是一种容易获取氢氧化物的来源"
+				""
+				"&e第0层产出:&r铁"
+				"&e第1层产出:&r铁"
+				"&e第2层产出:&r&a氢氧化钠&f"
+				""
+				""
+				"&7[A hydrated iron. By mass has less iron than a pure sample but could potentially be an easy source of hydroxide]&f"
+				""
+				"&7[Tier 0 Yield: Iron]&f"
+				"&7[Tier 1 Yield: Iron]&f"
+				"&7[Tier 2 Yield: Sodium Hydroxide]&f"
+			]
+			id: "67A33403E5A33908"
+			rewards: [
+				{
+					id: "7C25B5E70207E323"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2DC4ABDF9C72598C"
+					item: "nyagibits_bytes:raw_limonite"
+					type: "item"
+				}
+			]
+			x: -7.739455782312895d
+			y: -4.98299319727888d
+		}
+		{
+			dependencies: ["2345F14F53AF22A6"]
+			description: [
+				"基本上是锈矿石,一种相当常见的铁矿变种"
+				""
+				"&e第0层产出:&r铁"
+				"&e第1层产出:&r铁"
+				"&e第2层产出:&r钛 &cx0.0625&r"
+				""
+				""
+				"&7[Basically rust ore, fairly common flavor of iron ore]&f"
+				""
+				"&7[Tier 0 Yield: Iron]&f"
+				"&7[Tier 1 Yield: Iron]&f"
+				"&7[Tier 2 Yield: Titanium x0.0625]&f"
+			]
+			id: "58923677AB18101F"
+			rewards: [
+				{
+					id: "30499F06FB327743"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "37342502E0A8095F"
+					item: "nyagibits_bytes:raw_hematite"
+					type: "item"
+				}
+			]
+			x: -9.943537414965952d
+			y: -4.98299319727888d
+		}
+		{
+			dependencies: ["2345F14F53AF22A6"]
+			description: [
+				"可天然带磁!对建造你的第一个偏振器至关重要"
+				""
+				"&e第0层产出:&r铁"
+				"&e第1层产出:&r铁"
+				"&e第2层产出:&r金"
+				""
+				""
+				"&7[Can be naturally magnetic! Crucial for building your first polarizer]&f"
+				""
+				"&7[Tier 0 Yield: Iron]&f"
+				"&7[Tier 1 Yield: Iron]&f"
+				"&7[Tier 2 Yield: Gold]&f"
+			]
+			id: "7F48EEDDB59BF09E"
+			rewards: [
+				{
+					id: "7FEB642276233A52"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "22642E3FF404CFA7"
+					item: "nyagibits_bytes:raw_magnetite"
+					type: "item"
+				}
+			]
+			x: -9.208843537414936d
+			y: -4.98299319727888d
+		}
+		{
+			dependencies: ["2345F14F53AF22A6"]
+			description: [
+				"别傻了,这不是金子.但它确实含有相当比例的硫"
+				""
+				"&e第0层产出:&r铁"
+				"&e第1层产出:&r硫"
+				"&e第2层产出:&r铜"
+				""
+				""
+				"&7[Don't be a fool this isnt gold. However it does contain quite a decent fraction of sulfur]&f"
+				""
+				"&7[Tier 0 Yield: Iron]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 2 Yield: Copper]&f"
+			]
+			id: "0C283C5774790BE4"
+			rewards: [
+				{
+					id: "65A3C34B2ACA3667"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "66CC8E373731DE1E"
+					item: "nyagibits_bytes:raw_pyrite"
+					type: "item"
+				}
+			]
+			x: -8.841496598639424d
+			y: -4.309523809523789d
+		}
+		{
+			dependencies: ["2345F14F53AF22A6"]
+			description: [
+				"一种易于冶炼的变种,备受古希腊人珍视.当然,有了你的工业机械,这仅仅意味着减少研磨设备的磨刀次数."
+				""
+				"&e第0层产出:&r铁"
+				"&e第1层产出:&r铁"
+				"&e第2层产出:&r铁"
+				""
+				""
+				"&7[An easy to smelt variant prised by the ancient greeks. Of course with your industrial machinery that just means less sharpening of your milling equipment.]&f"
+				""
+				"&7[Tier 0 Yield: Iron]&f"
+				"&7[Tier 1 Yield: Iron]&f"
+				"&7[Tier 2 Yield: Iron]&f"
+			]
+			id: "5BC59FE0D095DE08"
+			rewards: [
+				{
+					id: "2A46E0DDE5B7830A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "073EFA3D1EAF2784"
+					item: "nyagibits_bytes:raw_siderite"
+					type: "item"
+				}
+			]
+			x: -8.474149659863912d
+			y: -4.98299319727888d
+		}
+		{
+			dependencies: ["2345F14F53AF22A6"]
+			description: [
+				"来自37亿年前前寒武纪的古老铁,历经漫长岁月,最终被制成你的笔用弹簧"
+				""
+				"&e第0层产出:&r铁"
+				"&e第1层产出:&r铁"
+				"&e第2层产出:&r镍"
+				""
+				""
+				"&7[Ancient iron from the Precambrian 3.7 billion years ago, surviving all this time to be turned into a spring for your pens ]&f"
+				""
+				"&7[Tier 0 Yield: Iron]&f"
+				"&7[Tier 1 Yield: Iron]&f"
+				"&7[Tier 2 Yield: Nickel]&f"
+			]
+			id: "52412DFD0519F04E"
+			rewards: [
+				{
+					id: "4993164826418484"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6F0455507F872D46"
+					item: "nyagibits_bytes:raw_banded_iron"
+					type: "item"
+				}
+			]
+			x: -8.1068027210884d
+			y: -4.309523809523789d
+		}
+		{
+			dependencies: ["2345F14F53AF22A6"]
+			description: [
+				"由铁细菌&b(氧化亚铁硫杆菌和氧化硫硫杆菌)&r从地下水和地表水流中摄取营养,随时间排出氧化铁形成这种矿石.&c虽然我们附近没有沼泽,但它出现在这里非常奇怪……"
+				""
+				"&e第0层产出:&r铁"
+				"&e第1层产出:&r粘土"
+				"&e第2层产出:&r泥巴"
+				""
+				""
+				"&7[Formed by iron bacteria (Thiobacillus Ferrooxidans and Thiobacillus Thiooxidans) eating nutrients from ground water and surface flows, pooping out oxidized iron over time forming this ore. Tho we arn't near a swamp it's very strange that it ended up here....]&f"
+				""
+				"&7[Tier 0 Yield: Iron]&f"
+				"&7[Tier 1 Yield: Clay]&f"
+				"&7[Tier 2 Yield: Mud]&f"
+			]
+			id: "71EB7F1DCCACFFD0"
+			rewards: [
+				{
+					id: "4E9CFED6BCD0C619"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7B27949A810C1A35"
+					item: "nyagibits_bytes:raw_bog_iron"
+					type: "item"
+				}
+			]
+			x: -9.576190476190447d
+			y: -4.28911564625848d
+		}
+		{
+			dependencies: ["2345F14F53AF22A6"]
+			description: [
+				"一块从天而降的碎片.讽刺的是,它对于铁来说并不理想,但含有微量稀有金属.可能需要更高的化学造诣才能开发利用."
+				""
+				"&e第0层产出:&r铁"
+				"&e第1层产出:&r铁"
+				"&e第2层产出:&r钛 &cx0.0625&r"
+				""
+				""
+				"&7[A chunk fallen from the heavens. Not fantastic for iron ironically enough but contains trace amounts of rare metals. Will probably require more chemical mastery to tap into.]&f"
+				""
+				"&7[Tier 0 Yield: Iron]&f"
+				"&7[Tier 1 Yield: Iron]&f"
+				"&7[Tier 2 Yield: Titanium x0.0625]&f"
+			]
+			id: "151971F1799BCDA2"
+			rewards: [
+				{
+					id: "47647190DCBA523F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "548D2C6E6CEFC503"
+					item: "nyagibits_bytes:raw_meteoric_iron"
+					type: "item"
+				}
+			]
+			x: -10.310884353741464d
+			y: -4.28911564625848d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"铜晶洞上层常见的近乎纯铜.&e这些矿石周围似乎有相当多样的有机生命"
+				""
+				"&d更深层需要更好的工具才能裂开"
+				""
+				""
+				"&7[Generic mostly pure copper found on the upper layer of copper geodes. There seems to be quite a variety of organic life around these]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:copper_ingot"
+			id: "3DF87F43E36C0204"
+			rewards: [
+				{
+					id: "77960EBCDCE247C9"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "49F455AD9B80E29D"
+					item: "minecraft:raw_copper"
+					type: "item"
+				}
+			]
+			x: -6.617006802721058d
+			y: -4.314625850340114d
+		}
+		{
+			dependencies: ["3DF87F43E36C0204"]
+			description: [
+				"一种铜-铁硫化物形式的铜.这通常是铜最丰富的形态,但矿石比例并不反映现实."
+				""
+				"&e第0层产出:&r铜"
+				"&e第1层产出:&r铁"
+				"&e第2层产出:&r硫"
+				""
+				""
+				"&7[A copper-iron sulfide form of copper. This is the most abundant form of copper typically but the boulder ratios do not reflect reality.]&f"
+				""
+				"&7[Tier 0 Yield: Copper]&f"
+				"&7[Tier 1 Yield: Iron]&f"
+				"&7[Tier 2 Yield: Sulfur]&f"
+			]
+			id: "62418EFCDCAD72E4"
+			rewards: [
+				{
+					id: "4F6E7AEA4F92C23B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6BC11B9EE0573EA4"
+					item: "nyagibits_bytes:raw_chalcopyrite"
+					type: "item"
+				}
+			]
+			x: -3.6782312925169762d
+			y: -4.314625850340114d
+		}
+		{
+			dependencies: ["3DF87F43E36C0204"]
+			description: [
+				"一种碳酸铜,在古代被用作化妆品的绿色染料!(它也有毒,别那么做)"
+				""
+				"&e第0层产出:&r铜"
+				"&e第1层产出:&r铜"
+				"&e第2层产出:&r碳"
+				""
+				""
+				"&7[A copper carbonate used in ancient times as a green dye for makeup! (It's also quite toxic dont do that)]&f"
+				""
+				"&7[Tier 0 Yield: Copper]&f"
+				"&7[Tier 1 Yield: Copper]&f"
+				"&7[Tier 2 Yield: Carbon]&f"
+			]
+			id: "2B54406B8D37509B"
+			rewards: [
+				{
+					id: "782D6E2A8389F103"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7C40FC02D9CFEB1B"
+					item: "nyagibits_bytes:raw_malachite"
+					type: "item"
+				}
+			]
+			x: -5.882312925170034d
+			y: -4.314625850340114d
+		}
+		{
+			dependencies: ["3DF87F43E36C0204"]
+			description: [
+				"蓝色是铜风化在金属表面形成氧化层的结果"
+				""
+				"&e第0层产出:&r铜"
+				"&e第1层产出:&r铜"
+				"&e第2层产出:&r&a氢氧化钠&f"
+				""
+				""
+				"&7[The blue color is a result of weathering of copper forming layers of oxide onto the metal]&f"
+				""
+				"&7[Tier 0 Yield: Copper]&f"
+				"&7[Tier 1 Yield: Copper]&f"
+				"&7[Tier 2 Yield: Sodium Hydroxide]&f"
+			]
+			id: "5FAEE148EC5A3355"
+			rewards: [
+				{
+					id: "7B5C269768662D39"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "536BB561BFD21413"
+					item: "nyagibits_bytes:raw_azurite"
+					type: "item"
+				}
+			]
+			x: -5.514965986394529d
+			y: -3.641156462585009d
+		}
+		{
+			dependencies: ["3DF87F43E36C0204"]
+			description: [
+				"一种铜锑硫盐.锑是电子工业中相当重要的元素,所以一定要囤积它"
+				""
+				"&e第0层产出:&r铜"
+				"&e第1层产出:&r锑"
+				"&e第2层产出:&r钠"
+				""
+				""
+				"&7[A copper antimony sulfosalt. Antimony is a rather important element for electronic industry so make sure to stock up on it]&f"
+				""
+				"&7[Tier 0 Yield: Copper]&f"
+				"&7[Tier 1 Yield: Antimony]&f"
+				"&7[Tier 2 Yield: Sodium]&f"
+			]
+			id: "78C42FDAD1A8B62B"
+			rewards: [
+				{
+					id: "78E918119EF76416"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4F1ECFB7BAB5D1A4"
+					item: "nyagibits_bytes:raw_tetrahedrite"
+					type: "item"
+				}
+			]
+			x: -4.045578231292488d
+			y: -3.641156462585009d
+		}
+		{
+			dependencies: ["3DF87F43E36C0204"]
+			description: [
+				"一种铜砷硫盐矿物,别吃这个,不会有好结果"
+				""
+				"&e第0层产出:&r铜"
+				"&e第1层产出:&r硫"
+				"&e第2层产出:&r砷"
+				""
+				""
+				"&7[A copper arsenic sulfosalt mineral, do not eat this, it wont be good]&f"
+				""
+				"&7[Tier 0 Yield: Copper]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 2 Yield: Arsenic]&f"
+			]
+			id: "264EA0720710551E"
+			rewards: [
+				{
+					id: "66DDEBF9B6E5FD53"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "14FACF77FE982641"
+					item: "nyagibits_bytes:raw_enargite"
+					type: "item"
+				}
+			]
+			x: -5.147619047619017d
+			y: -4.314625850340114d
+		}
+		{
+			dependencies: ["3DF87F43E36C0204"]
+			description: [
+				"一种含水铜层状硅酸盐,被希腊人用来焊接黄金,遗憾的是作为实际焊料效果很差"
+				""
+				"&e第0层产出:&r铜"
+				"&e第1层产出:&r硅"
+				"&e第2层产出:&r&a氢氧化铝&f"
+				""
+				""
+				"&7[A hydrous copper phyllosilicate, used by the greeks to solder gold together, sadly it's pretty bad as actual solder]&f"
+				""
+				"&7[Tier 0 Yield: Copper]&f"
+				"&7[Tier 1 Yield: Silicon]&f"
+				"&7[Tier 2 Yield: Aluminum Hydroxide]&f"
+			]
+			id: "0CCA4A8CCB705314"
+			rewards: [
+				{
+					id: "1C7D9D012E5C28C7"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1A50A8EA661588E3"
+					item: "nyagibits_bytes:raw_chrysocolla"
+					type: "item"
+				}
+			]
+			x: -4.412925170067993d
+			y: -4.314625850340114d
+		}
+		{
+			dependencies: ["3DF87F43E36C0204"]
+			description: [
+				"又一种铜砷硫盐矿物,不过这种的结构中还含有铁和锌"
+				""
+				"&e第0层产出:&r铜"
+				"&e第1层产出:&r硫"
+				"&e第2层产出:&r锌"
+				""
+				""
+				"&7[Yet another copper arsenic sulfosalt mineral, however this one also contains iron and zinc in its structure]&f"
+				""
+				"&7[Tier 0 Yield: Copper]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 2 Yield: Zinc]&f"
+			]
+			id: "71C62012FD5BB79B"
+			rewards: [
+				{
+					id: "45D36ECEB421FC6D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4B7C6E3A23F48DBD"
+					item: "nyagibits_bytes:raw_tennanite"
+					type: "item"
+				}
+			]
+			x: -3.298979591836691d
+			y: -3.639455782312922d
+		}
+		{
+			dependencies: ["3DF87F43E36C0204"]
+			description: [
+				"一种深绿色的铜环硅酸盐,可用作X射线衍射晶体"
+				""
+				"&e第0层产出:&r铜"
+				"&e第1层产出:&r铜"
+				"&e第2层产出:&r硅"
+				""
+				""
+				"&7[An intensly green copper cyclosilicate, can have some uses as an X-ray diffraction crystal]&f"
+				""
+				"&7[Tier 0 Yield: Copper]&f"
+				"&7[Tier 1 Yield: Copper]&f"
+				"&7[Tier 2 Yield: Silicon]&f"
+			]
+			id: "2BF9AC909FCE6E74"
+			rewards: [
+				{
+					id: "4EA26803F56CC3B2"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5F2E980017D3F44B"
+					item: "nyagibits_bytes:raw_dioptase"
+					type: "item"
+				}
+			]
+			x: -4.780272108843505d
+			y: -3.641156462585009d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"金银矿晶洞上层常见的近乎纯金和银.&e一个古老的黄金和白银矿脉被早已死去多时的古代珊瑚所占据,珊瑚自身包裹在矿脉周围,在其尸体周围倾泻消化酸"
+				""
+				"&d更深层需要更好的工具才能裂开"
+				""
+				""
+				"&7[Generic mostly pure gold and silver found on the upper layer of electrum geodes. Ancient node of gold and silver taken over by a long dead ancient coral encasing itself around the node itself, spilling digestive acids around its corpse]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:gold_ingot"
+			id: "13FC2F89AE4F3F6E"
+			rewards: [
+				{
+					id: "77241CADC89A21F1"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "45770FD9D421C21D"
+					item: "minecraft:raw_gold"
+					type: "item"
+				}
+				{
+					id: "53FCC356B6B7D14B"
+					item: "thermal:raw_silver"
+					type: "item"
+				}
+			]
+			title: "&a粗金&f和银&7[Raw Gold and Silver]&f"
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["13FC2F89AE4F3F6E"]
+			description: [
+				"在河流扇形展开并沉积风化岩石的区域发现的浓缩沉积物.&c然而在固体矿石中看到它很奇怪"
+				""
+				"&e第0层产出:&r金"
+				"&e第1层产出:&r砾石"
+				"&e第2层产出:&r鹅卵石"
+				""
+				""
+				"&7[Concentrated sediment found in areas where rivers fan out and deposite the wethered rock. Strange to see it in a solid ore however]&f"
+				""
+				"&7[Tier 0 Yield: Gold]&f"
+				"&7[Tier 1 Yield: Gravel]&f"
+				"&7[Tier 2 Yield: Pebble]&f"
+			]
+			id: "7D8F4E873B8C86EC"
+			rewards: [
+				{
+					id: "064ECF93AE010673"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "39CD6F0EEDB0EABE"
+					item: "nyagibits_bytes:alluvial_slush"
+					type: "item"
+				}
+			]
+			x: -6.217346938775464d
+			y: -2.480272108843536d
+		}
+		{
+			dependencies: ["13FC2F89AE4F3F6E"]
+			description: [
+				"由于金在化学上相当不活泼,因此在自然界中发现纯元素金非常常见"
+				""
+				"&e第0层产出:&r金"
+				"&e第1层产出:&r金"
+				"&e第2层产出:&r铂 &cx0.25&r"
+				""
+				""
+				"&7[Due to gold being rather unreactive chemically it is very common to find pure elemental gold in nature]&f"
+				""
+				"&7[Tier 0 Yield: Gold]&f"
+				"&7[Tier 1 Yield: Gold]&f"
+				"&7[Tier 2 Yield: Platinum x0.25]&f"
+			]
+			id: "79DB6A36983AC55D"
+			rewards: [
+				{
+					id: "55F859E972F77163"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "14F4F9B2F8DD723F"
+					item: "nyagibits_bytes:native_cluster"
+					type: "item"
+				}
+			]
+			x: -8.360204081632595d
+			y: -2.480272108843536d
+		}
+		{
+			dependencies: ["13FC2F89AE4F3F6E"]
+			description: [
+				"一种硫化银矿石,由于键的几何结构在大多数条件下不稳定,并非真正的矿物,但仍然是银的来源"
+				""
+				"&e第0层产出:&r银"
+				"&e第1层产出:&r硫"
+				"&e第2层产出:&r铅"
+				""
+				""
+				"&7[A silver sulfide ore, not a true mineral due to the geometry of the bonds being unstable under most conditions but nonetheless is a source of silver]&f"
+				""
+				"&7[Tier 0 Yield: Silver]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 2 Yield: Lead]&f"
+			]
+			id: "6C3F94DE1163D837"
+			rewards: [
+				{
+					id: "26751C47CD06359F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "343E80D69D8B0134"
+					item: "nyagibits_bytes:raw_argentite"
+					type: "item"
+				}
+			]
+			x: -7.64591836734688d
+			y: -2.480272108843536d
+		}
+		{
+			dependencies: ["13FC2F89AE4F3F6E"]
+			description: [
+				"一种氯化银晶体.也称为角银矿,一旦沙漠空气侵蚀它,就会被称为角银."
+				""
+				"&e第0层产出:&r银"
+				"&e第1层产出:&r银"
+				"&e第2层产出:&r氯 &cx0.0625&r"
+				""
+				""
+				"&7[A silver chloride crystal. Also takes the name cerargyrite and is named horn silver once the desert air weathers it away.]&f"
+				""
+				"&7[Tier 0 Yield: Silver]&f"
+				"&7[Tier 1 Yield: Silver]&f"
+				"&7[Tier 2 Yield: Chlorine x0.0625]&f"
+			]
+			id: "7ECC3DA24391CE03"
+			rewards: [
+				{
+					id: "217F9B381BA2574F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "489E1A754451AFE0"
+					item: "nyagibits_bytes:raw_chlorargyrite"
+					type: "item"
+				}
+			]
+			x: -7.2744897959183135d
+			y: -1.7945578231292458d
+		}
+		{
+			dependencies: ["13FC2F89AE4F3F6E"]
+			description: [
+				"一种含银、铜、锑和砷的硫盐!有时会呈现出绚丽的色彩,确实是种有用又漂亮的矿物"
+				""
+				"&e第0层产出:&r银"
+				"&e第1层产出:&r锑"
+				"&e第2层产出:&r铜"
+				""
+				""
+				"&7[A sulfosalt with silver, copper, antimony and arsenic! Sometimes it demonstrates brilliant coloration, truly a useful and pretty mineral]&f"
+				""
+				"&7[Tier 0 Yield: Silver]&f"
+				"&7[Tier 1 Yield: Antimony]&f"
+				"&7[Tier 2 Yield: Copper]&f"
+			]
+			id: "0706D348FEA18955"
+			rewards: [
+				{
+					id: "6210ABCB7BB9A47A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "70D97D0A4B588C43"
+					item: "nyagibits_bytes:raw_polybasite"
+					type: "item"
+				}
+			]
+			x: -6.560204081632598d
+			y: -1.7945578231292458d
+		}
+		{
+			dependencies: ["13FC2F89AE4F3F6E"]
+			description: [
+				"一种银硫砷化物晶体,在任何激光应用中都并非特别有用,但确实有美丽的光泽"
+				""
+				"&e第0层产出:&r银"
+				"&e第1层产出:&r砷"
+				"&e第2层产出:&r铜"
+				""
+				""
+				"&7[A silver sulfarsenide crystal, not particularly useful in any laser applications but does have a beautiful glimmer]&f"
+				""
+				"&7[Tier 0 Yield: Silver]&f"
+				"&7[Tier 1 Yield: Arsenic]&f"
+				"&7[Tier 2 Yield: Copper]&f"
+			]
+			id: "620F9326CF74EDFB"
+			rewards: [
+				{
+					id: "1E38365D0AF59F15"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "10BDFD8F6FABE37B"
+					item: "nyagibits_bytes:raw_proustite"
+					type: "item"
+				}
+			]
+			x: -6.931632653061172d
+			y: -2.480272108843536d
+		}
+		{
+			dependencies: ["13FC2F89AE4F3F6E"]
+			description: [
+				"与自然金非常相似,银金矿由于金倾向于与银化学结合而自然形成,尽管在形成过程中可能会有一些铜混入"
+				""
+				"&e第0层产出:&r金"
+				"&e第1层产出:&r银"
+				"&e第2层产出:&r钯 &cx0.125&r"
+				""
+				""
+				"&7[Much like native gold, electrum can form naturally due to golds willingness to chemically bond to silver, tho some copper can sneak in during formation]&f"
+				""
+				"&7[Tier 0 Yield: Gold]&f"
+				"&7[Tier 1 Yield: Silver]&f"
+				"&7[Tier 2 Yield: Palladium x0.125]&f"
+			]
+			id: "38E79A712811BE9E"
+			rewards: [
+				{
+					id: "6489076DA7C4DAF3"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1C554EE58E1DD282"
+					item: "nyagibits_bytes:raw_electrum"
+					type: "item"
+				}
+			]
+			x: -7.988775510204022d
+			y: -1.7945578231292458d
+		}
+		{
+			dependencies: ["13FC2F89AE4F3F6E"]
+			description: [
+				"一种非常罕见的天然银金矿,金浓度显著更高"
+				""
+				"&e第0层产出:&r金"
+				"&e第1层产出:&r金 &bx2"
+				"&e第2层产出:&r钯 &cx0.25&r"
+				""
+				""
+				"&7[A very rare form of natural electrum with significantly higher gold concentrations]&f"
+				""
+				"&7[Tier 0 Yield: Gold]&f"
+				"&7[Tier 1 Yield: Gold x2]&f"
+				"&7[Tier 2 Yield: Palladium x0.25]&f"
+			]
+			id: "1B57872EBFFB1EAE"
+			rewards: [
+				{
+					id: "29B38B3F2F553157"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "11FDDC976D062048"
+					item: "nyagibits_bytes:raw_kustelite_electrum"
+					type: "item"
+				}
+			]
+			x: -8.703061224489737d
+			y: -1.7945578231292458d
+		}
+		{
+			dependencies: ["35494E3A757EA660"]
+			description: [
+				"汞晶洞上层常见的近乎纯红石.&e可以看到一根被水银包裹的黑曜石卷须缠绕在巨石上"
+				""
+				"&d更深层需要更好的工具才能裂开"
+				""
+				""
+				"&7[Generic mostly pure redstone found on the upper layer of mercury geodes. A tendril of obsidian coated in mercury wrapping around the boulder is seen]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			id: "1DFA40765C37E21B"
+			rewards: [
+				{
+					id: "38AF5EF2F3BD6726"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5627175D5BABB587"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			title: "&a红石原石&f和水银&7[Raw Redstone and Mercury]&f"
+			x: 6.6394557823129645d
+			y: -4.311904761904756d
+		}
+		{
+			dependencies: ["1DFA40765C37E21B"]
+			description: [
+				"一种硫化汞(II)晶体,是元素汞最常见的来源,但在这里也作为红石的来源"
+				""
+				"&e第0层产出:&r红石"
+				"&e第1层产出:&r&a硫化汞&f"
+				"&e第2层产出:&r荧石"
+				""
+				""
+				"&7[A mercury(II) sulfide crystal, most common source for raw elemental mercury, but here serves as a source of redstone as well]&f"
+				""
+				"&7[Tier 0 Yield: Redstone]&f"
+				"&7[Tier 1 Yield: Mercury Sulfide]&f"
+				"&7[Tier 2 Yield: Glowstone]&f"
+			]
+			id: "2AB039D37466584C"
+			rewards: [
+				{
+					id: "5FB94CA0BAE24FFE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6F069D7526A5ED19"
+					item: "nyagibits_bytes:raw_cinnabar"
+					type: "item"
+				}
+			]
+			x: 4.802721088435412d
+			y: -3.638435374149651d
+		}
+		{
+			dependencies: ["1DFA40765C37E21B"]
+			description: [
+				"与普通辰砂极其相似,只是它是一种高温形态,导致晶体结构不同"
+				""
+				"&e第0层产出:&r红石"
+				"&e第1层产出:&r&a硫化汞&f"
+				"&e第2层产出:&r石英"
+				""
+				""
+				"&7[Extremely similar to regular cinnabar except for it being a high temperature form resulting in a different crystal structure]&f"
+				""
+				"&7[Tier 0 Yield: Redstone]&f"
+				"&7[Tier 1 Yield: Mercury Sulfide]&f"
+				"&7[Tier 2 Yield: Quartz]&f"
+			]
+			id: "34E0AF7803580F54"
+			rewards: [
+				{
+					id: "44FE3C8918458A85"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7C5872AB757D3B6D"
+					item: "nyagibits_bytes:raw_metacinnabar"
+					type: "item"
+				}
+			]
+			x: 5.170068027210924d
+			y: -4.311904761904756d
+		}
+		{
+			dependencies: ["1DFA40765C37E21B"]
+			description: [
+				"一种极其罕见的汞硫氯化物,化学性质与辰砂非常相似,只是结构中包含了氯"
+				""
+				"&e第0层产出:&r红石"
+				"&e第1层产出:&r硫"
+				"&e第2层产出:&r氯 &cx0.0625&r"
+				""
+				""
+				"&7[An extremely rare mercuty sulfide chloride, pretty chemically similar to cinnabar outside of the inclusion of chlorine in the structure]&f"
+				""
+				"&7[Tier 0 Yield: Redstone]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 2 Yield: Chlorine x0.0625]&f"
+			]
+			id: "179031B57EE47680"
+			rewards: [
+				{
+					id: "4A9634FA1E7C7DF1"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "40C89B41F81541F7"
+					item: "nyagibits_bytes:raw_corderoite"
+					type: "item"
+				}
+			]
+			x: 3.3333333333333712d
+			y: -3.638435374149651d
+		}
+		{
+			dependencies: ["1DFA40765C37E21B"]
+			description: [
+				"冷却熔岩的粉碎残骸.虽然并不特别富含任何东西,但其中确实含有多种元素."
+				""
+				"&e第0层产出:&r硅"
+				"&e第1层产出:&r镁"
+				"&e第2层产出:&r铁"
+				""
+				""
+				"&7[The crushed up remains of cooled lava. While not particularily rich in anything it does contain a large variety of elements in it.]&f"
+				""
+				"&7[Tier 0 Yield: Silicon]&f"
+				"&7[Tier 1 Yield: Magnesium]&f"
+				"&7[Tier 2 Yield: Iron]&f"
+			]
+			id: "289AC82BB64734A9"
+			rewards: [
+				{
+					id: "2049323549C96764"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "63A1D8C3BA130C78"
+					item: "nyagibits_bytes:raw_basaltic_powder"
+					type: "item"
+				}
+			]
+			x: 3.700680272108883d
+			y: -4.311904761904756d
+		}
+		{
+			dependencies: ["1DFA40765C37E21B"]
+			description: [
+				"历史上曾被用作药物的成分,被认为能治疗几乎所有疾病.当然,由于其主要成分是汞,它唯一治愈的只是活着本身"
+				""
+				"&e第0层产出:&r红石"
+				"&e第1层产出:&r水银"
+				"&e第2层产出:&r铜"
+				""
+				""
+				"&7[Used historically as a component of medication believed to treat nearly everything. Of course being mostly mercury the only thing it did cure was being alive]&f"
+				""
+				"&7[Tier 0 Yield: Redstone]&f"
+				"&7[Tier 1 Yield: Mercury]&f"
+				"&7[Tier 2 Yield: Copper]&f"
+			]
+			id: "186B290B36A2F760"
+			rewards: [
+				{
+					id: "24266198D7C16F1D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3D26ED3E52C2224F"
+					item: "nyagibits_bytes:raw_calomel"
+					type: "item"
+				}
+			]
+			x: 4.4353741496599d
+			y: -4.311904761904756d
+		}
+		{
+			dependencies: ["1DFA40765C37E21B"]
+			description: [
+				"汞能够在自然界中以自然金属的形式形成,导致一些矿石一经挖掘就会渗出液态金属."
+				""
+				"&e第0层产出:&r水银"
+				"&e第1层产出:&r&a硫化汞&f"
+				"&e第2层产出:&r玄武岩粉末"
+				""
+				""
+				"&7[Mercury is able to form in nature as a native metal resulting in some ores sweating out the liquid metal once excavated.]&f"
+				""
+				"&7[Tier 0 Yield: Mercury]&f"
+				"&7[Tier 1 Yield: Mercury Sulfide]&f"
+				"&7[Tier 2 Yield: Raw Basaltic Powder]&f"
+			]
+			id: "54C651D87DB4C548"
+			rewards: [
+				{
+					id: "69AEED2ECFF59B1E"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "05E824F23B04E7B9"
+					item: "nyagibits_bytes:raw_native_mercury_spherules"
+					type: "item"
+				}
+			]
+			x: 4.068027210884388d
+			y: -3.638435374149651d
+		}
+		{
+			dependencies: ["1DFA40765C37E21B"]
+			description: [
+				"氧化汞(II)的矿物形态,相当稀有的矿物.通常沉积在热液区域."
+				""
+				"&e第0层产出:&r红石"
+				"&e第1层产出:&r水银"
+				"&e第2层产出:&r石膏"
+				""
+				""
+				"&7[The mineral form of mercury(II) oxide, fairly rare mineral. Typically deposits itself in hydrothermal areas.]&f"
+				""
+				"&7[Tier 0 Yield: Redstone]&f"
+				"&7[Tier 1 Yield: Mercury]&f"
+				"&7[Tier 2 Yield: Gypsum]&f"
+			]
+			id: "36ED42A46C26988C"
+			rewards: [
+				{
+					id: "2B9651A1DE423E5C"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1C1F629B0CD6C6AA"
+					item: "nyagibits_bytes:raw_montroydite"
+					type: "item"
+				}
+			]
+			x: 5.904761904761948d
+			y: -4.311904761904756d
+		}
+		{
+			dependencies: ["1DFA40765C37E21B"]
+			description: [
+				"火山玻璃!或者好吧,我觉得这种状态下更像是玻璃粉.与《我的世界》中的黑曜石相反,它相当脆弱,但可以形成比大多数手术刀更锋利的刀片."
+				""
+				"&e第0层产出:&r&a黑曜石粉末&f"
+				"&e第1层产出:&r硅"
+				"&e第2层产出:&r钾"
+				""
+				""
+				"&7[Volcanic glass! Or well I suppose it's more like glass powder in this state. Contrary to minecraft obsidian is rather fragile but can form blades sharper than most surgical scalples.]&f"
+				""
+				"&7[Tier 0 Yield: Powdered Obsidian]&f"
+				"&7[Tier 1 Yield: Silicon]&f"
+				"&7[Tier 2 Yield: Potassium]&f"
+			]
+			id: "435B8B460BE5AF93"
+			rewards: [
+				{
+					id: "0A1FA81784EEA12F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0088DDCC0923BE29"
+					item: "nyagibits_bytes:raw_granulated_obsidian"
+					type: "item"
+				}
+			]
+			x: 5.537414965986436d
+			y: -3.638435374149651d
+		}
+		{
+			dependencies: ["35494E3A757EA660"]
+			description: [
+				"煤矿晶洞上层常见的近乎纯煤."
+				"&e在游戏早期也可能含有一些有用的液体"
+				""
+				"&d更深层需要更好的工具才能裂开"
+				""
+				"&b注意:煤矿矿石除了提取煤炭外,还有额外的处理链"
+				""
+				""
+				"&7[Generic mostly pure coal found on the upper layer of coal geodes.]&f"
+				"&7[May contain some useful liquids early game as well]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+				""
+				"&7[Note: Coal ores have additional processing chains outside of extracting coal]&f"
+			]
+			hide_until_deps_complete: true
+			id: "384CA06F7A29D8CE"
+			rewards: [
+				{
+					id: "0872CA4FAE482D4F"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "01A99F26F29EFCAC"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["384CA06F7A29D8CE"]
+			description: [
+				"碳浓度最低且水分含量高的煤,几乎仅用作燃料,但在农业和生物科学中有惊人的用途"
+				""
+				"&e第0层产出:&r煤"
+				"&e第1层产出:&r煤"
+				"&e第2层产出:&r铅"
+				""
+				""
+				"&7[The lowest carbon concentration coal and high in moisture, used almost exclusively as fuel but has a surprising amount of uses in agriculture and biological sciences]&f"
+				""
+				"&7[Tier 0 Yield: Coal]&f"
+				"&7[Tier 1 Yield: Coal]&f"
+				"&7[Tier 2 Yield: Lead]&f"
+			]
+			id: "15B4E8BF1E92F05E"
+			rewards: [
+				{
+					id: "6FACA897A3CA0EAD"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1685E86665DE696C"
+					item: "nyagibits_bytes:raw_lignite"
+					type: "item"
+				}
+			]
+			x: 10.31292517006807d
+			y: -4.311904761904756d
+		}
+		{
+			dependencies: ["384CA06F7A29D8CE"]
+			description: [
+				"也称为黑煤,是一种含有沥青(一种粘性黑色焦油)的煤.&a可用于&f生产冶金煤(炼焦煤).最常见的煤种"
+				""
+				"&e第0层产出:&r煤"
+				"&e第1层产出:&r煤"
+				"&e第2层产出:&r焦油 &bx1.5"
+				""
+				""
+				"&7[Also called black coal is a coal containing bitumen, a sort of sticky black tar. Can be used in production of metallurgical coal (coking coal). Most common form of coal]&f"
+				""
+				"&7[Tier 0 Yield: Coal]&f"
+				"&7[Tier 1 Yield: Coal]&f"
+				"&7[Tier 2 Yield: Tar  x1.5]&f"
+			]
+			id: "0F9263C2901F888E"
+			rewards: [
+				{
+					id: "0BFBBBAB08F8E0D3"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "736C315C999D8CB0"
+					item: "nyagibits_bytes:raw_bituminous"
+					type: "item"
+				}
+			]
+			x: 7.7414965986395d
+			y: -4.9853741496598545d
+		}
+		{
+			dependencies: ["384CA06F7A29D8CE"]
+			description: [
+				"烟煤的表亲,碳含量较低,与褐煤有些相似.主要用作燃料"
+				""
+				"&e第0层产出:&r煤"
+				"&e第1层产出:&r煤"
+				"&e第2层产出:&r焦油 &bx2"
+				""
+				""
+				"&7[Cousin of bituminous coal, this one has a lower carbon content and is somewhat similar to lignite. Primarily used as fuel]&f"
+				""
+				"&7[Tier 0 Yield: Coal]&f"
+				"&7[Tier 1 Yield: Coal]&f"
+				"&7[Tier 2 Yield: Tar  x2]&f"
+			]
+			id: "613CF91B0C58B1BE"
+			rewards: [
+				{
+					id: "0F936869F2886A44"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "27F500F315D4ECAE"
+					item: "nyagibits_bytes:raw_subbituminous"
+					type: "item"
+				}
+			]
+			x: 8.108843537415012d
+			y: -4.311904761904756d
+		}
+		{
+			dependencies: ["384CA06F7A29D8CE"]
+			description: [
+				"最高品级的煤,非常适合生产冶金煤(炼焦煤)"
+				""
+				"&e第0层产出:&r煤 &b+1"
+				"&e第1层产出:&r煤 &bx2"
+				"&e第2层产出:&r焦油"
+				""
+				""
+				"&7[The highest grade of coal, ideal for production of metallurgical coal (coking coal)]&f"
+				""
+				"&7[Tier 0 Yield: Coal +1]&f"
+				"&7[Tier 1 Yield: Coal x2]&f"
+				"&7[Tier 2 Yield: Tar]&f"
+			]
+			id: "4450CBE8E5334BA1"
+			rewards: [
+				{
+					id: "75CC8CD05EC625D9"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "57F819EF06E465B3"
+					item: "nyagibits_bytes:raw_anthracite"
+					type: "item"
+				}
+			]
+			x: 8.843537414966022d
+			y: -4.311904761904756d
+		}
+		{
+			dependencies: ["384CA06F7A29D8CE"]
+			description: [
+				"烟煤的一种形式,但由于形成条件,常被称为油页岩或藻煤."
+				""
+				"&e第0层产出:&r煤"
+				"&e第1层产出:&r煤"
+				"&e第2层产出:&r粘土 &bx3"
+				""
+				""
+				"&7[A form of bituminous coal, however, due to the formation conditions is often refered to as oil shale or boghead coal.]&f"
+				""
+				"&7[Tier 0 Yield: Coal]&f"
+				"&7[Tier 1 Yield: Coal]&f"
+				"&7[Tier 2 Yield: Clay x3]&f"
+			]
+			id: "137D5ED631849B19"
+			rewards: [
+				{
+					id: "55BFB04F284776DB"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "723CCC52674B1839"
+					item: "nyagibits_bytes:raw_cannel_coal"
+					type: "item"
+				}
+			]
+			x: 8.476190476190524d
+			y: -4.9853741496598545d
+		}
+		{
+			dependencies: ["384CA06F7A29D8CE"]
+			description: [
+				"另一种褐煤,意味着就煤而言它相当差.但它确实更接近其来源的木材,加上少量黄铁矿包裹体,赋予其相当独特的光泽"
+				""
+				"&e第0层产出:&r煤"
+				"&e第1层产出:&r煤"
+				"&e第2层产出:&r黄铁矿 &cx0.1&r"
+				""
+				""
+				"&7[Another type of lignite, meaning it's quite bad as far as coals go. It does however more closely resemble the wood it comes from along with little pyrite inclusions giving it a rather unique shine]&f"
+				""
+				"&7[Tier 0 Yield: Coal]&f"
+				"&7[Tier 1 Yield: Coal]&f"
+				"&7[Tier 2 Yield: Pyrite x0.1]&f"
+			]
+			id: "3A0984E0B03D9FF9"
+			rewards: [
+				{
+					id: "2518D8F0B5627EA5"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "719E053AFB449E66"
+					item: "nyagibits_bytes:raw_jet"
+					type: "item"
+				}
+			]
+			x: 9.945578231292558d
+			y: -4.9853741496598545d
+		}
+		{
+			dependencies: ["384CA06F7A29D8CE"]
+			description: [
+				"一块由&a腐烂&f的有机物压缩而成的饼状物,出奇地易燃.能够保留大量水分和养分,使其具有有趣的农业用途.最好保持这种形态,不要过度加工"
+				""
+				"&e第0层产出:&r粘土"
+				"&e第1层产出:&r泥土 &cx0.5&r 稻草 &c x0.5"
+				"                &ao&r"
+				"                甲烷"
+				"&e第2层产出:&r泥土 &cx0.5&r 稻草 &c x0.5"
+				"                &ao&r"
+				"                甲烷 &cx0.2&r + &e增益&r"
+				"                铵 &bx2"
+				""
+				""
+				"&7[A compacted patty of decaying organic matter that is surprisingly flammable. Able to retain a large amount of moisture and nutrients giving it interesting agricultural uses. Probably best to keep in this form and not process too much]&f"
+				""
+				"&7[Tier 0 Yield: Clay]&f"
+				"&7[Tier 1 Yield: Dirt x0.5 Straw x0.5]&f"
+				"&7[                or]&f"
+				"&7[                Methane]&f"
+				"&7[Tier 2 Yield: Dirt x0.5 Straw x0.5]&f"
+				"&7[                or]&f"
+				"&7[                Methane x0.2 + boost]&f"
+				"&7[                Ammonium x2]&f"
+			]
+			id: "0A8E0946A2BF1D4F"
+			rewards: [
+				{
+					id: "3688DFEAE7EC5330"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6E76BA7A69C664DA"
+					item: "nyagibits_bytes:raw_peat"
+					type: "item"
+				}
+			]
+			x: 9.210884353741534d
+			y: -4.9853741496598545d
+		}
+		{
+			dependencies: ["384CA06F7A29D8CE"]
+			description: [
+				"一个由石墨烯层组成的大而不规则的碳晶体.在润滑剂、电极以及你小时候扎进体内的那根随机铅笔\"lead\"(至今仍在你体内)方面有极好的用途."
+				""
+				"&e第0层产出:&r碳"
+				"&e第1层产出:&r碳"
+				"&e第2层产出:&r&a二氧化硅&f"
+				""
+				""
+				"&7[A big irregular carbon crystal made from layers of graphene. Has excellent uses in lubricants, electrodes, and that random piece of pencil \"lead\" stabbed into you as a child that is still with you.]&f"
+				""
+				"&7[Tier 0 Yield: Carbon]&f"
+				"&7[Tier 1 Yield: Carbon]&f"
+				"&7[Tier 2 Yield: Silicon Dioxide]&f"
+			]
+			id: "65D954270BC93561"
+			rewards: [
+				{
+					id: "555AFCB298B0A9EC"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "23FF44B07A969D99"
+					item: "nyagibits_bytes:raw_graphite"
+					type: "item"
+				}
+			]
+			x: 9.578231292517046d
+			y: -4.311904761904756d
+		}
+		{
+			dependencies: ["35494E3A757EA660"]
+			description: [
+				"宝石晶洞上层常见的近乎纯钻石、青金石、绿宝石.&e曾被认为是冻结得永远不会融化的冰,这块水晶巨石与周围的冰碎片一起闪闪发光"
+				""
+				"&d更深层需要更好的工具才能裂开"
+				""
+				""
+				"&7[Generic mostly pure diamond, lapis, emerald found on the upper layer of gemstone geodes. Once believed to be ice frozen so cold it could never melt, this boulder of crystals glisens with the shards of ice surrounding it]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			id: "36801EB293571923"
+			rewards: [
+				{
+					id: "03B0577D4CFB539B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4A5CD06866048012"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "66B66C6E4B7454A1"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "2F92AA230DA25768"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			title: "原宝石&7[Raw Gemstones]&f"
+			x: 5.196598639455807d
+			y: -1.8017006802721127d
+		}
+		{
+			dependencies: ["36801EB293571923"]
+			description: [
+				"一种因含有钻石而备受珍视的矿石.和现实生活一样,这些并不像人们想象的那么稀有."
+				""
+				"&e第0层产出:&r"
+				"               钻石"
+				"               &ao&r"
+				"               &a钻石碎片&f &bx4"
+				"&e第1层产出:&r"
+				"               钻石"
+				"               &ao&r"
+				"               &a石墨矿石&f &cx0.25&r,"
+				"               碳 &cx0.75"
+				"&e第2层产出:&r"
+				"               钻石 &e^砂磨增加&r"
+				"               &ao&r"
+				"               &a钻石碎片&f &bx~1.33"
+				""
+				""
+				"&7[A prised ore due to its inclusion of diamonds. Much like real life, these arn't as rare as one might think.]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Diamond]&f"
+				"&7[               or]&f"
+				"&7[               Diamond Shard x4]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Diamond]&f"
+				"&7[               or]&f"
+				"&7[               Graphite Ore x0.25,]&f"
+				"&7[               Carbon x0.75]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Diamond ^Sanding Increase]&f"
+				"&7[               or]&f"
+				"&7[               Diamond Shard x~1.33]&f"
+			]
+			id: "0A9ECBA01878A7AB"
+			rewards: [
+				{
+					id: "7B5DBBF39877D7A5"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35C6EFA0DA3F31BF"
+					item: "nyagibits_bytes:raw_kimberlite"
+					type: "item"
+				}
+			]
+			x: 2.2374149659864244d
+			y: -1.7812925170068112d
+		}
+		{
+			dependencies: ["36801EB293571923"]
+			description: [
+				"较不常见的钻石来源,但同样有用.由于含有大量火山岩,这种矿石能产出相当数量的有用副产品."
+				""
+				"&e等级0产出:&r"
+				"               钻石"
+				"               &ao&r"
+				"               &a钻石碎片&f &bx4"
+				"&e等级1产出:&r"
+				"               钻石"
+				"               &ao&r"
+				"               &a石墨矿石&f &cx0.25&r,"
+				"               钾 &cx0.75"
+				"&e等级2产出:&r"
+				"               钻石 &e^砂磨增加&r"
+				"               &ao&r"
+				"               &a钻石碎片&f &bx~1.33"
+				"               铝"
+				""
+				""
+				"&7[Less common source of diamonds but just as useful. Due to it containing a large amount of volcanic rock this ore can yield a decent amount of useful side products]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Diamond]&f"
+				"&7[               or]&f"
+				"&7[               Diamond Shard x4]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Diamond]&f"
+				"&7[               or]&f"
+				"&7[               Graphite Ore x0.25,]&f"
+				"&7[               Potassium x0.75]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Diamond ^Sanding Increase]&f"
+				"&7[               or]&f"
+				"&7[               Diamond Shard x~1.33]&f"
+				"&7[               Aluminum]&f"
+			]
+			id: "0534734B826094D9"
+			rewards: [
+				{
+					id: "6F9657B99EDFAF9A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5678C1F33CD6B451"
+					item: "nyagibits_bytes:raw_lamproite"
+					type: "item"
+				}
+			]
+			x: 4.465986394557852d
+			y: -1.7812925170068112d
+		}
+		{
+			dependencies: ["36801EB293571923"]
+			description: [
+				"一种由硫酸盐、硫、铝和氯化物组成的矿物.常见于石灰岩或方解石岩中."
+				""
+				"&e等级0产出:&r"
+				"               青金石"
+				"               &ao&r"
+				"               &a青金石粉&f &b+1"
+				"&e等级1产出:&r"
+				"               青金石"
+				"               &ao&r"
+				"               压缩石灰岩 &cx0.25&r,"
+				"               方解石 &cx0.75"
+				"&e等级2产出:&r"
+				"               青金石 &e^砂磨增加&r"
+				"               &ao&r"
+				"               &a青金石粉&f &bx~1.33"
+				"               黄铁矿 &cx0.1"
+				""
+				""
+				"&7[A mineral consisting of sulfate, sulfur, aluminum and chloride. Often found in limestone or calcite rock.]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Lapis]&f"
+				"&7[               or]&f"
+				"&7[               Lapis Dust +1]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Lapis]&f"
+				"&7[               or]&f"
+				"&7[               Compacted Limestone x0.25,]&f"
+				"&7[               Calcite x0.75]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Lapis ^Sanding Increase]&f"
+				"&7[               or]&f"
+				"&7[               Lapis Dust x~1.33]&f"
+				"&7[               Pyrite x0.1]&f"
+			]
+			id: "7E36565D6A714D77"
+			rewards: [
+				{
+					id: "7F1E9E8A8AA6EED9"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2D98EB589EBEB998"
+					item: "nyagibits_bytes:raw_lazurite"
+					type: "item"
+				}
+			]
+			x: 4.094557823129271d
+			y: -1.0955782312925209d
+		}
+		{
+			dependencies: ["36801EB293571923"]
+			description: [
+				"一种半宝石,呈现出明亮的蓝色调.常伴有黄铁矿包裹体."
+				""
+				"&e等级0产出:&r"
+				"               青金石 &bx2"
+				"               &ao&r"
+				"               &a青金石粉&f &b+3"
+				"&e等级1产出:&r"
+				"               青金石"
+				"               &ao&r"
+				"               粗黄铁矿 &cx0.25&r,"
+				"               方解石 &cx0.75"
+				"&e等级2产出:&r"
+				"               青金石 &e^砂磨增加&r"
+				"               &ao&r"
+				"               &a青金石粉&f &bx~1.33"
+				"               黄铁矿 &cx0.1"
+				""
+				""
+				"&7[A semi-precious stone demonstrating a brilliantly blue hue. Often found with pyrite inclusions]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Lapis x2]&f"
+				"&7[               or]&f"
+				"&7[               Lapis Dust +3]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Lapis]&f"
+				"&7[               or]&f"
+				"&7[               Raw Pyrite x0.25,]&f"
+				"&7[               Calcite x0.75]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Lapis ^Sanding Increase]&f"
+				"&7[               or]&f"
+				"&7[               Lapis Dust x~1.33]&f"
+				"&7[               Pyrite x0.1]&f"
+			]
+			id: "51123E21330821D0"
+			rewards: [
+				{
+					id: "69C80283C633DB17"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7D9935B74E00CB6B"
+					item: "nyagibits_bytes:raw_lapis_lazuli"
+					type: "item"
+				}
+			]
+			x: 1.8659863945578508d
+			y: -1.0955782312925209d
+		}
+		{
+			dependencies: ["36801EB293571923"]
+			description: [
+				"一组相似晶体的簇,主要包括祖母绿、蓝宝石和红宝石"
+				""
+				"&b注意:对于等级1及以上的加工,\"随机回收\"指其余宝石,仅列出红宝石"
+				""
+				"&e等级0产出:&r"
+				"               祖母绿 &cx1/3&r,"
+				"               蓝宝石 &cx1/3&r,"
+				"               红宝石 &cx1/3&r"
+				"               &ao&r"
+				"               祖母绿粉 &cx0.5&r,"
+				"               蓝宝石粉 &cx0.5&r,"
+				"               红宝石粉 &cx0.5&r"
+				"&e等级1产出:&r"
+				"               祖母绿"
+				"               蓝宝石"
+				"               红宝石"
+				"               &ao&r"
+				"               &a铝粉&f"
+				"&e等级2产出:&r"
+				"               祖母绿"
+				"               蓝宝石"
+				"               红宝石"
+				"               &ao&r"
+				"               &a铝粉&f"
+				""
+				""
+				"&7[A cluster of similar crystals including primarily Emerald, Sapphire, and Ruby]&f"
+				""
+				"&7[Note: For Tier 1 processing and beyond the \"random salvage\" is the rest of the gemstones, only ruby gets listed]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Emerald x1/3,]&f"
+				"&7[               Sapphire x1/3,]&f"
+				"&7[               Ruby x1/3]&f"
+				"&7[               or]&f"
+				"&7[               Emerald Dust x0.5,]&f"
+				"&7[               Sapphire Dust x0.5,]&f"
+				"&7[               Ruby Dust x0.5]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Emerald]&f"
+				"&7[               Sapphire]&f"
+				"&7[               Ruby]&f"
+				"&7[               or]&f"
+				"&7[               Aluminum Dust]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Emerald]&f"
+				"&7[               Sapphire]&f"
+				"&7[               Ruby]&f"
+				"&7[               or]&f"
+				"&7[               Aluminum Dust]&f"
+			]
+			id: "2F36F840E0012977"
+			rewards: [
+				{
+					id: "7DC97AE1DB731B2B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "69C086623CA1DB34"
+					item: "nyagibits_bytes:raw_prime_beryllic_cluster"
+					type: "item"
+				}
+			]
+			x: 3.723129251700705d
+			y: -1.7812925170068112d
+		}
+		{
+			dependencies: ["36801EB293571923"]
+			description: [
+				"一种氟化钙矿物.晶体颜色范围从绿色到紫色."
+				""
+				"&e等级0产出:&r &a氟石粉&f "
+				"&e等级1产出:&r 钙"
+				"&e等级2产出:&r 石膏"
+				""
+				""
+				"&7[A calcium fluoride mineral. Can have a range of color from green to purple along the crystal]&f"
+				""
+				"&7[Tier 0 Yield: Fluorite Dust ]&f"
+				"&7[Tier 1 Yield: Calcium]&f"
+				"&7[Tier 2 Yield: Gypsum]&f"
+			]
+			id: "0E07F636B9B08AE8"
+			rewards: [
+				{
+					id: "64402094C470EDE2"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0F0701771EFA7D07"
+					item: "nyagibits_bytes:raw_fluorite"
+					type: "item"
+				}
+			]
+			x: 3.3517006802721383d
+			y: -1.0955782312925209d
+		}
+		{
+			dependencies: ["36801EB293571923"]
+			description: [
+				"一种由硫族元素III族和IV族金属及准金属组成的非天然团块."
+				""
+				"&e等级0产出:&r 锑"
+				"&e等级1产出:&r 铋"
+				"&e等级2产出:&r 锡"
+				""
+				""
+				"&7[An unatural blob of chalcogenide group III and IV metals and metalloids]&f"
+				""
+				"&7[Tier 0 Yield: Antimony]&f"
+				"&7[Tier 1 Yield: Bismuth]&f"
+				"&7[Tier 2 Yield: Tin]&f"
+			]
+			id: "35ECC39B3E74CFD1"
+			rewards: [
+				{
+					id: "4CAE8F7A4A55826B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1E659D0BDDBFC47C"
+					item: "nyagibits_bytes:raw_chalcogenide_crystal_cluster"
+					type: "item"
+				}
+			]
+			x: 2.9802721088435646d
+			y: -1.7812925170068112d
+		}
+		{
+			dependencies: ["36801EB293571923"]
+			description: [
+				"一大块盐团.不建议舔舐,因为其中有些有毒,但谁又能阻止你呢？"
+				""
+				"&e等级0产出:&r 盐"
+				"&e等级1产出:&r &a氯化钾&f"
+				"&e等级2产出:&r &a氯化钙&f"
+				""
+				""
+				"&7[A big ol' lump of salts. Wouldn't recommend licking this since some of them are toxic, but who am I to stop ya]&f"
+				""
+				"&7[Tier 0 Yield: Salt]&f"
+				"&7[Tier 1 Yield: Potassium Chloride]&f"
+				"&7[Tier 2 Yield: Calcium Chloride]&f"
+			]
+			id: "53970793D10A4AEF"
+			rewards: [
+				{
+					id: "5BB42B6709AC370B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3DE9FE1C20E0A408"
+					item: "nyagibits_bytes:raw_salt_cluster"
+					type: "item"
+				}
+			]
+			x: 2.608843537414991d
+			y: -1.0955782312925209d
+		}
+		{
+			dependencies: ["35494E3A757EA660"]
+			description: [
+				"在石英晶洞上层发现的、普遍较纯的石英和赛特斯石英.&c嗯,真奇怪,不确定陨石是怎么进入这里的,里面似乎还有科技产物."
+				""
+				"&d更深的层需要更好的工具才能破碎打开"
+				""
+				""
+				"&7[Generic mostly pure quartz and certus found on the upper layer of quartz geodes. Well thats curious, not sure how a meteor would get into here, seems to have technology within it as well]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			id: "12D07F810D3FEE98"
+			rewards: [
+				{
+					id: "2CDCD41BD4415AA6"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "78460E0001B478C7"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "2FDB72639A216626"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+			]
+			title: "粗石英&7[Raw Quartz]&f"
+			x: 5.580272108843566d
+			y: -2.487414965986396d
+		}
+		{
+			dependencies: ["12D07F810D3FEE98"]
+			description: [
+				"白云石中的双端石英晶体.与名称相反,这不是真正的钻石,但仍然非常有用!"
+				""
+				"&e等级0产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               &a石英粉&f &bx2"
+				"&e等级1产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               压缩石灰岩 &cx0.25&r,"
+				"               &a石英粉&f &cx0.75"
+				"&e等级2产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               铁"
+				""
+				""
+				"&7[Double-terminated quartz crystals within dolomite. Contrary to the name this is not an actual diamond, but still very useful!]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Quartz Dust x2]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Compacted Limestone x0.25,]&f"
+				"&7[               Quartz Dust x0.75]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Iron]&f"
+			]
+			id: "7EBA24E0515AD4D3"
+			rewards: [
+				{
+					id: "2A2CDC07BCF21D7A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4C38DC0B5CAB6354"
+					item: "nyagibits_bytes:raw_herkimer_diamond"
+					type: "item"
+				}
+			]
+			x: 6.323129251700713d
+			y: -2.487414965986396d
+		}
+		{
+			dependencies: ["12D07F810D3FEE98"]
+			description: [
+				"一种玉髓变种.这种宝石在火山和其他变质岩中形成.&c...火山在哪？这东西为什么在这里...&r"
+				""
+				"&e等级0产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               &a石英粉&f &bx2"
+				"&e等级1产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               玄武岩粉 &cx0.25&r,"
+				"               &a石英粉&f &cx0.75"
+				"&e等级2产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               硅"
+				""
+				""
+				"&7[A variety of chalcedony. This gemstone is forged within a volcano and other metamorphic rocks. ... Where is the volcano? Why is this here..]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Quartz Dust x2]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Basaltic Powder x0.25,]&f"
+				"&7[               Quartz Dust x0.75]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Silicon]&f"
+			]
+			id: "18F7940BCDD9A93E"
+			rewards: [
+				{
+					id: "234C26762CE95CC0"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "50EF40F3FD99BD90"
+					item: "nyagibits_bytes:raw_dendritic_agate"
+					type: "item"
+				}
+			]
+			x: 6.69455782312928d
+			y: -1.8017006802721056d
+		}
+		{
+			dependencies: ["12D07F810D3FEE98"]
+			description: [
+				"一种隐晶质形式的二氧化硅,由石英的细微共生组成."
+				""
+				"&e等级0产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               &a石英粉&f &bx2"
+				"&e等级1产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               硅"
+				"&e等级2产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               摩根石粉"
+				""
+				""
+				"&7[A crypyocystalline form of silica comprised of fine intergrowths of quartz.]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Quartz Dust x2]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Silicon]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Morganite Dust]&f"
+			]
+			id: "3C36DC4D8427D51F"
+			rewards: [
+				{
+					id: "3980480C1ABBC029"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2A9619FBC04B0633"
+					item: "nyagibits_bytes:raw_chalcedony"
+					type: "item"
+				}
+			]
+			x: 7.808843537414994d
+			y: -2.487414965986396d
+		}
+		{
+			dependencies: ["12D07F810D3FEE98"]
+			description: [
+				"含钛的石英？!虽然含量不高,但这将是你第一个容易获得的钛金属来源."
+				""
+				"&e等级0产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               &a石英粉&f &bx2&r"
+				"&e等级1产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               钛 &cx0.25&r"
+				"&e等级2产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               钛 &bx~1.33&r"
+				""
+				""
+				"&7[Quartz with titanium in it?! While the amount isnt very high, it will be your first easy to access source of the metal]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Quartz Dust x2]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Titanium x0.25]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Titanium x~1.33]&f"
+			]
+			id: "6EADF678BD74FECC"
+			rewards: [
+				{
+					id: "591E382EF810C5A4"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "433BA3F65F64AB90"
+					item: "nyagibits_bytes:raw_rutilated_quartz"
+					type: "item"
+				}
+			]
+			x: 7.0659863945578465d
+			y: -2.487414965986396d
+		}
+		{
+			dependencies: ["12D07F810D3FEE98"]
+			description: [
+				"紫水晶和黄水晶的混合物.颜色源于不同氧化态的铁包裹体.它看起来也像美味的岩石糖果."
+				""
+				"&e等级0产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               &a石英粉&f &bx2"
+				"&e等级1产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               铁"
+				"&e等级2产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               铝"
+				""
+				""
+				"&7[A mixture of amethyst and citrine. The coloration is due to inclusions of iron with different oxydation states. It also looks like a delicious rock candy]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Quartz Dust x2]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Iron]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Aluminum]&f"
+			]
+			id: "57DE26D7500C341D"
+			rewards: [
+				{
+					id: "49B8E3A85BEE7C15"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "60805B4F68883ABE"
+					item: "nyagibits_bytes:raw_ametrine"
+					type: "item"
+				}
+			]
+			x: 7.437414965986427d
+			y: -1.8017006802721056d
+		}
+		{
+			dependencies: ["12D07F810D3FEE98"]
+			description: [
+				"一种相当漂亮的石英变种,可用于提高来自Create的磨制玫瑰石英的产量.或者你也可以像平常一样提取石英."
+				""
+				"&e等级0产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               &a石英粉&f &bx2"
+				"&e等级1产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               红石"
+				"&e等级2产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               汞 &cx0.0625&r"
+				""
+				""
+				"&7[A rather pretty quartz variant that can be used to boost the production of polished rose quartz from create. Alternatively you can pull quartz out of like normal]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Quartz Dust x2]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Redstone]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Mercury x0.0625]&f"
+			]
+			id: "2410D97DAF875C6D"
+			rewards: [
+				{
+					id: "2EF9C4E3C9BD9C79"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "45BC8F8A31556FCA"
+					item: "nyagibits_bytes:raw_rose_quartz"
+					type: "item"
+				}
+			]
+			x: 8.18027210884356d
+			y: -1.8017006802721056d
+		}
+		{
+			dependencies: ["12D07F810D3FEE98"]
+			description: [
+				"实际上只是一种绿色石英.从希腊语直译过来名字意思是\"葱绿色石头\"."
+				""
+				"&e等级0产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               &a石英粉&f &bx2"
+				"&e等级1产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               铁"
+				"&e等级2产出:&r"
+				"               石英"
+				"               &ao&r"
+				"               铁"
+				""
+				""
+				"&7[Effectively just a green quartz. A literal translation of the name means \"scallion green-colored stone\" from the Greeks]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Quartz Dust x2]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Iron]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Quartz]&f"
+				"&7[               or]&f"
+				"&7[               Iron]&f"
+			]
+			id: "4490F631697B7789"
+			rewards: [
+				{
+					id: "62DF48D0F2B65BB3"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6EDA2777F8616D53"
+					item: "nyagibits_bytes:raw_prasiolite"
+					type: "item"
+				}
+			]
+			x: 8.551700680272127d
+			y: -2.487414965986396d
+		}
+		{
+			dependencies: ["12D07F810D3FEE98"]
+			description: [
+				"一块从天而降的科幻水晶!这可能非常重要."
+				""
+				"&e等级0产出:&r"
+				"               赛特斯石英 &bx2"
+				"               &ao&r"
+				"               &a石英粉&f &bx4"
+				"&e等级1产出:&r"
+				"               赛特斯石英"
+				"               &ao&r"
+				"               陨石尘 &bx2"
+				"&e等级2产出:&r"
+				"               赛特斯石英"
+				"               &ao&r"
+				"               &a紫水晶碎片&f"
+				""
+				""
+				"&7[A chunk of scifi crystal straight from the heavens! This will probably be very vital]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Certuz Quarts x2]&f"
+				"&7[               or]&f"
+				"&7[               Quartz Dust x4]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Certuz Quarts]&f"
+				"&7[               or]&f"
+				"&7[               Skystone Dust x2]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Certuz Quarts]&f"
+				"&7[               or]&f"
+				"&7[               Amethyst Shard]&f"
+			]
+			id: "501ADCCCBBC15FD8"
+			rewards: [
+				{
+					id: "0261F4F3536F321D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "04F306EA4D447E61"
+					item: "nyagibits_bytes:raw_meteoric_certus"
+					type: "item"
+				}
+			]
+			x: 8.923129251700708d
+			y: -1.8017006802721056d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"在锌晶洞上层发现的、普遍较纯的锌.&e干燥贫瘠的地面被侵蚀,露出从地下深处推起的锌柱."
+				""
+				"&d更深的层需要更好的工具才能破碎打开"
+				""
+				""
+				"&7[Generic mostly pure zinc found on the upper layer of zinc geodes. Desiccated arid ground erroding away to reveal a pillar of zinc pushed from deep within the ground]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "create:zinc_ingot"
+			id: "0EE36446F98AA6C3"
+			rewards: [
+				{
+					id: "3BD8D8117DB88C4C"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "787BA0198FCBCD5F"
+					item: "create:raw_zinc"
+					type: "item"
+				}
+			]
+			title: "&a粗锌&f&7[Raw Zinc]&f"
+			x: -5.084013605442117d
+			y: -1.765986394557821d
+		}
+		{
+			dependencies: ["0EE36446F98AA6C3"]
+			description: [
+				"一大块易于提炼的锌.并非真正的矿石,过去曾被称为炉甘石,但这并不妨碍它出现在这里."
+				""
+				"&e等级0产出:&r 锌"
+				"&e等级1产出:&r 锌"
+				"&e等级2产出:&r 碳"
+				""
+				""
+				"&7[A large lump of easy to refine zinc. Not a true ore as it used to be called Calamine in the past, but that doesn't stop it from being here]&f"
+				""
+				"&7[Tier 0 Yield: Zinc]&f"
+				"&7[Tier 1 Yield: Zinc]&f"
+				"&7[Tier 2 Yield: Carbon]&f"
+			]
+			id: "669C7D07D11F0370"
+			rewards: [
+				{
+					id: "0352239E953B7A2A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4E048B2AED8CF64D"
+					item: "nyagibits_bytes:raw_zinc_carbonate"
+					type: "item"
+				}
+			]
+			x: -2.130782312925092d
+			y: -1.7430272108843425d
+		}
+		{
+			dependencies: ["0EE36446F98AA6C3"]
+			description: [
+				"一种相当漂亮的矿石,镶嵌在岩石中的立方体硫化锌."
+				""
+				"&e等级0产出:&r 锌"
+				"&e等级1产出:&r 硫"
+				"&e等级2产出:&r 铁"
+				""
+				""
+				"&7[A rather pretty ore sporting cubic formations of zinc suldife embeded within the rock]&f"
+				""
+				"&7[Tier 0 Yield: Zinc]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 2 Yield: Iron]&f"
+			]
+			id: "1C2FC24938509385"
+			rewards: [
+				{
+					id: "3313BE38B0118285"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5519F943FB83D869"
+					item: "nyagibits_bytes:raw_sphalerite"
+					type: "item"
+				}
+			]
+			x: -2.8629251700679674d
+			y: -1.7608843537414884d
+		}
+		{
+			dependencies: ["0EE36446F98AA6C3"]
+			description: [
+				"又称菱锌矿,是一种相当常见的锌来源.不过,这种状态下可能过于原始,无法用来缓解感冒症状."
+				""
+				"&e等级0产出:&r 锌"
+				"&e等级1产出:&r 锌"
+				"&e等级2产出:&r 铜"
+				""
+				""
+				"&7[Also known as zinc spar, a fairly commong way to source zinc. Tho it's probably too raw in this state to use it to help your flu symptoms ]&f"
+				""
+				"&7[Tier 0 Yield: Zinc]&f"
+				"&7[Tier 1 Yield: Zinc]&f"
+				"&7[Tier 2 Yield: Copper]&f"
+			]
+			id: "7EAF8DC491432E9E"
+			rewards: [
+				{
+					id: "303D7B1B0738EC49"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1DB7E183D17A2BEE"
+					item: "nyagibits_bytes:raw_smithsonite"
+					type: "item"
+				}
+			]
+			x: -3.964965986394482d
+			y: -1.0823129251700578d
+		}
+		{
+			dependencies: ["0EE36446F98AA6C3"]
+			description: [
+				"一种主要由锌和硅酸盐组成的晶体.常与铅一起发现."
+				""
+				"&e等级0产出:&r 锌"
+				"&e等级1产出:&r 锌"
+				"&e等级2产出:&r 铅"
+				""
+				""
+				"&7[A crystal primarily comprised of zinc with silicates. Often found along side lead]&f"
+				""
+				"&7[Tier 0 Yield: Zinc]&f"
+				"&7[Tier 1 Yield: Zinc]&f"
+				"&7[Tier 2 Yield: Lead]&f"
+			]
+			id: "287B3BBDBF72A30E"
+			rewards: [
+				{
+					id: "02FB1D3B0BBE244A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1F880B1A107ACC9A"
+					item: "nyagibits_bytes:raw_hemimorphite"
+					type: "item"
+				}
+			]
+			x: -3.230272108843465d
+			y: -1.0619047619047493d
+		}
+		{
+			dependencies: ["0EE36446F98AA6C3"]
+			description: [
+				"一种锌铁硫化物矿物.是闪锌矿的结构多晶型物,因此产量有些相似."
+				""
+				"&e等级0产出:&r 锌"
+				"&e等级1产出:&r 铁"
+				"&e等级2产出:&r 硫"
+				""
+				""
+				"&7[A zinc-iron sulfide mineral. A structural polymorph of sphalerite, and thus the yields are somewhat similar]&f"
+				""
+				"&7[Tier 0 Yield: Zinc]&f"
+				"&7[Tier 1 Yield: Iron]&f"
+				"&7[Tier 2 Yield: Sulfur]&f"
+			]
+			id: "257E7A429EA1164D"
+			rewards: [
+				{
+					id: "70A01ADABB7A0FC9"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2D386A37D671B8F8"
+					item: "nyagibits_bytes:raw_wurtzite"
+					type: "item"
+				}
+			]
+			x: -3.601020408163201d
+			y: -1.7608843537414884d
+		}
+		{
+			dependencies: ["0EE36446F98AA6C3"]
+			description: [
+				"又称锌华,是一种含有大量锌的碳酸盐矿物."
+				""
+				"&e等级0产出:&r 锌"
+				"&e等级1产出:&r 碳"
+				"&e等级2产出:&r 碳"
+				""
+				""
+				"&7[Also known as a zinc bloom, this is a carbonate mineral containing large amounts of zinc]&f"
+				""
+				"&7[Tier 0 Yield: Zinc]&f"
+				"&7[Tier 1 Yield: Carbon]&f"
+				"&7[Tier 2 Yield: Carbon]&f"
+			]
+			id: "0747D7AC8FE28016"
+			rewards: [
+				{
+					id: "325600FAEAEDEFDD"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5FAA316016E8FD4B"
+					item: "nyagibits_bytes:raw_hydrozincite"
+					type: "item"
+				}
+			]
+			x: -1.7931972789114994d
+			y: -1.0602040816326408d
+		}
+		{
+			dependencies: ["0EE36446F98AA6C3"]
+			description: [
+				"一种在短波紫外线照射下表现出强烈荧光的硅酸锌矿物,因此被用于第一代荧光灯荧光粉."
+				""
+				"&e等级0产出:&r 锌"
+				"&e等级1产出:&r 硅"
+				"&e等级2产出:&r &a氧化锰&f"
+				""
+				""
+				"&7[A Zing silicate mineral that demonstrates strong fluorescence under shortwave uv light, which made it used in first generation fluorescent tube phosphors]&f"
+				""
+				"&7[Tier 0 Yield: Zinc]&f"
+				"&7[Tier 1 Yield: Silicon]&f"
+				"&7[Tier 2 Yield: Manganese Oxide]&f"
+			]
+			id: "23DCA8552C6A5418"
+			rewards: [
+				{
+					id: "4D84CD87FBF34657"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3570312BF6F4C13B"
+					item: "nyagibits_bytes:raw_willemite"
+					type: "item"
+				}
+			]
+			x: -4.340816326530543d
+			y: -1.7659863945578138d
+		}
+		{
+			dependencies: ["0EE36446F98AA6C3"]
+			description: [
+				"一种锌和铁的氧化物矿物.属于包含尖晶石和磁铁矿的亚群."
+				""
+				"&e等级0产出:&r 锌"
+				"&e等级1产出:&r 铁"
+				"&e等级2产出:&r 锰"
+				""
+				""
+				"&7[An oxide mineral of zinc and iron. Belongs to a subgroup containing spinel and magnetite]&f"
+				""
+				"&7[Tier 0 Yield: Zinc]&f"
+				"&7[Tier 1 Yield: Iron]&f"
+				"&7[Tier 2 Yield: Manganese]&f"
+			]
+			id: "1E6FCB9DA9E6A5F2"
+			rewards: [
+				{
+					id: "49408639689156A2"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "450AF3B37A490896"
+					item: "nyagibits_bytes:raw_franklinite"
+					type: "item"
+				}
+			]
+			x: -2.4955782312924413d
+			y: -1.0619047619047421d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"在铝土矿晶洞上层发现的、普遍较纯的铝.&e酸性和富含铝的土壤可作为强抗菌基质,使复杂的真菌学得以不受干扰地发展."
+				""
+				"&d更深的层需要更好的工具才能破碎打开"
+				""
+				""
+				"&7[Generic mostly pure aluminum found on the upper layer of bauxite geodes. The acidic and aluminum rich soil acts as a strong antibacterial substrate, allowing for complex mycology to develop undisturbed]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "immersiveengineering:ingot_aluminum"
+			id: "759B1A3F42003E45"
+			rewards: [
+				{
+					id: "417F3A0B1984E14B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "114BAEE3B20A8D0C"
+					item: "immersiveengineering:raw_aluminum"
+					type: "item"
+				}
+			]
+			title: "粗铝&7[Raw Alumin(i)um]&f"
+			x: -3.55680272108836d
+			y: 0.7952380952381191d
+		}
+		{
+			dependencies: ["759B1A3F42003E45"]
+			description: [
+				"有趣的事实!在古代,由于天然铝的相对稀有性,铝比铂更贵重.当然,随着现代电化学处理方法的发展,铝已成为最便宜的金属之一.铝土矿是其主要矿石."
+				""
+				"&e等级0产出:&r 铝"
+				"&e等级1产出:&r 铝"
+				"&e等级2产出:&r 镓"
+				""
+				""
+				"&7[Fun fact! In ancient times aluminum was more valuable than platinum due to the relative rarity of native aluminum. Of course with modern electrochemical processing methods aluminum has become one of the cheapest metals around. Bauxite being a primary ore for it.]&f"
+				""
+				"&7[Tier 0 Yield: Aluminum]&f"
+				"&7[Tier 1 Yield: Aluminum]&f"
+				"&7[Tier 2 Yield: Gallium]&f"
+			]
+			id: "6A8FD9006612002D"
+			rewards: [
+				{
+					id: "0CB6F6102E49C314"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "69369D231F81949E"
+					item: "nyagibits_bytes:raw_bauxite"
+					type: "item"
+				}
+			]
+			x: -2.823129251700628d
+			y: 0.8095238095238315d
+		}
+		{
+			dependencies: ["759B1A3F42003E45"]
+			description: [
+				"一组造岩铝质硅酸盐矿物.通常也含有钠、钙、钾或钡."
+				""
+				"&e等级0产出:&r 铝"
+				"&e等级1产出:&r 钠"
+				"&e等级2产出:&r 钾"
+				""
+				""
+				"&7[A group of rock-forming aluminum tectosilicate minerals. Typically also contain sodium, calcium, potassium, or barium.]&f"
+				""
+				"&7[Tier 0 Yield: Aluminum]&f"
+				"&7[Tier 1 Yield: Sodium]&f"
+				"&7[Tier 2 Yield: Potassium]&f"
+			]
+			id: "10CE9AA34871CB46"
+			rewards: [
+				{
+					id: "1FDD8FB24C4A0408"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "798CC5D03EACB30D"
+					item: "nyagibits_bytes:raw_feldspar"
+					type: "item"
+				}
+			]
+			x: -2.0884353741496042d
+			y: 0.8299319727891401d
+		}
+		{
+			dependencies: ["759B1A3F42003E45"]
+			description: [
+				"令人惊讶的是,很多晶体主要由铝和氧组成,而且似乎有一组这样的晶体合并成了一块巨大的晶体."
+				""
+				"&b注意:对于等级1及以上的加工,\"随机回收\"指其余宝石,仅列出红宝石"
+				""
+				"&e等级0产出:&r"
+				"               祖母绿 &cx1/7&r,"
+				"               海蓝宝石 &cx1/7&r,"
+				"               摩根石 &cx1/7&r,"
+				"               金绿柱石 &cx1/7&r,"
+				"               透绿柱石 &cx1/7&r,"
+				"               红绿柱石 &cx1/7&r,"
+				"               草莓绿柱石 &cx1/7&r"
+				"               &ao&r"
+				"               祖母绿粉 &cx1/4&r,"
+				"               海蓝宝石粉 &cx1/4&r,"
+				"               摩根石粉 &cx1/4&r,"
+				"               金绿柱石粉 &cx1/4&r,"
+				"               透绿柱石粉 &cx1/4&r,"
+				"               红绿柱石粉 &cx1/4&r,"
+				"               草莓绿柱石粉 &cx1/4&r"
+				"&e等级1产出:&r"
+				"               &b注意:产出显示为x22,因为百分比降低到约为1/7"
+				"               祖母绿 &b~x3.08,"
+				"               海蓝宝石 &b~x3.08,"
+				"               摩根石 &b~x3.08,"
+				"               金绿柱石 &b~x3.08,"
+				"               透绿柱石 &b~x3.08,"
+				"               红绿柱石 &b~x3.08,"
+				"               草莓绿柱石 &b~x3.08"
+				"               &ao&r"
+				"               &a铝粉&f &bx4"
+				"&e等级2产出:&r"
+				"               &b注意:产出显示为x22,因为百分比降低到约为1/7,&e现在输出为块"
+				"               祖母绿 &b~x1.02,"
+				"               海蓝宝石 &b~x1.02,"
+				"               摩根石 &b~x1.02,"
+				"               金绿柱石 &b~x1.02,"
+				"               透绿柱石 &b~x1.02,"
+				"               红绿柱石 &b~x1.02,"
+				"               草莓绿柱石 &b~x1.02,"
+				"               &ao&r"
+				"               &a铝粉&f &bx4"
+				""
+				""
+				"&7[A surprising amount of crystals are primarily aluminum and oxygen, and it seems that a grouping of them combined into one monstrous crystal]&f"
+				""
+				"&7[Note: For Tier 1 processing and beyond the \"random salvage\" is the rest of the gemstones, only ruby gets listed]&f"
+				""
+				"&7[Tier 0 Yield:]&f"
+				"&7[               Emerald x1/7,]&f"
+				"&7[               Aquamarine x1/7,]&f"
+				"&7[               Morganite x1/7,]&f"
+				"&7[               Heliodor x1/7,]&f"
+				"&7[               Goshenite x1/7,]&f"
+				"&7[               Bixbite x1/7,]&f"
+				"&7[               Pezzottaite x1/7]&f"
+				"&7[               or]&f"
+				"&7[               Emerald Dust x1/4,]&f"
+				"&7[               Aquamarine Dust x1/4,]&f"
+				"&7[               Morganite Dust x1/4,]&f"
+				"&7[               Heliodor Dust x1/4,]&f"
+				"&7[               Goshenite Dust x1/4,]&f"
+				"&7[               Bixbite Dust x1/4,]&f"
+				"&7[               Pezzottaite Dust x1/4]&f"
+				"&7[Tier 1 Yield:]&f"
+				"&7[               Note: The yields show up as x22 to account for the % being lower to be about x1/7]&f"
+				"&7[               Emerald ~x3.08,]&f"
+				"&7[               Aquamarine ~x3.08,]&f"
+				"&7[               Morganite ~x3.08,]&f"
+				"&7[               Heliodor ~x3.08,]&f"
+				"&7[               Goshenite ~x3.08,]&f"
+				"&7[               Bixbite ~x3.08,]&f"
+				"&7[               Pezzottaite ~x3.08]&f"
+				"&7[               or]&f"
+				"&7[               Aluminum Dust x4]&f"
+				"&7[Tier 2 Yield:]&f"
+				"&7[               Note: The yields show up as x22 to account for the % being lower to be about x1/7, Now outputs as blocks]&f"
+				"&7[               Emerald ~x1.02,]&f"
+				"&7[               Aquamarine ~x1.02,]&f"
+				"&7[               Morganite ~x1.02,]&f"
+				"&7[               Heliodor ~x1.02,]&f"
+				"&7[               Goshenite ~x1.02,]&f"
+				"&7[               Bixbite ~x1.02,]&f"
+				"&7[               Pezzottaite ~x1.02,]&f"
+				"&7[               or]&f"
+				"&7[               Aluminum Dust x4]&f"
+			]
+			id: "51892F6F65402E61"
+			rewards: [
+				{
+					id: "62BCE34C97DDB1F3"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6DC7E6B203C4FA74"
+					item: "nyagibits_bytes:raw_clustered_beryl"
+					type: "item"
+				}
+			]
+			x: -0.9863945578230755d
+			y: 1.5238095238095468d
+		}
+		{
+			dependencies: ["759B1A3F42003E45"]
+			description: [
+				"一种相当方便的铝矿石.冰晶石的熔融形式能相当容易地溶解其他氧化铝,从而提高提取效率."
+				""
+				"&e等级0产出:&r 铝"
+				"&e等级1产出:&r 萤石"
+				"&e等级2产出:&r 钠"
+				""
+				""
+				"&7[A rather handy form of aluminum ore. The molten form of cryolite is able to dissolve other aluminum oxides fairly readily making extraction more efficient.]&f"
+				""
+				"&7[Tier 0 Yield: Aluminum]&f"
+				"&7[Tier 1 Yield: Fluorite]&f"
+				"&7[Tier 2 Yield: Sodium]&f"
+			]
+			id: "651F9F142E28AD88"
+			rewards: [
+				{
+					id: "787164E46314587B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5C1B42C2188F8BD3"
+					item: "nyagibits_bytes:raw_cryolite"
+					type: "item"
+				}
+			]
+			x: -0.6190476190475636d
+			y: 0.8299319727891401d
+		}
+		{
+			dependencies: ["759B1A3F42003E45"]
+			description: [
+				"一种镁铝宝石.名称来自拉丁词&ospinella&r,基本意思是\"脊柱\"."
+				""
+				"&e等级0产出:&r 铝"
+				"&e等级1产出:&r 镁"
+				"&e等级2产出:&r 石英"
+				""
+				""
+				"&7[A magnesium aluminum gemstone. Name crom the Latin word spinella basically meaning \"spine\"]&f"
+				""
+				"&7[Tier 0 Yield: Aluminum]&f"
+				"&7[Tier 1 Yield: Magnesium]&f"
+				"&7[Tier 2 Yield: Quartz]&f"
+			]
+			id: "0C91D3E9BA31DE22"
+			rewards: [
+				{
+					id: "50C0D1460F8AE654"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6DE369E346574FAC"
+					item: "nyagibits_bytes:raw_spinel"
+					type: "item"
+				}
+			]
+			x: -1.3537414965985874d
+			y: 0.8299319727891401d
+		}
+		{
+			dependencies: ["759B1A3F42003E45"]
+			description: [
+				"一种含水磷酸铜铝矿物,与颜色相反,味道不像果味酸奶."
+				""
+				"&e等级0产出:&r 铝"
+				"&e等级1产出:&r 磷酸盐"
+				"&e等级2产出:&r 铜"
+				""
+				""
+				"&7[A hydrous phosphate copper-aluminum mineral, and contrary to the color, does not taste like a gogurt]&f"
+				""
+				"&7[Tier 0 Yield: Aluminum]&f"
+				"&7[Tier 1 Yield: Phosphate]&f"
+				"&7[Tier 2 Yield: Copper]&f"
+			]
+			id: "4B27BAC7F959BE2C"
+			rewards: [
+				{
+					id: "305BA2EE646C8E7F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "365C13DB8FF2BBF5"
+					item: "nyagibits_bytes:raw_turquoise"
+					type: "item"
+				}
+			]
+			x: -1.7210884353740994d
+			y: 1.5238095238095468d
+		}
+		{
+			dependencies: ["759B1A3F42003E45"]
+			description: [
+				"一块粉碎的岩石,非常适合用作磨料.石榴石有很多种类,包括镁铝榴石、铁铝榴石、锰铝榴石、钙铝榴石、钙铬榴石和钙铁榴石.不幸的是,这种浆液磨得很细,需要大量的化学处理才能恢复宝石."
+				""
+				"&e等级0产出:&r 硅"
+				"&e等级1产出:&r 铝"
+				"&e等级2产出:&r 石英"
+				""
+				""
+				"&7[A lump of pulverized rock ideal for abrasive. There are many flavors of garnet including pyrope, almandine, spessartine, grossular, uvarovite, and andradite. Unfortunetly this slurry is ground very fine which would require significant chemical work to restore the gemstones.]&f"
+				""
+				"&7[Tier 0 Yield: Silicon]&f"
+				"&7[Tier 1 Yield: Aluminum]&f"
+				"&7[Tier 2 Yield: Quartz]&f"
+			]
+			id: "04DC460DCA55F630"
+			rewards: [
+				{
+					id: "5B2E3EDD26794E6F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6AA07C149CDA93C9"
+					item: "nyagibits_bytes:raw_garnet_slush"
+					type: "item"
+				}
+			]
+			x: -2.4353741496598147d
+			y: 1.5034013605442453d
+		}
+		{
+			dependencies: ["759B1A3F42003E45"]
+			description: [
+				"一种非常罕见的铝形态,不过&c它在这里似乎相当丰富,不知为何."
+				""
+				"&e等级0产出:&r 铝"
+				"&e等级1产出:&r 铝"
+				"&e等级2产出:&r 铝"
+				""
+				""
+				"&7[A very rare form of aluminum typically, tho it seems to be rather abundant here for whatever reason]&f"
+				""
+				"&7[Tier 0 Yield: Aluminum]&f"
+				"&7[Tier 1 Yield: Aluminum]&f"
+				"&7[Tier 2 Yield: Aluminum]&f"
+			]
+			id: "7C5510AA99CE7626"
+			rewards: [
+				{
+					id: "3897D4376F9ECED9"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2BCC1D589CFAFA74"
+					item: "nyagibits_bytes:raw_native_aluminum"
+					type: "item"
+				}
+			]
+			x: -0.2517006802720516d
+			y: 1.5238095238095468d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"通常在铅晶洞上层找到的通用纯度较高的铅."
+				"&e方解石柱和漂白石渗出稀释酸,铅渗入多孔石."
+				""
+				"&d更深层需要更好的工具来破碎开采."
+				""
+				""
+				"&7[Generic mostly pure lead found on the upper layer of lead geodes. Pillars of calcite and bleached stones leaking diluted acids, lead leaching into pourous stone ]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "thermal:lead_ingot"
+			id: "71620A0BAD820CD9"
+			rewards: [
+				{
+					id: "57F91A31C0D0AD09"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0F2021918C57D742"
+					item: "thermal:raw_lead"
+					type: "item"
+				}
+			]
+			title: "&a粗铅&f&7[Raw Lead]&f"
+			x: -3.924149659863879d
+			y: 0.0945578231292643d
+		}
+		{
+			dependencies: ["71620A0BAD820CD9"]
+			description: [
+				"一种硫化铅(II)的天然矿物.常伴生银,是银的重要来源."
+				""
+				"&e层级0产出:&r铅"
+				"&e层级1产出:&r硫"
+				"&e层级2产出:&r银"
+				""
+				""
+				"&7[A natural mineral of lead(II) sulfide. Tends to be accompanied by silver and acts as an important source of it]&f"
+				""
+				"&7[Tier 0 Yield: Lead]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 2 Yield: Silver]&f"
+			]
+			id: "0988FA4A92F61A1E"
+			rewards: [
+				{
+					id: "07C8515EFF9691C8"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "682B4DC78FCBAF9F"
+					item: "nyagibits_bytes:raw_galena"
+					type: "item"
+				}
+			]
+			x: -6.504761904761843d
+			y: 0.7809523809523995d
+		}
+		{
+			dependencies: ["71620A0BAD820CD9"]
+			description: [
+				"一种更纯的硫化铅(II).通常作为方铅矿存在,但这种形式更纯,副产品污染更少."
+				""
+				"&e层级0产出:&r铅"
+				"&e层级1产出:&r硫"
+				"&e层级0产出:&r铅"
+				""
+				""
+				"&7[A purer form of lead(II) sulfide. Typically found as galena ore, however, this form is far more pure and less contaminated by side products]&f"
+				""
+				"&7[Tier 0 Yield: Lead]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 0 Yield: Lead]&f"
+			]
+			id: "57E2B3C0611A7A1E"
+			rewards: [
+				{
+					id: "0DB48B2DED309A1B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4CA57E1CDF391333"
+					item: "nyagibits_bytes:raw_lead_sulphide"
+					type: "item"
+				}
+			]
+			x: -6.137414965986331d
+			y: 0.10748299319730137d
+		}
+		{
+			dependencies: ["71620A0BAD820CD9"]
+			description: [
+				"一种氯磷酸铅矿石.通常以晶体簇形式生长在玄武岩上."
+				""
+				"&e层级0产出:&r铅"
+				"&e层级1产出:&r磷"
+				"&e层级2产出:&r氯 &cx0.0625&r"
+				""
+				""
+				"&7[A lead chlorophosphate ore. Typically forms in clumps of crystals on basaltic rocks]&f"
+				""
+				"&7[Tier 0 Yield: Lead]&f"
+				"&7[Tier 1 Yield: Phosphorus]&f"
+				"&7[Tier 2 Yield: Chlorine x0.0625]&f"
+			]
+			id: "1A89632520E80C42"
+			rewards: [
+				{
+					id: "4C771CC71175C50A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0635F07C559DB7A0"
+					item: "nyagibits_bytes:raw_pyromorphite"
+					type: "item"
+				}
+			]
+			x: -7.2394557823128665d
+			y: 0.7809523809523995d
+		}
+		{
+			dependencies: ["71620A0BAD820CD9"]
+			description: [
+				"俗称碳酸铅或白铅矿.形成精致的长晶体结构."
+				""
+				"&e层级0产出:&r铅"
+				"&e层级1产出:&r铅"
+				"&e层级2产出:&r碳"
+				""
+				""
+				"&7[Known as lead carbonate or white lead ore. Forms elaborate long crystal structures ]&f"
+				""
+				"&7[Tier 0 Yield: Lead]&f"
+				"&7[Tier 1 Yield: Lead]&f"
+				"&7[Tier 2 Yield: Carbon]&f"
+			]
+			id: "3519AB62CD23F6C0"
+			rewards: [
+				{
+					id: "67DE42E5CBCEAF3F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2637191ED7A5A66F"
+					item: "nyagibits_bytes:raw_cerussite"
+					type: "item"
+				}
+			]
+			x: -6.8721088435373545d
+			y: 0.10748299319730137d
+		}
+		{
+			dependencies: ["71620A0BAD820CD9"]
+			description: [
+				"另一种硫酸铅矿物.形成半透明白色晶体.有时可在褐铁矿基质中找到."
+				""
+				"&e层级0产出:&r铅"
+				"&e层级1产出:&r硫"
+				"&e层级2产出:&r铁"
+				""
+				""
+				"&7[Yet another lead sulfate mineral. Forms as a semi-transparent white crystal. Can sometimes be found in a matrix of limonite]&f"
+				""
+				"&7[Tier 0 Yield: Lead]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 2 Yield: Iron]&f"
+			]
+			id: "3EC6BEF77074CBB2"
+			rewards: [
+				{
+					id: "2B1850B783E0D15C"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "557D25DF6EBC4D13"
+					item: "nyagibits_bytes:raw_anglesite"
+					type: "item"
+				}
+			]
+			x: -5.402721088435314d
+			y: 0.10748299319730137d
+		}
+		{
+			dependencies: ["71620A0BAD820CD9"]
+			description: [
+				"另一种硫酸铅矿物.形成半透明白色晶体.有时可在褐铁矿基质中找到."
+				""
+				"&e层级0产出:&r铅"
+				"&e层级1产出:&r钼"
+				"&e层级2产出:&r铁"
+				""
+				""
+				"&7[Yet another lead sulfate mineral. Forms as a semi-transparent white crystal. Can sometimes be found in a matrix of limonite]&f"
+				""
+				"&7[Tier 0 Yield: Lead]&f"
+				"&7[Tier 1 Yield: Molybdenum]&f"
+				"&7[Tier 2 Yield: Iron]&f"
+			]
+			id: "37E23FB2A666A37D"
+			rewards: [
+				{
+					id: "6D635AAF571F3F89"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "60B44A38A67D6084"
+					item: "nyagibits_bytes:raw_wulfenite"
+					type: "item"
+				}
+			]
+			x: -5.770068027210826d
+			y: 0.7809523809523995d
+		}
+		{
+			dependencies: ["71620A0BAD820CD9"]
+			description: [
+				"属于磷灰石族磷酸盐.含大量钒的铅晶体.较大晶体形态类似于美味的焦糖牛奶酱糖果.不过别吃."
+				""
+				"&e层级0产出:&r铅"
+				"&e层级1产出:&r钒"
+				"&e层级2产出:&r磷"
+				""
+				""
+				"&7[Belongs to the apitate group of phosphates. A lead crystal containing large amounts of vanadium. The larger crystal forms of it resemble a delishious dulce de leche candy. Don't eat it tho]&f"
+				""
+				"&7[Tier 0 Yield: Lead]&f"
+				"&7[Tier 1 Yield: Vanadium]&f"
+				"&7[Tier 2 Yield: Phosphorus]&f"
+			]
+			id: "3B234E446A891F03"
+			rewards: [
+				{
+					id: "68764982F5E58D13"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5A1475AE81A26052"
+					item: "nyagibits_bytes:raw_vanadinite"
+					type: "item"
+				}
+			]
+			x: -4.66802721088429d
+			y: 0.10748299319730137d
+		}
+		{
+			dependencies: ["71620A0BAD820CD9"]
+			description: [
+				"一种砷酸氯化铅矿物.由方铅矿和毒砂氧化形成.看起来像柠檬软糖."
+				""
+				"&e层级0产出:&r铅"
+				"&e层级1产出:&r砷"
+				"&e层级2产出:&r氯 &cx0.0625&r"
+				""
+				""
+				"&7[A lead arsenate chloride mineral. Formed by the oxidation of galena and arsenopyrite. Looks like a lemon gummy]&f"
+				""
+				"&7[Tier 0 Yield: Lead]&f"
+				"&7[Tier 1 Yield: Arsenic]&f"
+				"&7[Tier 2 Yield: Chlorine x0.0625]&f"
+			]
+			id: "62717F1766DB2BD9"
+			rewards: [
+				{
+					id: "664E6D44256EBD9A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "13C3816280182A03"
+					item: "nyagibits_bytes:raw_mimetite"
+					type: "item"
+				}
+			]
+			x: -5.035374149659802d
+			y: 0.7809523809523995d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"通常在镍晶洞上层找到的通用纯度较高的镍."
+				""
+				"&d更深层需要更好的工具来破碎开采."
+				""
+				""
+				"&7[Generic mostly pure nickel found on the upper layer of nickel geodes.]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "immersiveengineering:ingot_nickel"
+			id: "45518D2CD823F143"
+			rewards: [
+				{
+					id: "27D01AF23B73757B"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5FBAFDE0FE0500E2"
+					item: "thermal:raw_nickel"
+					type: "item"
+				}
+			]
+			title: "&a粗镍&f&7[Raw Nickel]&f"
+			x: -2.418367346938723d
+			y: 2.7278911564626256d
+		}
+		{
+			dependencies: ["45518D2CD823F143"]
+			description: [
+				"一种铁镍硫化物矿物。常以1:1的铁镍比例存在。"
+				""
+				"&e层级0产出:&r镍"
+				"&e层级1产出:&r铁 &bx3&r"
+				"&e层级2产出:&r硫"
+				""
+				""
+				"&7[A iron-nickel sulfide mineral. Often found in a 1:1 ratio of iron to nickel]&f"
+				""
+				"&7[Tier 0 Yield: Nickel]&f"
+				"&7[Tier 1 Yield: Iron x3]&f"
+				"&7[Tier 2 Yield: Sulfur]&f"
+			]
+			id: "19FBF5E1DE6766C6"
+			rewards: [
+				{
+					id: "484139E1E845E732"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "42C92928022CEBE3"
+					item: "nyagibits_bytes:raw_pentlandite"
+					type: "item"
+				}
+			]
+			x: -3.8945578231291975d
+			y: 2.720748299319766d
+		}
+		{
+			dependencies: ["45518D2CD823F143"]
+			description: [
+				"一种绿色镍矿石,发现于蛇纹石化超基性岩的矿囊中."
+				""
+				"&e层级0产出:&r镍"
+				"&e层级1产出:&r花岗岩"
+				"&e层级2产出:&r镁"
+				""
+				""
+				"&7[A green nickel ore found in pockets of serpentinized ultramafic rock.]&f"
+				""
+				"&7[Tier 0 Yield: Nickel]&f"
+				"&7[Tier 1 Yield: Granite]&f"
+				"&7[Tier 2 Yield: Magnesium]&f"
+			]
+			id: "26C6142F9D71AFDD"
+			rewards: [
+				{
+					id: "37826E3DC2FD88A6"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "00E3B56DB263D4A7"
+					item: "nyagibits_bytes:raw_garnierite"
+					type: "item"
+				}
+			]
+			x: -3.523129251700624d
+			y: 3.377891156462624d
+		}
+		{
+			dependencies: ["45518D2CD823F143"]
+			description: [
+				"化学风化岩石,通常富含镍和其他金属."
+				""
+				"&e层级0产出:&r镍"
+				"&e层级1产出:&r沼铁 &cx0.1&r"
+				"&e层级2产出:&r卵石 &bx2&r"
+				""
+				""
+				"&7[Chemically weathered rock often rick in nickel and other metals]&f"
+				""
+				"&7[Tier 0 Yield: Nickel]&f"
+				"&7[Tier 1 Yield: Bog Iron x0.1]&f"
+				"&7[Tier 2 Yield: Pebble x2]&f"
+			]
+			id: "0E742531BFE5F86B"
+			rewards: [
+				{
+					id: "6DF72254335ADA5B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5C916B1BBD51F0FC"
+					item: "nyagibits_bytes:raw_saprolite"
+					type: "item"
+				}
+			]
+			x: -5.380272108843485d
+			y: 2.720748299319766d
+		}
+		{
+			dependencies: ["45518D2CD823F143"]
+			description: [
+				"类似于硅镁镍矿,由岩浆硬化形成.这种形式含硫量高得多,闻起来像臭鸡蛋."
+				""
+				"&e层级0产出:&r硫"
+				"&e层级1产出:&r镍"
+				"&e层级2产出:&r镉"
+				""
+				""
+				"&7[Similar to Garnierite, this is formed by lava hardening. This form of it is much more rich in sulfur and smells like rotten eggs]&f"
+				""
+				"&7[Tier 0 Yield: Sulfur]&f"
+				"&7[Tier 1 Yield: Nickel]&f"
+				"&7[Tier 2 Yield: Cadmium]&f"
+			]
+			id: "47501429D9BCBE54"
+			rewards: [
+				{
+					id: "34DB5CA5646F7E20"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "269E3D1BB8E9A5C7"
+					item: "nyagibits_bytes:raw_hardened_sulfide_flow"
+					type: "item"
+				}
+			]
+			x: -4.265986394557771d
+			y: 3.377891156462624d
+		}
+		{
+			dependencies: ["45518D2CD823F143"]
+			description: [
+				"一种镍硫化物矿物.在黄铁矿相关的岩石中形成几乎像毛皮一样的细晶."
+				""
+				"&e层级0产出:&r镍"
+				"&e层级1产出:&r黄铁矿 &cx0.1&r"
+				""
+				""
+				"&7[A nickel sulfide mineral. Forms as thin almost furr-like crystals within rocks associated with pyrite]&f"
+				""
+				"&7[Tier 0 Yield: Nickel]&f"
+				"&7[Tier 1 Yield: Pyrite x0.1]&f"
+			]
+			id: "4C6368A79C6F2723"
+			rewards: [
+				{
+					id: "10345746D05F902E"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0CDCE43FB16B2DFC"
+					item: "nyagibits_bytes:raw_millerite"
+					type: "item"
+				}
+			]
+			x: -3.15170068027205d
+			y: 2.720748299319766d
+		}
+		{
+			dependencies: ["45518D2CD823F143"]
+			description: [
+				"一种镍砷化物.含少量钴,有时含锑."
+				""
+				"&e层级0产出:&r镍"
+				"&e层级1产出:&r砷"
+				"&e层级2产出:&r钴"
+				""
+				""
+				"&7[A nickel arsenide. Has small quantities of cobalt, and sometimes antimony]&f"
+				""
+				"&7[Tier 0 Yield: Nickel]&f"
+				"&7[Tier 1 Yield: Arsenic]&f"
+				"&7[Tier 2 Yield: Cobalt]&f"
+			]
+			id: "10022CAD6696F87B"
+			rewards: [
+				{
+					id: "163E2E91FE55794E"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5564E3573191CFA0"
+					item: "nyagibits_bytes:raw_nickeline"
+					type: "item"
+				}
+			]
+			x: -4.637414965986338d
+			y: 2.720748299319766d
+		}
+		{
+			dependencies: ["45518D2CD823F143"]
+			description: [
+				"主要作为合金在铁陨石中发现."
+				""
+				"&e层级0产出:&r镍"
+				"&e层级1产出:&r&a陨铁&f &cx0.1&r"
+				"&e层级2产出:&r钛 &cx0.0625&r"
+				""
+				""
+				"&7[Mostly found in iron meteorites as an alloy]&f"
+				""
+				"&7[Tier 0 Yield: Nickel]&f"
+				"&7[Tier 1 Yield: Meteoric Iron x0.1]&f"
+				"&7[Tier 2 Yield: Titanium x0.0625]&f"
+			]
+			id: "129142E8B04F6DFB"
+			rewards: [
+				{
+					id: "4A5F20DD001576AC"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2446F1BDD7C4C277"
+					item: "nyagibits_bytes:raw_meteoric_taenite"
+					type: "item"
+				}
+			]
+			x: -5.751700680272052d
+			y: 3.406462585034049d
+		}
+		{
+			dependencies: ["45518D2CD823F143"]
+			description: [
+				"另一种在铁陨石中发现的铁镍合金,镍浓度比正常低得多.但可能含有比正常更多的钴和碳."
+				""
+				"&e层级0产出:&r镍"
+				"&e层级1产出:&r&a陨铁&f &cx0.1&r,"
+				"                钴 &cx0.5&r"
+				"&e层级2产出:&r钛 &cx0.0625&r"
+				""
+				""
+				"&7[Yet another iron-nickel alloy found in iron meteorites with a much lower concentration of nickel than normal. However can contain more cobalt and carbon than normal.]&f"
+				""
+				"&7[Tier 0 Yield: Nickel]&f"
+				"&7[Tier 1 Yield: Meteoric Iron x0.1,]&f"
+				"&7[                Cobalt x0.5]&f"
+				"&7[Tier 2 Yield: Titanium x0.0625]&f"
+			]
+			id: "14343A7BEDE75B35"
+			rewards: [
+				{
+					id: "0FC979792046BF4A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4463966533446729"
+					item: "nyagibits_bytes:raw_meteoric_kamacite"
+					type: "item"
+				}
+			]
+			x: -5.008843537414911d
+			y: 3.406462585034049d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"通常在铀钍晶洞上层找到的通用纯度较高的铀."
+				""
+				"&d更深层需要更好的工具来破碎开采."
+				""
+				""
+				"&7[Generic mostly pure uranium found on the upper layer of uranothorium geodes.]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "mekanism:ingot_uranium"
+			id: "2C6845E1DFB220C9"
+			rewards: [
+				{
+					id: "571F55EFA9573BB2"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2F5F7AFEEB81FA37"
+					item: "nuclearcraft:uranium_chunk"
+					type: "item"
+				}
+			]
+			title: "&a粗铀&f和钍&7[Raw Uranium and Thorium]&f"
+			x: -2.055272108843482d
+			y: 3.424319727891188d
+		}
+		{
+			dependencies: ["2C6845E1DFB220C9"]
+			description: [
+				"也称为沥青铀矿,是一种富铀矿物.也可能含钍和其他稀土元素."
+				""
+				"&e层级0产出:&r铀"
+				"&e层级1产出:&r镉"
+				"&e层级2产出:&r铅"
+				""
+				""
+				"&7[Also called uraninite is a uranium-rich mineral. May also contain thorium and other rare-earth elements]&f"
+				""
+				"&7[Tier 0 Yield: Uranium]&f"
+				"&7[Tier 1 Yield: Cadmium]&f"
+				"&7[Tier 2 Yield: Lead]&f"
+			]
+			id: "0FCCCDEFD417FA00"
+			rewards: [
+				{
+					id: "133EE9F7B359CA62"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6DF6C473536C56CD"
+					item: "nyagibits_bytes:raw_pitchblende"
+					type: "item"
+				}
+			]
+			x: -1.294557823129196d
+			y: 3.435034013605481d
+		}
+		{
+			dependencies: ["2C6845E1DFB220C9"]
+			description: [
+				"一种钾铀钒酸盐矿物.可能含微量钙、钡、镁、铁和钠."
+				""
+				"&e层级0产出:&r钾"
+				"&e层级1产出:&r镉"
+				"&e层级2产出:&r铀"
+				""
+				""
+				"&7[A potassium uranium vanadate mineral. Can contain traces of calcium, barium, magnesium, iron, and sodium]&f"
+				""
+				"&7[Tier 0 Yield: Potassium]&f"
+				"&7[Tier 1 Yield: Cadmium]&f"
+				"&7[Tier 2 Yield: Uranium]&f"
+			]
+			id: "61CD2FE2B2CDF2BB"
+			rewards: [
+				{
+					id: "016DA9BE0750BD17"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "425CA25710833448"
+					item: "nyagibits_bytes:raw_carnotite"
+					type: "item"
+				}
+			]
+			x: -0.1802721088434751d
+			y: 4.1207482993197715d
+		}
+		{
+			dependencies: ["2C6845E1DFB220C9"]
+			description: [
+				"一种非常罕见的铀矿物,因高铀浓度呈深黄色."
+				""
+				"&e层级0产出:&r铀 &bx2&r"
+				"&e层级1产出:&r钙"
+				"&e层级2产出:&r钒"
+				""
+				""
+				"&7[A very rare uranium mineral with a deep yellow color due to the high uranium concentration]&f"
+				""
+				"&7[Tier 0 Yield: Uranium x2]&f"
+				"&7[Tier 1 Yield: Calcium]&f"
+				"&7[Tier 2 Yield: Vanadium]&f"
+			]
+			id: "606C8BBB910CFD67"
+			rewards: [
+				{
+					id: "523BD0929C9B23CC"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5A873B654F748318"
+					item: "nyagibits_bytes:raw_tyuyamunite"
+					type: "item"
+				}
+			]
+			x: 1.3054421768708195d
+			y: 4.092176870748347d
+		}
+		{
+			dependencies: ["2C6845E1DFB220C9"]
+			description: [
+				"也称为铜铀云母,是在花岗岩中发现的鲜绿色铜铀酰磷酸盐晶体."
+				""
+				"&e层级0产出:&r铜"
+				"&e层级1产出:&r铀"
+				"&e层级2产出:&r磷"
+				""
+				""
+				"&7[Also known as chalcolite, this is a vibrantly green copper uranyl phosphate crystal found in granites]&f"
+				""
+				"&7[Tier 0 Yield: Copper]&f"
+				"&7[Tier 1 Yield: Uranium]&f"
+				"&7[Tier 2 Yield: Phosphorus]&f"
+			]
+			id: "7E7EB9B33D30B0B1"
+			rewards: [
+				{
+					id: "0A9A4B3F32DB329A"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "478A6420F9BB7254"
+					item: "nyagibits_bytes:raw_torbernite"
+					type: "item"
+				}
+			]
+			x: -0.9231292517006153d
+			y: 4.1207482993197715d
+		}
+		{
+			dependencies: ["2C6845E1DFB220C9"]
+			description: [
+				"一种水合钙铀酰磷酸盐晶体,因荧光磷酸盐矿物呈黄绿色."
+				""
+				"&e层级0产出:&r磷"
+				"&e层级1产出:&r铀"
+				"&e层级2产出:&r钙"
+				""
+				""
+				"&7[A hydrated calcium uranyl phosphate crystal with a yellow-green apperance due to the fluorescent phosphate mineral]&f"
+				""
+				"&7[Tier 0 Yield: Phosphorus]&f"
+				"&7[Tier 1 Yield: Uranium]&f"
+				"&7[Tier 2 Yield: Calcium]&f"
+			]
+			id: "411F86107B1D8ECB"
+			rewards: [
+				{
+					id: "005756395D7D1A49"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4F05E9B63563679A"
+					item: "nyagibits_bytes:raw_autunite"
+					type: "item"
+				}
+			]
+			x: 0.9340136054422459d
+			y: 3.435034013605481d
+		}
+		{
+			dependencies: ["2C6845E1DFB220C9"]
+			description: [
+				"一种罕见的钍岛硅酸盐.常与锆石、独居石、硅铍钇矿、褐钇铌矿、沥青铀矿、硅钍钇矿和烧绿石伴生."
+				""
+				"&e层级0产出:&r钍"
+				"&e层级1产出:&r硅"
+				"&e层级2产出:&r独居石"
+				""
+				""
+				"&7[A rare neosilicate of thorium. Commonly associated with zircon, monazite, gadolinite, fergusonite, uraninite, yttrialite, and pyrochlore]&f"
+				""
+				"&7[Tier 0 Yield: Thorium]&f"
+				"&7[Tier 1 Yield: Silicon]&f"
+				"&7[Tier 2 Yield: Monazite]&f"
+			]
+			id: "5FCA5D2D5399D756"
+			rewards: [
+				{
+					id: "166ED8260DC77BCD"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1670085C7AB03411"
+					item: "nyagibits_bytes:raw_thorite"
+					type: "item"
+				}
+			]
+			x: 0.5625850340136793d
+			y: 4.1207482993197715d
+		}
+		{
+			dependencies: ["2C6845E1DFB220C9"]
+			description: [
+				"一种非常罕见的含铀钍石矿石."
+				""
+				"&e层级0产出:&r钍"
+				"&e层级1产出:&r铀"
+				"&e层级2产出:&r&a二氧化硅&f"
+				""
+				""
+				"&7[A ver rare uranium bearing form of thorite ore]&f"
+				""
+				"&7[Tier 0 Yield: Thorium]&f"
+				"&7[Tier 1 Yield: Uranium]&f"
+				"&7[Tier 2 Yield: Silicon Dioxide]&f"
+			]
+			id: "37D713996B5D1E51"
+			rewards: [
+				{
+					id: "5D6FA54C09E5B3AE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3FE5AAB9F14B315B"
+					item: "nyagibits_bytes:raw_uranothorite"
+					type: "item"
+				}
+			]
+			x: 0.19115646258509855d
+			y: 3.435034013605481d
+		}
+		{
+			dependencies: ["2C6845E1DFB220C9"]
+			description: [
+				"一种罕见的氧化钍,可含微量铀、镧、铈、镨和钕."
+				""
+				"&e层级0产出:&r钍"
+				"&e层级1产出:&r钍"
+				"&e层级2产出:&r铀"
+				""
+				""
+				"&7[A rare thorium oxide that can include traces of uranium, lanthanum, cerium, praseodynium and neodymium]&f"
+				""
+				"&7[Tier 0 Yield: Thorium]&f"
+				"&7[Tier 1 Yield: Thorium]&f"
+				"&7[Tier 2 Yield: Uranium]&f"
+			]
+			id: "3A1ABA0089CF0F70"
+			rewards: [
+				{
+					id: "24A4666E48E46239"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5D03CFDD6FB04B25"
+					item: "nyagibits_bytes:raw_thorianite"
+					type: "item"
+				}
+			]
+			x: -0.5517006802720417d
+			y: 3.435034013605481d
+		}
+		{
+			dependencies: ["0F2BCC8D3D977D1E"]
+			description: [
+				"通常在锡晶洞上层找到的通用纯度较高的锡."
+				""
+				"&d更深层需要更好的工具来破碎开采."
+				""
+				""
+				"&7[Generic mostly pure tin found on the upper layer of tin geodes.]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "thermal:tin_ingot"
+			id: "1CDB5D26D5C8253C"
+			rewards: [
+				{
+					id: "621B79613ECA9D40"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0C2A2483F906BCEB"
+					item: "thermal:raw_tin"
+					type: "item"
+				}
+			]
+			title: "&a粗锡&f&7[Raw Tin]&f"
+			x: -0.9136054421768023d
+			y: 5.396938775510243d
+		}
+		{
+			dependencies: ["1CDB5D26D5C8253C"]
+			description: [
+				"一种氧化锡矿物,形成不透明薄晶,有时呈半透明."
+				""
+				"&e层级0产出:&r锡"
+				"&e层级1产出:&r锡"
+				"&e层级2产出:&r石英"
+				""
+				""
+				"&7[A tin oxide mineral that forms as opaque thin crystals that can sometimes appear translucent. ]&f"
+				""
+				"&7[Tier 0 Yield: Tin]&f"
+				"&7[Tier 1 Yield: Tin]&f"
+				"&7[Tier 2 Yield: Quartz]&f"
+			]
+			id: "23247D4451ABE279"
+			rewards: [
+				{
+					id: "0F6101C8AF35F520"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6F50D3111F77237B"
+					item: "nyagibits_bytes:raw_cassiterite"
+					type: "item"
+				}
+			]
+			x: -3.110884353741433d
+			y: 5.40374149659867d
+		}
+		{
+			dependencies: ["1CDB5D26D5C8253C"]
+			description: [
+				"一种铜、铁、锡的硫化物.含微量锗,有时与黑钨矿共生."
+				""
+				"&e层级0产出:&r锡"
+				"&e层级1产出:&r铜"
+				"&e层级2产出:&r铁"
+				""
+				""
+				"&7[A sulfide of copper, iron and tin. Contains traces of germanium and sometimes found along side wolframite]&f"
+				""
+				"&7[Tier 0 Yield: Tin]&f"
+				"&7[Tier 1 Yield: Copper]&f"
+				"&7[Tier 2 Yield: Iron]&f"
+			]
+			id: "641F6752FAA2C0F5"
+			rewards: [
+				{
+					id: "42CD0BE34083A43D"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "785A1119F63518F1"
+					item: "nyagibits_bytes:raw_stannite"
+					type: "item"
+				}
+			]
+			x: -1.6414965986393923d
+			y: 5.383333333333361d
+		}
+		{
+			dependencies: ["1CDB5D26D5C8253C"]
+			description: [
+				"一种含锡、铅、锑和铁的硫盐."
+				""
+				"&e层级0产出:&r锡"
+				"&e层级1产出:&r铅"
+				"&e层级2产出:&r锑"
+				""
+				""
+				"&7[A sulfosalt containing tin, lead, antimony, and iron]&f"
+				""
+				"&7[Tier 0 Yield: Tin]&f"
+				"&7[Tier 1 Yield: Lead]&f"
+				"&7[Tier 2 Yield: Antimony]&f"
+			]
+			id: "44B1770BABD3E9E8"
+			rewards: [
+				{
+					id: "2DBB1F7FBB524331"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5389FC58E52000AE"
+					item: "nyagibits_bytes:raw_cylindrite"
+					type: "item"
+				}
+			]
+			x: -2.376190476190409d
+			y: 5.40374149659867d
+		}
+		{
+			dependencies: ["1CDB5D26D5C8253C"]
+			description: [
+				"一种与圆柱锡矿相关的复杂硫化物矿物.一种热液银锡矿床."
+				""
+				"&e层级0产出:&r锡"
+				"&e层级1产出:&r银"
+				"&e层级2产出:&r硫"
+				""
+				""
+				"&7[A complex sulfide mineral related to cylindrite. A hydrothermal silver-tin deposit]&f"
+				""
+				"&7[Tier 0 Yield: Tin]&f"
+				"&7[Tier 1 Yield: Silver]&f"
+				"&7[Tier 2 Yield: Sulfur]&f"
+			]
+			id: "3E8341FCC12DDBBC"
+			rewards: [
+				{
+					id: "24511A6DB14DE0D1"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "47C1AD843BA1982D"
+					item: "nyagibits_bytes:raw_franckeite"
+					type: "item"
+				}
+			]
+			x: -3.845578231292457d
+			y: 5.40374149659867d
+		}
+		{
+			dependencies: ["1CDB5D26D5C8253C"]
+			description: [
+				"一种罕见的银锡硫化物矿物,含微量锗和碲."
+				""
+				"&e层级0产出:&r银"
+				"&e层级1产出:&r锡"
+				"&e层级2产出:&r硫"
+				""
+				""
+				"&7[A rare silver tin sulfide mineral with trace amounts of fermanium and tellurium]&f"
+				""
+				"&7[Tier 0 Yield: Silver]&f"
+				"&7[Tier 1 Yield: Tin]&f"
+				"&7[Tier 2 Yield: Sulfur]&f"
+			]
+			id: "4ECD8B1464CDD423"
+			rewards: [
+				{
+					id: "1AD5BB12AA258FC1"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5010A2810C9A2CA5"
+					item: "nyagibits_bytes:raw_canfieldite"
+					type: "item"
+				}
+			]
+			x: -2.0088435374149043d
+			y: 6.077210884353768d
+		}
+		{
+			dependencies: ["1CDB5D26D5C8253C"]
+			description: [
+				"一种在热液喷口发现的锡和铅的硫化物矿物."
+				""
+				"&e层级0产出:&r锡"
+				"&e层级1产出:&r硫"
+				"&e层级2产出:&r铅"
+				""
+				""
+				"&7[A sulfide mineral of tin and lead found in hydrothermal vents]&f"
+				""
+				"&7[Tier 0 Yield: Tin]&f"
+				"&7[Tier 1 Yield: Sulfur]&f"
+				"&7[Tier 2 Yield: Lead]&f"
+			]
+			id: "174A45BD2F86A17F"
+			rewards: [
+				{
+					id: "40ECC0EB47C1DCA5"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3FDC6B0F49CF3022"
+					item: "nyagibits_bytes:raw_teallite"
+					type: "item"
+				}
+			]
+			x: -4.212925170067962d
+			y: 6.077210884353782d
+		}
+		{
+			dependencies: ["1CDB5D26D5C8253C"]
+			description: [
+				"一种主要在花岗岩中发现的超罕见铀锡矿物."
+				""
+				"&e层级0产出:&r锡"
+				"&e层级1产出:&r花岗岩"
+				"&e层级2产出:&r铀"
+				""
+				""
+				"&7[A super rare uranium tin mineral primarily found in granite]&f"
+				""
+				"&7[Tier 0 Yield: Tin]&f"
+				"&7[Tier 1 Yield: Granite]&f"
+				"&7[Tier 2 Yield: Uranium]&f"
+			]
+			id: "18A7E040948E4E0B"
+			rewards: [
+				{
+					id: "5008D7856C005D21"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "21A57E16257A91D2"
+					item: "nyagibits_bytes:raw_brannerite"
+					type: "item"
+				}
+			]
+			x: -2.743537414965921d
+			y: 6.097619047619077d
+		}
+		{
+			dependencies: ["1CDB5D26D5C8253C"]
+			description: [
+				"一种在火成岩中形成的架状硅酸盐.虽然其中并不主要含锡,但与某些锡矿有关联."
+				""
+				"&e层级0产出:&r硅"
+				"&e层级1产出:&r锡"
+				"&e层级2产出:&r钾"
+				""
+				""
+				"&7[A tectosilicate that forms in igneous rock. While tin is not primarily found in it, it is associated with some tin ores]&f"
+				""
+				"&7[Tier 0 Yield: Silicon]&f"
+				"&7[Tier 1 Yield: Tin]&f"
+				"&7[Tier 2 Yield: Potassium]&f"
+			]
+			id: "19367A10D464B28F"
+			rewards: [
+				{
+					id: "08F0FD106AF11555"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7540AEABF23FD168"
+					item: "nyagibits_bytes:raw_orthoclase"
+					type: "item"
+				}
+			]
+			x: -3.478231292516945d
+			y: 6.097619047619077d
+		}
+		{
+			dependencies: ["35494E3A757EA660"]
+			description: [
+				"通常在镁锰晶洞上层找到的通用纯度较高的硫和硝石."
+				""
+				"&d更深层需要更好的工具来破碎开采."
+				""
+				"&b注意:该晶洞含有非常随机的矿石混合物,用于许多生产线,因此没有一致的处理流程."
+				""
+				""
+				"&7[Generic mostly pure sulfur and niter found on the upper layer of Migmamite geodes.]&f"
+				""
+				"&7[Deeper layers require better tools to fracture open]&f"
+				""
+				"&7[Note: This geode contains a very random mix of ores used in many many lines and thus do not have consistent processing]&f"
+			]
+			hide_until_deps_complete: true
+			id: "7B8BC8FC6D7C4E87"
+			rewards: [
+				{
+					id: "4D88578427D0742E"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0D91E89835654372"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "5AAB32FC1E147B2E"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+			]
+			title: "粗硝石、硫和其他矿物&7[Raw Niter, Sulfur, and other Minerals]&f"
+			x: 4.0945578231292785d
+			y: -0.0017006802721084568d
+		}
+		{
+			dependencies: ["7B8BC8FC6D7C4E87"]
+			description: [
+				"一种天然硝酸钾矿物源.&a可用于&f制作火药、保存肉类和防止细菌滋生."
+				""
+				"&e层级0产出:&r&a硝酸钾&f"
+				"&e层级1产出:&r&a硝酸钾&f"
+				"&e层级2产出:&r&a一氧化氮气体&f &3(200mb)&r"
+				""
+				""
+				"&7[A natural mineral source of potassium nitrate. Can be used to make gunpowder, preserve meat, and prevent bacteria growth]&f"
+				""
+				"&7[Tier 0 Yield: Potassium Nitrate]&f"
+				"&7[Tier 1 Yield: Potassium Nitrate]&f"
+				"&7[Tier 2 Yield: Nitric Oxide Gas (200mb) ]&f"
+			]
+			id: "0F1E71EA24F0E287"
+			rewards: [
+				{
+					id: "57DBE209944B0273"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2D2E9A0200BA88E1"
+					item: "nyagibits_bytes:raw_saltpeter"
+					type: "item"
+				}
+			]
+			x: 7.046258503401383d
+			y: 0.010884353741523967d
+		}
+		{
+			dependencies: ["7B8BC8FC6D7C4E87"]
+			description: [
+				"一种钠和硼的盐.常用于冶金做助熔剂、玻璃组分、陶瓷釉料和药物碱化剂."
+				""
+				"&e层级0产出:&r硼砂粉"
+				"&e层级1产出:&r硼砂粉"
+				"&e层级2产出:&r沙、粘土"
+				""
+				""
+				"&7[A salt of sodium and boron. Often used in metallurgy as flux, component of glass, pottery glazes, and a pharmaceutic alkalizer]&f"
+				""
+				"&7[Tier 0 Yield: Borax Powder]&f"
+				"&7[Tier 1 Yield: Borax Powder]&f"
+				"&7[Tier 2 Yield: Sand, Clay]&f"
+			]
+			id: "032BFD25F2C4C145"
+			rewards: [
+				{
+					id: "1D078A540A6B6010"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "395E26EC07FDAC18"
+					item: "nyagibits_bytes:raw_borax"
+					type: "item"
+				}
+			]
+			x: 6.311564625850359d
+			y: 0.010884353741523967d
+		}
+		{
+			dependencies: ["7B8BC8FC6D7C4E87"]
+			description: [
+				"一块高度压缩的石灰石.用作颜料、土壤改良剂、水泥以及烟气脱硫中的试剂."
+				""
+				"&e层级0产出:&r石灰石 &bx4"
+				"&e层级1产出:&r石灰石 &bx4"
+				"&e层级2产出:&r远古化石 &cx0.1&r"
+				""
+				""
+				"&7[A highly compressed hunk of limestone. Used as pigment, soil conditioner, cement, and as a reagent in flue-gas desulfurization]&f"
+				""
+				"&7[Tier 0 Yield: Limestone x4]&f"
+				"&7[Tier 1 Yield: Limestone x4]&f"
+				"&7[Tier 2 Yield: Ancient Fossil x0.1]&f"
+			]
+			id: "6720635414E4501D"
+			rewards: [
+				{
+					id: "2E0F93B0A520EC6C"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "70257CE58EBF93B5"
+					item: "nyagibits_bytes:raw_compacted_limestone"
+					type: "item"
+				}
+			]
+			x: 5.194217687074854d
+			y: 0.6860544217687377d
+		}
+		{
+			dependencies: ["7B8BC8FC6D7C4E87"]
+			description: [
+				"高度浓缩硫的凝固火山流.由于来自火山源,含有大量微量元素."
+				""
+				"&e层级0产出:&r硫 &bx2"
+				"&e层级1产出:&r镉 &cx0.5&r,"
+				"                铟 &cx0.5&r"
+				"&e层级2产出:&r砷"
+				""
+				""
+				"&7[Solidifed volcanic flow highly concentrated in sulfur. Being from a volcanic source it contains a slurry of trace elements]&f"
+				""
+				"&7[Tier 0 Yield: Sulfur x2]&f"
+				"&7[Tier 1 Yield: Cadmium x0.5,]&f"
+				"&7[                Indium x0.5]&f"
+				"&7[Tier 2 Yield: Arsenic]&f"
+			]
+			id: "3364EC3640226F5F"
+			rewards: [
+				{
+					id: "5989B7F9918C29D3"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3300CF048AA37E23"
+					item: "nyagibits_bytes:raw_volcanic_sulfur"
+					type: "item"
+				}
+			]
+			x: 5.580272108843566d
+			y: -0.0017006802721084568d
+		}
+		{
+			dependencies: ["7B8BC8FC6D7C4E87"]
+			description: [
+				"虽然机械加工不太有用,但与魔力反应时似乎容易转化为各种染料,可能是大量储备这些染料的一种简单方法."
+				""
+				"&e层级0产出:&r粒状黑曜石"
+				"&e层级1产出:&r粒状黑曜石"
+				"&e层级2产出:&r粒状黑曜石"
+				""
+				""
+				"&7[While not too useful mechanically processed, it seems prone to transmutation when reacted with mana into various dyes, could be an easy way to mass stock those]&f"
+				""
+				"&7[Tier 0 Yield: Granulated Obsidian]&f"
+				"&7[Tier 1 Yield: Granulated Obsidian ]&f"
+				"&7[Tier 2 Yield: Granulated Obsidian ]&f"
+			]
+			id: "00A429CE1D31266F"
+			rewards: [
+				{
+					id: "6226F406641E4290"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1B9A5EC0F079C6ED"
+					item: "nyagibits_bytes:raw_rainbow_obsidian"
+					type: "item"
+				}
+			]
+			x: 5.923809523809545d
+			y: 0.6843537414966292d
+		}
+		{
+			dependencies: ["7B8BC8FC6D7C4E87"]
+			description: [
+				"一块来自早已灭绝物种的古代木材……&c我想知道如果不把它压碎,是否能让它复活."
+				""
+				"&e层级0产出:&r&a二氧化硅&f"
+				"&e层级1产出:&r&a二氧化硅&f"
+				"&e层级2产出:&r纤维素"
+				""
+				""
+				"&7[An ancient piece of wood from a long gone species.. I wonder if I can bring it back if I don't crush it]&f"
+				""
+				"&7[Tier 0 Yield: Silicon Dioxide]&f"
+				"&7[Tier 1 Yield: Silicon Dioxide ]&f"
+				"&7[Tier 2 Yield: Cellulose ]&f"
+			]
+			id: "119BAA08559348C5"
+			rewards: [
+				{
+					id: "6744B0CB5D1EF2A3"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "071AEB4189DD5137"
+					item: "nyagibits_bytes:raw_petrified_wood"
+					type: "item"
+				}
+			]
+			x: 7.393197278911579d
+			y: 0.6843537414966292d
+		}
+		{
+			dependencies: ["7B8BC8FC6D7C4E87"]
+			description: [
+				"一种白色多孔石灰石,由方解石和数十亿浮游生物的骨架沉入海底形成.&a可用于&f陶瓷釉料、分解成熟石灰、农业提高pH值,以及在黑板上让大学生困惑."
+				""
+				"&e&a处理信息未显示,因为它分支太多"
+				""
+				"&e提高产出:"
+				"&b陶瓦"
+				""
+				""
+				"&7[A white porous form of limestone made of calcite and the skeletons of billions of plankton that settled to the sea floor. Can be used in pottery glazing, decomposed into slaked lime, in agriculture to raise pH, and to confuse college students on a blackboard]&f"
+				""
+				"&7[Processing information not displayed as it splits too much]&f"
+				""
+				"&7[Improves yields of:]&f"
+				"&7[Terracotta]&f"
+			]
+			id: "003A50BF60A4F905"
+			rewards: [
+				{
+					id: "1E6F20F4E2A188CB"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6C811E832F224A2D"
+					item: "nyagibits_bytes:raw_chalk"
+					type: "item"
+				}
+			]
+			x: 4.837414965986419d
+			y: -0.0017006802721084568d
+		}
+		{
+			dependencies: ["7B8BC8FC6D7C4E87"]
+			description: [
+				"一种三钠二碳酸氢二水合物,面包制作中小苏打的主要来源."
+				""
+				"&e层级0产出:&r&a碳酸钠&f"
+				"&e层级1产出:&r&a碳酸钠&f"
+				"&e层级2产出:&r&a二氧化碳&f &3(100mb)&r"
+				"                水 &3(100mb)"
+				""
+				""
+				"&7[A trisodium hydrogendicarbonate dihydrite, primary source of baking soda for bread making]&f"
+				""
+				"&7[Tier 0 Yield: Sodium Carbonate]&f"
+				"&7[Tier 1 Yield: Sodium Carbonate]&f"
+				"&7[Tier 2 Yield: Carbon Dioxide (100mb) ]&f"
+				"&7[                Water (100mb)]&f"
+			]
+			id: "53A59BCE01097779"
+			rewards: [
+				{
+					id: "29F6560992AFDD39"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "401B5958A5519340"
+					item: "nyagibits_bytes:raw_trona"
+					type: "item"
+				}
+			]
+			x: 6.658503401360569d
+			y: 0.6843537414966292d
+		}
+		{
+			dependencies: ["5EF1C3C4635C1CF1"]
+			description: [
+				"从8种选项中掉落共64种矿石,至少需要地钢镐开采."
+				""
+				"&b在第五阶段解锁."
+				""
+				""
+				"&7[Drops 64 ores total from a pool of 8 options, requires at least a terra steel pickaxe to mine]&f"
+				""
+				"&7[Unlocks in Tier 5]&f"
+			]
+			icon: "nyagibits_bytes:hyper_conglomerate_iron_ore"
+			id: "30F02289436EB3F9"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6D04C266BECCFABF"
+					item: {
+						Count: 1
+						id: "botania:terra_pick"
+						tag: {
+							Damage: 0
+							mana: 9999
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "超层&7[The Hyper Layer]&f"
+			x: 0.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["4E7A58F86D085264"]
+			description: [
+				"从8种选项中掉落共16种矿石,至少需要元素钢镐开采."
+				""
+				"&a在第三阶段解锁."
+				""
+				""
+				"&7[Drops 16 ores total from a pool of 8 options, requires at least an elementium pickaxe to mine]&f"
+				""
+				"&7[Unlocks in Tier 3]&f"
+			]
+			icon: "nyagibits_bytes:dense_conglomerate_iron_ore"
+			id: "5EF1C3C4635C1CF1"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6D9799AB05139B78"
+					item: {
+						Count: 1
+						id: "botania:elementium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "致密层&7[The Dense Layer]&f"
+			x: -1.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["77D8649486036493"]
+			description: [
+				"从8种选项中掉落共4种矿石,至少需要魔力钢镐开采."
+				""
+				"&b在第一阶段解锁."
+				""
+				""
+				"&7[Drops 4 ores total from a pool of 8 options, requires at least a manasteel pickaxe to mine]&f"
+				""
+				"&7[Unlocks in Tier 1]&f"
+			]
+			icon: "nyagibits_bytes:conglomerate_iron_ore"
+			id: "4E7A58F86D085264"
+			rewards: [
+				{
+					id: "607068C210A0CF33"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1968977F5C0F05BC"
+					item: {
+						Count: 1
+						id: "botania:manasteel_pick"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a砾岩&f层&7[The Conglomerate Layer]&f"
+			x: -1.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["30F02289436EB3F9"]
+			description: [
+				"从8种选项中掉落共256种矿石,至少需要精灵钢镐开采."
+				""
+				"&b在第七阶段解锁."
+				""
+				""
+				"&7[Drops 256 ores total from a pool of 8 options, requires at least an alfsteel pickaxe to mine]&f"
+				""
+				"&7[Unlocks in Tier 7]&f"
+			]
+			icon: "nyagibits_bytes:tectonic_conglomerate_iron_ore"
+			id: "00F19BCA2441A0A0"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "69B99C179CAF94E4"
+					item: {
+						Count: 1
+						id: "mythicbotany:alfsteel_pick"
+						tag: {
+							Damage: 0
+							mana: 9999
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "构造层&7[The Tectonic Layer]&f"
+			x: 1.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["00F19BCA2441A0A0"]
+			description: [
+				"掉落64种构造矿石,至少需要基岩破坏镐开采."
+				""
+				"&b在第十一阶段解锁."
+				""
+				""
+				"&7[Drops 64 tectonic ores, requires at least a bedrock breaking pickaxe to mine]&f"
+				""
+				"&7[Unlocks in Tier 11]&f"
+			]
+			icon: "nyagibits_bytes:core_conglomerate_iron_ore"
+			id: "5C593DE7D661653B"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "010C0E33F78EBFAA"
+					item: {
+						Count: 1
+						id: "bedrockminer:bedrock_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "核心&7[The Core]&f"
+			x: 1.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"301DE6C093EF12D1"
+				"418B5928BC9515CA"
+				"08CB5877D8F65C34"
+			]
+			description: [
+				"用热量和碱液爆炸它们!"
+				""
+				"&b每种矿石共16次掉落!"
+				""
+				""
+				"&7[Blast them with heat and lye!]&f"
+				""
+				"&7[16 total drops per ore!]&f"
+			]
+			icon: {
+				Count: 1
+				id: "immersiveengineering:graphite_electrode"
+				tag: {
+					graphDmg: 0
+				}
+			}
+			id: "41AC9292A879EB3C"
+			rewards: [
+				{
+					id: "648CFF51B88E4239"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "785E499B000518D5"
+					item: {
+						Count: 1
+						id: "immersiveengineering:graphite_electrode"
+						tag: {
+							graphDmg: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "烧结&7[Sintering]&f"
+			x: -8.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["35494E3A757EA660"]
+			description: [
+				"好好洗一洗它们"
+				""
+				"&b每种矿石1次掉落"
+				""
+				""
+				"&7[Give em a good wash]&f"
+				""
+				"&7[1 drop per ore]&f"
+			]
+			hide_until_deps_complete: true
+			id: "25404916F94B9AE8"
+			rewards: [
+				{
+					id: "14403CDC10D2C901"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "169BDC7A53840482"
+					item: "create:encased_fan"
+					type: "item"
+				}
+			]
+			title: "清洗&7[Washing]&f"
+			x: 7.3829931972789495d
+			y: -7.1717687074829755d
+		}
+		{
+			dependencies: ["25404916F94B9AE8"]
+			description: [
+				"磨掉那些瑕疵"
+				""
+				"&b每种矿石共4次掉落"
+				""
+				""
+				"&7[Rub out those imperfections]&f"
+				""
+				"&7[4 total drops per ore]&f"
+			]
+			icon: {
+				Count: 1
+				id: "create:sand_paper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "510C4A6E6F1259B5"
+			rewards: [
+				{
+					id: "6B5A08586DA185FD"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "708038E71BA24D1E"
+					item: {
+						Count: 1
+						id: "create:sand_paper"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "26A8BE9797287F84"
+					item: "create:deployer"
+					type: "item"
+				}
+			]
+			title: "粗打磨&7[Crude Polishing]&f"
+			x: 7.77074829931977d
+			y: -7.845238095238081d
+		}
+		{
+			dependencies: [
+				"7BD5615FF834FB3B"
+				"7C2306F0A64DE040"
+			]
+			description: [
+				"这么多矿石？？怎么记住所有东西？!"
+				""
+				"别怕!&e我为你整理好了!以下几个关键部分:&r"
+				""
+				"&d金属&a处理&f 左侧按主要进阶阶段详述了锭和粉的处理流程"
+				""
+				"&b宝石&a处理&f 右侧按主要进阶阶段详述了宝石的处理流程&r"
+				""
+				"&e下方列出的每种矿石均按主要类型分组,并详细说明了每个阶段解锁的所有副产品"
+				""
+				"&a矿石的开采细节在中央,由镐的等级解锁"
+				""
+				"&e另外,大部分描述来自维基百科,所以如果有错误,请找他们别找我"
+				""
+				""
+				"&7[So many ores?? How to keep track of everything?!]&f"
+				""
+				"&7[Fear not! I have it laid out here for you! Some key parts:]&f"
+				""
+				"&7[Metal Processing on the left details processing per major progression tier for ingots and powders]&f"
+				""
+				"&7[Gem Processing on the right details processing per major progression tier for gemstones]&f"
+				""
+				"&7[Each ore listed below is grouped per major type as well as detailing all side products unlocked per tier]&f"
+				""
+				"&7[Mining of the ores is detailed in the center locked behind pickaxe tiers]&f"
+				""
+				"&7[Also most of the descriptions are from wiki so if something is wrong yell at them not me]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "thermal:drill_head"
+			id: "55F62F8F0F606A69"
+			rewards: [
+				{
+					id: "1EA19971E3E56B1E"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5703EEDC44C089E6"
+					title: "我真希望你能看到这条"
+					type: "checkmark"
+				}
+			]
+			title: "矿石与你!&7[Ores and You!]&f"
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["35494E3A757EA660"]
+			description: [
+				"有些宝石碾碎成粉更有用……"
+				""
+				""
+				"&7[Some gemstones are more useful crushed to dust..]&f"
+			]
+			hide_until_deps_complete: true
+			id: "38A22A91E1E443B1"
+			rewards: [
+				{
+					id: "714A7909CD9D6209"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "618D7DF42B2FB37A"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["510C4A6E6F1259B5"]
+			description: [
+				"通过制造一种特殊的磨制液,每颗水晶可以回收多得多的晶体.1克钻石就像15克"
+				""
+				"&b每个矿石总共16份产出!"
+				""
+				""
+				"&7[By making a special polishing liquid, far more crystal can be recovered per crystal. 1 gram of diamonds is like 15 grams]&f"
+				""
+				"&7[16 total drops per ore!]&f"
+			]
+			id: "4D9B214ADB223440"
+			rewards: [
+				{
+					id: "67BC88A606DFBBDD"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "40E455608FAC7D82"
+					item: "nyagibits_bytes:bucket_of_gemstone_polish"
+					type: "item"
+				}
+				{
+					id: "4CFFCB80994DDB98"
+					item: "vintageimprovements:belt_grinder"
+					type: "item"
+				}
+			]
+			title: "流体辅助&7[Fluid Assistance]&f"
+			x: 7.423809523809574d
+			y: -8.518707482993186d
+		}
+		{
+			dependencies: ["1955E60B51E911ED"]
+			description: [
+				"收割世界的土壤"
+				""
+				"收割一切,这都是&c你的"
+				""
+				""
+				"&7[Reap the soils of the world]&f"
+				""
+				"&7[Harvest it all, it's yours]&f"
+			]
+			icon: "immersiveengineering:sample_drill"
+			id: "453481B45C1169E4"
+			rewards: [
+				{
+					id: "2E3199DF247E29DE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2FE32BEDA19DF567"
+					type: "checkmark"
+				}
+			]
+			title: "刺穿世界&7[Puncture The World]&f"
+			x: 0.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["453481B45C1169E4"]
+			description: [
+				"这些矿石包裹在厚厚的玄武岩岩层中,含有从地球深处翻涌而出的元素.对于扩大生产规模来说绝对&e至关重要&r,因为这些矿石的产物可用于&b农业、高级合金&r,以及真正的&b工业级酸生产&r"
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):14&r"
+				"&c&a失败概率&f:50%&r"
+				">100% 玄武岩"
+				""
+				"&a&a成功几率&f:50%&r"
+				">40% 萤石"
+				">30% 氧化锆"
+				">20% 铌铁矿"
+				">10% 磷矿"
+				""
+				""
+				"&7[Encased in thick rock layers of basalt these ores contain elements churned up from deep within the earth. Absolutely vital for scaling up production as these ores yield products for agriculture, highly advanced alloys, and truly industrial scale acid production]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 14]&f"
+				"&7[Fail Chance: 50%]&f"
+				"&7[>100% Basalt]&f"
+				""
+				"&7[Success Chance: 50%]&f"
+				"&7[>40% Fluorspar]&f"
+				"&7[>30% Zirconia ]&f"
+				"&7[>20% Columbite]&f"
+				"&7[>10% Phosphorite]&f"
+			]
+			id: "3EC5385262A7A38A"
+			rewards: [
+				{
+					id: "6CB696FE41E53C54"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3DEAB5EA54E78B51"
+					item: "nyagibits_bytes:raw_columbite"
+					type: "item"
+				}
+				{
+					id: "76AC455763510A9D"
+					item: "nyagibits_bytes:raw_fluorspar"
+					type: "item"
+				}
+				{
+					id: "255C9C2ED6C7CC7A"
+					item: "nyagibits_bytes:raw_phosphorite"
+					type: "item"
+				}
+				{
+					id: "4A22D4B84224CA41"
+					item: "nyagibits_bytes:raw_zirconia"
+					type: "item"
+				}
+			]
+			title: "碳酸盐火成岩矿床&7[Carbonate Igneous Deposit]&f"
+			x: -0.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3EC5385262A7A38A"]
+			description: [
+				"与矿石名称相反,你不需要为此跑到德国去."
+				"&e硫锗铜矿&r因其&a锗&r含量而成为重要的采集矿石."
+				""
+				"锗,尤其是在合金中,与光相互作用的方式具有独特性质,使其成为&b制造实验室级仪器的关键元素&r."
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):10&r"
+				"&c失败几率&f:20%&r"
+				">99% 石灰岩"
+				">1% 黄铁矿"
+				""
+				"&a成功几率&f:80%&r"
+				">60% 硫锗铜矿"
+				">40% 锌矿"
+				""
+				""
+				"&7[Contrary to the ore name, you dont need to go to Germany for it.]&f"
+				"&7[Germanite will be an important ore to harvest for it's germanium content.]&f"
+				""
+				"&7[Germanium, especially in alloys has unique properties with how it interacts with light and makes it a crucial element for building laboratory quality instruments ]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 10]&f"
+				"&7[Fail Chance: 20%]&f"
+				"&7[>99% Limestone]&f"
+				"&7[>1% Pyrite]&f"
+				""
+				"&7[Success Chance: 80%]&f"
+				"&7[>60% Germanite]&f"
+				"&7[>40% Zinc Carbonate]&f"
+			]
+			id: "0AA6E4463E27A4F9"
+			rewards: [
+				{
+					id: "7A8AE290487F8472"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "23BD564210D787B1"
+					item: "nyagibits_bytes:raw_germanite"
+					type: "item"
+				}
+				{
+					id: "5E60D2F7FA8CC1EF"
+					item: "nyagibits_bytes:raw_zinc_carbonate"
+					type: "item"
+				}
+			]
+			title: "硫锗铜矿矿床&7[Argyrodite Deposit]&f"
+			x: 0.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["2B9899F592B4E814"]
+			description: [
+				"数百万年来,矿泉将地球中的&a锂&r富集成了足够纯的矿石,形成了充满电池金属的水晶."
+				""
+				"当然,这仅仅是它的旅程的起点,因为将其加工到可用状态相当复杂"
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):25&r"
+				"&c&a失败概率&f:20%&r"
+				">100% 石灰岩"
+				""
+				"&a&a成功几率&f:80%&r"
+				">40% 锂辉石"
+				">30% 磷铝石"
+				">20% 透锂长石"
+				">10% 锂云母"
+				""
+				""
+				"&7[Over millions of years mineral springs concentrated lithium in the earth into ores pure enough to form crystals brimming with battery metal.]&f"
+				""
+				"&7[Of course this is only the start of the journey for it as processing it to a useable state is rather involved]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 25]&f"
+				"&7[Fail Chance: 20%]&f"
+				"&7[>100% Limestone]&f"
+				""
+				"&7[Success Chance: 80%]&f"
+				"&7[>40% Spodumene]&f"
+				"&7[>30% Amblygonite ]&f"
+				"&7[>20% Petalite]&f"
+				"&7[>10% Lepidolite]&f"
+			]
+			id: "38C12E46D6C2B066"
+			rewards: [
+				{
+					id: "66C5145D2DF671E7"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "634705B580C79C59"
+					item: "nyagibits_bytes:raw_spodumene"
+					type: "item"
+				}
+				{
+					id: "1D29C06B3E3B4F3A"
+					item: "nyagibits_bytes:raw_petalite"
+					type: "item"
+				}
+				{
+					id: "076795E44097FA95"
+					item: "nyagibits_bytes:raw_lepidolite"
+					type: "item"
+				}
+				{
+					id: "6519528F953957F3"
+					item: "nyagibits_bytes:raw_amblygonite"
+					type: "item"
+				}
+			]
+			title: "古代矿泉矿床&7[Ancient Mineral Spring Deposit]&f"
+			x: -0.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["38C12E46D6C2B066"]
+			description: [
+				"&a油砂&f和油母页岩可以看作是从曾经的生物到加油站泵油之间的过渡状态."
+				""
+				"虽然加工困难,但富含碳氢化合物的汤会产生大量工业相关产品"
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):10&r"
+				"&c&a失败概率&f:20%&r"
+				">100% &a红沙&f"
+				""
+				"&a&a成功几率&f:80%&r"
+				">60% 油母页岩"
+				">40% &a油砂&f"
+				""
+				""
+				"&7[Oil Sand and Kerogen can be considered to be in that transition state between once being an alive thing and being pumped at the gas station.]&f"
+				""
+				"&7[While difficult to process the rich hydrocarbon soup will yield a huge amount of industrially relevant products]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 10]&f"
+				"&7[Fail Chance: 20%]&f"
+				"&7[>100% Red Sand]&f"
+				""
+				"&7[Success Chance: 80%]&f"
+				"&7[>60% Kerogen]&f"
+				"&7[>40% Oil Sand]&f"
+			]
+			id: "70289AE8732F693E"
+			rewards: [
+				{
+					id: "079B199110CA5508"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "40F3E30B96C7E34B"
+					item: "nyagibits_bytes:raw_oil_sands"
+					type: "item"
+				}
+				{
+					id: "642EAF5921B08DF6"
+					item: "nyagibits_bytes:raw_kerogen"
+					type: "item"
+				}
+			]
+			title: "富含碳氢化合物矿床&7[Hydrocarbon Rich Deposit]&f"
+			x: 0.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["70289AE8732F693E"]
+			description: [
+				"这里肯定发生了什么灾难性的事件,才会有如此丰富的骨骼和化石"
+				""
+				"&c这简直像是某个实体的隐藏罪孽……&r 不过它确实很有用"
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):10&r"
+				"&c&a失败概率&f:20%&r"
+				">100% 石灰岩"
+				""
+				"&a&a成功几率&f:80%&r"
+				">90% &a骨块&f"
+				">10% 远古化石"
+				""
+				""
+				"&7[Something must of gone catastrophically wrong here for there to be such a high abundance of bones and fossils]&f"
+				""
+				"&7[It's almost as if it's hidden sins of some entity.. Regardless it is rather useful]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 10]&f"
+				"&7[Fail Chance: 20%]&f"
+				"&7[>100% Limestone]&f"
+				""
+				"&7[Success Chance: 80%]&f"
+				"&7[>90% Bone Block]&f"
+				"&7[>10% Ancient Fossil]&f"
+			]
+			id: "4DED61BFDA09B17E"
+			rewards: [
+				{
+					id: "1CCFBB8AFA27C525"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "010C7A57C1259D8F"
+					item: "nyagibits_bytes:ancient_fossil"
+					type: "item"
+				}
+				{
+					id: "7A8CC529D0B4D52B"
+					item: "minecraft:bone_block"
+					type: "item"
+				}
+			]
+			title: "化石矿床&7[Fossil Deposit]&f"
+			x: 0.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["4DED61BFDA09B17E"]
+			description: [
+				"一种相当不寻常的矿床,浮石状的末地石中的孔洞内t trapped gas&r,需要一些液体辅助鼓泡才能捕获.&c这里的空气似乎并非来自此地&r,并且具有一些不寻常的特性."
+				""
+				"岩石中还嵌有数量惊人的真菌状孢子"
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):5&r"
+				"&c&a失败概率&f:20%&r"
+				">100% 末地石"
+				""
+				"&a&a成功几率&f:80%&r"
+				">95% 末地浮石"
+				">5% 末地有机烂泥"
+				""
+				""
+				"&7[A rather unusual deposit, the holes within the pumice-like-endstone have trapped gas within it requiring some liquid assisted bubbling to capture. The air doesnt appear to be from here however and has some unusual properties to it.]&f"
+				""
+				"&7[There is also a surprising amount of fungi-like spores embeded in the stone]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 5]&f"
+				"&7[Fail Chance: 20%]&f"
+				"&7[>100% Endstone]&f"
+				""
+				"&7[Success Chance: 80%]&f"
+				"&7[>95% Ender Pumice]&f"
+				"&7[>5% End Organic Mush]&f"
+			]
+			id: "794BE296BCE95CD3"
+			rewards: [
+				{
+					id: "7F886D6AF9E051A4"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2A0CDE8D09E63062"
+					item: "nyagibits_bytes:ender_pumice"
+					type: "item"
+				}
+				{
+					id: "1A5D8E291314AC7F"
+					item: "nyagibits_bytes:end_organic_mush"
+					type: "item"
+				}
+			]
+			title: "末影变质矿床&7[Endermorphic Deposit]&f"
+			x: -0.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["230A582D5ABD1DF2"]
+			description: [
+				"在世界上的某些地方,地面似乎完全从片状岩壁上剥离,露出一个向下的深坑.除了丰富的原材料外,岩石中可能还蕴含着关于这个世界的极好数据"
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):10&r"
+				"&c&a失败概率&f:20%&r"
+				">100% 深板岩"
+				""
+				"&a&a成功几率&f:80%&r"
+				">80% 深层地样"
+				">8% 赤铁矿"
+				">4% 压缩石灰岩"
+				">4% 火山硫磺"
+				">2% 陨铁镍"
+				">2% 萤石"
+				""
+				""
+				"&7[It seems that in some parts of the world the ground entirely delaminates from the flake walls revealing a deep pit downwards. Outside of raw material abundance, there's probably fantastic data within the rocks to learn more about this world]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 10]&f"
+				"&7[Fail Chance: 20%]&f"
+				"&7[>100% Deepslate]&f"
+				""
+				"&7[Success Chance: 80%]&f"
+				"&7[>80% Deep Ground Samples]&f"
+				"&7[>8% Hematite]&f"
+				"&7[>4% Compacted Limestone]&f"
+				"&7[>4% Volcanic Sulfur]&f"
+				"&7[>2% Meteoric Kamacite]&f"
+				"&7[>2% Fluorite]&f"
+			]
+			id: "37982224A6A10F95"
+			rewards: [
+				{
+					id: "40DEB167BA8586E9"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "330D1785EBF7213C"
+					item: "nyagibits_bytes:deep_ground_sample"
+					type: "item"
+				}
+				{
+					id: "4ED95620671BB542"
+					item: "nyagibits_bytes:raw_fluorite"
+					type: "item"
+				}
+				{
+					id: "40AEE90BFF4E7676"
+					item: "nyagibits_bytes:raw_meteoric_kamacite"
+					type: "item"
+				}
+				{
+					id: "3290DE2BB1076255"
+					item: "nyagibits_bytes:raw_volcanic_sulfur"
+					type: "item"
+				}
+				{
+					id: "22F345A888AF409D"
+					item: "nyagibits_bytes:raw_compacted_limestone"
+					type: "item"
+				}
+				{
+					id: "620398D97435D5FB"
+					item: "nyagibits_bytes:raw_hematite"
+					type: "item"
+				}
+			]
+			title: "核心矿层&7[Core Seam ]&f"
+			x: 0.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["794BE296BCE95CD3"]
+			description: [
+				"核物质通过释放&b氦-4&r原子核衰变,虽然速度很慢,但在地质时间尺度上,可以在多孔岩石中形成大量沉积"
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):10&r"
+				"&c&a失败概率&f:20%&r"
+				">100% 深板岩"
+				""
+				"&a&a成功几率&f:80%&r"
+				">95% 氦"
+				">4% 方铅矿"
+				">1% 沥青铀矿"
+				""
+				""
+				"&7[Nuclear material decays via the ejection of a Helium-4 nucleus, not very quickly mind you but over geological time you can get large deposits of it in porous rocks]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 10]&f"
+				"&7[Fail Chance: 20%]&f"
+				"&7[>100% Deepslate]&f"
+				""
+				"&7[Success Chance: 80%]&f"
+				"&7[>95% Helium]&f"
+				"&7[>4% Galena]&f"
+				"&7[>1% Pitchblende]&f"
+			]
+			id: "230A582D5ABD1DF2"
+			rewards: [
+				{
+					id: "58FE8A559BA645C9"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "30BAD6B2E4291061"
+					item: "chemlib:helium"
+					type: "item"
+				}
+				{
+					id: "30F7C029D0DB4517"
+					item: "nyagibits_bytes:raw_pitchblende"
+					type: "item"
+				}
+				{
+					id: "05056726F8DA9C8B"
+					item: "nyagibits_bytes:raw_galena"
+					type: "item"
+				}
+			]
+			title: "氦矿床&7[Helium Deposit]&f"
+			x: 0.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["0AA6E4463E27A4F9"]
+			description: [
+				"稀土实际上并不稀有!它们之所以被称为稀土,是因为它们在土壤中的相对浓度较低,因此需要大量泥土才能收集到可用的量."
+				""
+				"这里的矿石 &b丰富&r,但不要被产量所迷惑,它们的加工将是密集而困难的"
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):25&r"
+				"&c&a失败概率&f:10%&r"
+				">33.3% 泥土"
+				">33.3% 沙子"
+				">33.3% 砾石"
+				""
+				"&a&a成功几率&f:90%&r"
+				">30% 独居石"
+				">30% 硅铈石"
+				">20% 氟碳铈矿"
+				">10% 褐帘石"
+				">10% 磷钇矿"
+				""
+				""
+				"&7[Rare earths are not actually very rare! The reason they are called rare is due to their relative concentration in the soil being somewhat low, thus requiring large volumes of earth to gather useable amounts. ]&f"
+				""
+				"&7[The ores here are abundant but do not let that fool you on yields as their processing with be intensive and difficult]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 25]&f"
+				"&7[Fail Chance: 10%]&f"
+				"&7[>33.3% Dirt]&f"
+				"&7[>33.3% Sand]&f"
+				"&7[>33.3% Gravel]&f"
+				""
+				"&7[Success Chance: 90%]&f"
+				"&7[>30% Monzite]&f"
+				"&7[>30% Cerite]&f"
+				"&7[>20% Bastnasite]&f"
+				"&7[>10% Allanite]&f"
+				"&7[>10% Xenotime]&f"
+			]
+			id: "2B9899F592B4E814"
+			rewards: [
+				{
+					id: "4E51EE64101BA0A0"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2A5D544574C5AEF4"
+					item: "nyagibits_bytes:raw_monazite"
+					type: "item"
+				}
+				{
+					id: "5E866653131A939D"
+					item: "nyagibits_bytes:raw_cerite"
+					type: "item"
+				}
+				{
+					id: "45846BEA3AAF09D4"
+					item: "nyagibits_bytes:raw_allanite"
+					type: "item"
+				}
+				{
+					id: "60A2FC67301EFE6F"
+					item: "nyagibits_bytes:raw_bastnasite"
+					type: "item"
+				}
+				{
+					id: "1B8A0C215ABB20BB"
+					item: "nyagibits_bytes:raw_xenotime"
+					type: "item"
+				}
+			]
+			title: "镧系矿床&7[Lanthanithic Deposit]&f"
+			x: 0.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["37982224A6A10F95"]
+			description: [
+				"&c我……能听到下面有东西……非常微弱&r"
+				""
+				"&e矿脉信息:&r"
+				"&d权重(相对稀有度):10&r"
+				"&c&a失败概率&f:99%&r"
+				">100% 虚无"
+				""
+				"&a&a成功几率&f:1%&r"
+				">99% 末影空气"
+				">1% 宇宙辐射片状碎片"
+				""
+				""
+				"&7[I can... hear something down there... it's so faint]&f"
+				""
+				"&7[Vein Information:]&f"
+				"&7[Weight (relative rarity): 10]&f"
+				"&7[Fail Chance: 99%]&f"
+				"&7[>100% Nothing]&f"
+				""
+				"&7[Success Chance: 1%]&f"
+				"&7[>99% Ender Air]&f"
+				"&7[>1% Cosmic Irradiated Flake Fragment]&f"
+			]
+			id: "013A60BF61FBD960"
+			rewards: [
+				{
+					id: "057D086773901684"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2636DF55BC7DDF2E"
+					item: "nyagibits_bytes:cosmic_irradiated_flake_fragment"
+					type: "item"
+				}
+			]
+			title: "虚空矿层&7[Void Seam]&f"
+			x: 0.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["510C4A6E6F1259B5"]
+			description: [
+				"通过向一些矿石中注入高温氢氧化钠,可以浸出所有杂质,从而获得更好的产量"
+				""
+				""
+				"&b每个矿石总共16份产出!"
+				""
+				""
+				"&7[By injecting high temperature sodium hydroxide through some ores all impurities can be leached allowing for much better yields]&f"
+				""
+				""
+				"&7[16 total drops per ore!]&f"
+			]
+			id: "50B6548021E10F91"
+			rewards: [
+				{
+					id: "2D41A737E0FDEAAA"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4352AD5A94AE0F1A"
+					item: "nuclearcraft:sodium_hydroxide_solution_bucket"
+					type: "item"
+				}
+				{
+					id: "71798EC2F285EB73"
+					item: "vintageimprovements:vacuum_chamber"
+					type: "item"
+				}
+			]
+			title: "变得极其纯净&7[Getting REALLY clean]&f"
+			x: 8.525850340136103d
+			y: -7.845238095238081d
+		}
+		{
+			dependencies: ["50B6548021E10F91"]
+			description: [
+				"少数矿石内部曾经或现在含有生命.喂养并重新激活这些生命将赋予其相当独特的用途以及更高的产量"
+				""
+				""
+				"&7[A select few ores have or once had life within them. Feeding and re-activating that life will grant rather unique uses as well as more yield]&f"
+			]
+			id: "3CF18A468706C059"
+			rewards: [
+				{
+					id: "23A2DC01B4EF219F"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4D1C3519617EC703"
+					item: "pneumaticcraft:yeast_culture_bucket"
+					type: "item"
+				}
+				{
+					id: "1D404E347BC013F5"
+					item: "nyagibits_bytes:bucket_of_amorphous_cellulose"
+					type: "item"
+				}
+			]
+			title: "它活过来了&7[IT'S ALIVE]&f"
+			x: 8.913605442176916d
+			y: -8.518707482993186d
+		}
+		{
+			dependencies: ["55F62F8F0F606A69"]
+			description: [
+				"不知道要找什么？下面的&b图片&r展示了巨石在游戏中和在小地图上的样子!"
+				""
+				"{image:compression:textures/quests/boulders.png width:256 height:256 align:1 fit:true}"
+				""
+				"&6感谢 2Hero 制作了信息图&r"
+			]
+			icon: "minecraft:recovery_compass"
+			id: "77D8649486036493"
+			rewards: [
+				{
+					id: "6C30F550DBB5EFE6"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "应该雇佣 &a巨石&f 兄弟"
+			tasks: [
+				{
+					id: "42C5170BB907CDCC"
+					title: "应该雇佣 &a巨石&f 兄弟"
+					type: "checkmark"
+				}
+			]
+			title: "在哪里找到巨石"
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["7BD5615FF834FB3B"]
+			description: [
+				"&7要解锁欢迎选项卡的其余部分,请使用上方的勾号确认已阅读此任务."
+				""
+				"&d矿石生产线&r!"
+				""
+				"整个采矿系统在此整合包中已彻底重做."
+				"{@pagebreak}"
+				"如欢迎页面所述,矿石现在在&a地表巨砾&r中发现."
+				""
+				"矿石处理的实际规模展示在本章的左&n上和右&n上."
+				"{@pagebreak}"
+				"巨砾顶层发现的普通矿石&c不受矿石规模处理影响&r."
+				""
+				"只有巨砾中&n较深&r的矿石才受所述规模的影响."
+				"{@pagebreak}"
+				"产量缩放相当激进,遵循以下方案:"
+				""
+				"&l新&a处理&f阶段:&r"
+				"&a+1种新&r副产品"
+				"&b×3产量&r的&n上一阶段&r副产品"
+				"&d×4产量&r的所有&n其他阶段&r产物."
+				"{@pagebreak}"
+				"以&e铁巨砾&r中的&d粗黄铁矿&r为例:"
+				""
+				"&l熔炼&r"
+				"&a1 铁&r"
+				""
+				"&l&a粉碎轮&f&r"
+				"&b3 铁&r + &a1 硫&r"
+				""
+				"&l烧结&r"
+				"&d12 铁&r + &b3 硫&r + &a1 铜&r"
+				""
+				"&l酸注入&r"
+				"&d48 铁&r + &d12 硫&r + &b3 铜&r + &a1 镍&r"
+				""
+				"此方案从功能上&l&e每阶段产量翻四倍&r"
+				"{@pagebreak}"
+				"每阶段总产量见下一页 -->"
+				""
+				"&7请记住这些是基础值.某些矿石在某些步骤中可能会在材料丰富程度上有所偏差."
+				"{@pagebreak}"
+				"&l阶段 -1 - 熔炉(或)清洗&r"
+				"&b每块粗矿 1 件物品&r"
+				""
+				"&l阶段 0 - &a粉碎轮&f(或)打磨&r"
+				"&b每块粗矿 4 件物品&r"
+				""
+				"&l阶段 1 - 烧结(或)磨制&r"
+				"&b每块粗矿 16 件物品&r"
+				""
+				"&l阶段 2 - 酸注入(或)激光切割&r"
+				"&b每块粗矿 64 件物品&r"
+				""
+				"&l阶段 3 - 变质重组(或)增强重结晶&r"
+				"&b每块粗矿 256 件物品&r"
+				""
+				"&l阶段 4 - 植物源浓缩(或)酶法重组&r"
+				"&b每块粗矿 1024 件物品&r"
+				""
+				"&l阶段 5 - 中子轰击(或)中子炼金&r"
+				"&b每块粗矿 4096 件物品&r"
+				""
+				"&l阶段 6 - 脱气逆沉积(或)算法优化切片&r"
+				"&b每块粗矿 16,384 件物品&r"
+				""
+				"&l阶段 7 - 再凝聚(或)热核冲击&r"
+				"&b每块粗矿 65,536 件物品&r"
+				"{@pagebreak}"
+				"&7金属和宝石处理在此之后合并"
+				""
+				"&l阶段 8 - 亚原子移位&r"
+				"&b每块粗矿 262,144 件物品&r"
+				""
+				"&l阶段 9 - 天体启迪&r"
+				"&b每块粗矿 1,048,576 件物品&r"
+				""
+				"&l&a阶段 10&f - 超加速&r"
+				"&b每块粗矿 4,194,304 件物品&r"
+				""
+				"&l阶段 11 - 内部扩展&r"
+				"&b每块粗矿 16,777,216 件物品&r"
+				""
+				"&l阶段 12 - 负非扩展&r"
+				"&b每块粗矿 67,108,864 件物品&r"
+				""
+				"&l阶段 13 - 反物质介导&r"
+				"&b每块粗矿 268,435,456 件物品&r"
+				""
+				"&l阶段 14 - 拓扑诡异&r"
+				"&b每块粗矿 1,073,741,824 件物品&r"
+				""
+				"&l阶段 15 - 巴拿赫-塔斯基矿石&r"
+				"&b每块粗矿 4,294,967,296 件物品&r"
+				""
+				"&l阶段 16 - [...]"
+				"&b... 每块粗矿 件物品&r"
+				""
+				""
+				"&7[To unlock the rest of the welcome tab, confirm this quest was read with the checkmark above.]&f"
+				""
+				"&7[The Ore Line!]&f"
+				""
+				"&7[The entire mining system is overhauled in this pack.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[As mentioned on the welcome page, ores are now found in surface boulders.]&f"
+				""
+				"&7[Actual scaling of ore processing is showcased on the top left and right of this chapter.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Generic ores found on the top layer of boulders are not subject to ore scaling.]&f"
+				""
+				"&7[Only the ores deeper in the boulders are subject to said scaling.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Yield scaling is rather aggressive and follows the scheme of:]&f"
+				""
+				"&7[lNew Processing Tier:]&f"
+				"&7[+1 new byproduct, ]&f"
+				"&7[x3 yield of last tier's byproduct, ]&f"
+				"&7[x4 all other tiers of products.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[As an example taking Raw Pyrite from the Iron Boulder:]&f"
+				""
+				"&7[lSmelting]&f"
+				"&7[1 Iron]&f"
+				""
+				"&7[lCrushing Wheels]&f"
+				"&7[3 Iron + 1 Sulfur]&f"
+				""
+				"&7[lSintering]&f"
+				"&7[12 Iron + 3 Sulfur + 1 Copper]&f"
+				""
+				"&7[lAcid Injection]&f"
+				"&7[48 Iron + 12 Sulfur + 3 Copper ]&f"
+				"&7[+ 1 Nickel]&f"
+				""
+				"&7[This scheme functionally lquadruples yields per tier]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Total yields per tier listed on next page -->]&f"
+				""
+				"&7[Keep in mind these are base values. Some ores will deviate in being more or less material rich at certain steps.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[lTier -1 - Furnace (or) Washing]&f"
+				"&7[1 Item per raw ore]&f"
+				""
+				"&7[lTier 0 - Crushing Wheels (or) Sanding]&f"
+				"&7[4 Items per raw ore]&f"
+				""
+				"&7[lTier 1 - Sintering (or) Polishing]&f"
+				"&7[16 Items per raw ore]&f"
+				""
+				"&7[lTier 2 - Acid Injection (or) Laser Cutting]&f"
+				"&7[64 Items per raw ore]&f"
+				""
+				"&7[lTier 3 - Metamorphic Restructuring (or) Amplified Recrystallization]&f"
+				"&7[256 Items per raw ore]&f"
+				""
+				"&7[lTier 4 - Phytogenic Concentrate (or) Enzymatic Restructuring]&f"
+				"&7[1024 Items per raw ore]&f"
+				""
+				"&7[lTier 5 - Neutron Bombared (or) Neutron Alchemized]&f"
+				"&7[4096 Items per raw ore]&f"
+				""
+				"&7[lTier 6 - De-Vapored Reverse-Deposed (or) Algorithmically Optimized Slicing]&f"
+				"&7[16,384 Items per raw ore]&f"
+				""
+				"&7[lTier 7 - Recondensed (or) Thermonuclear Shocking]&f"
+				"&7[65,536 Items per raw ore]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Metal and Gemstone processing combine as one past this point]&f"
+				""
+				"&7[lTier 8 - Subatomically Shifted]&f"
+				"&7[262,144 Items per raw ore]&f"
+				""
+				"&7[lTier 9 - Celestially Enlightened]&f"
+				"&7[1,048,576 Items per raw ore]&f"
+				""
+				"&7[lTier 10 - Hyper Accelerated]&f"
+				"&7[4,194,304 Items per raw ore]&f"
+				""
+				"&7[lTier 11 - Internally Expanded]&f"
+				"&7[16,777,216 Items per raw ore]&f"
+				""
+				"&7[lTier 12 - Negatively Un-Expanded]&f"
+				"&7[67,108,864 Items per raw ore]&f"
+				""
+				"&7[lTier 13 - Antimatter Mediated]&f"
+				"&7[268,435,456 Items per raw ore]&f"
+				""
+				"&7[lTier 14 - Topologically Contorted]&f"
+				"&7[1,073,741,824 Items per raw ore]&f"
+				""
+				"&7[lTier 15 - Banach-Tarski's Ore]&f"
+				"&7[4,294,967,296 Items per raw ore]&f"
+				""
+				"&7[lTier 16 - [...]]&f"
+				"&7[... Items per raw ore]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "botania:corporea_spark_creative"
+			id: "7C2306F0A64DE040"
+			subtitle: "这里没有挖挖挖的洞 :(&7[No diggy diggy hole here :(]&f"
+			tasks: [
+				{
+					id: "7354478B9F16A364"
+					title: "确认你已经阅读了说明"
+					type: "checkmark"
+				}
+			]
+			title: "欢迎来到矿石生产线&7[Welcome To The Ore Line]&f"
+			x: 0.0d
+			y: -6.5d
+		}
+	]
+	subtitle: ["我是矮人,我在挖洞"]
+	title: " &a矿石产线"
+}

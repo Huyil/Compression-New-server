@@ -1,0 +1,17 @@
+{
+    "block.nyagibits_bytes.steel_damascus": "大马士革钢块",
+    "block.nyagibits_bytes.steel_high_carbon_1080": "1080高碳钢块",
+    "block.nyagibits_bytes.steel_high_carbon_15n20": "₁₅N₂₀高碳钢块",
+    "block.nyagibits_bytes.steel_stainless": "PSiCrₓ₄不锈钢块",
+    "item.nyagibits_bytes.mix_steel_1080": "1080钢混合料",
+    "item.nyagibits_bytes.mix_steel_15n20": "15N20钢混合料",
+    "item.nyagibits_bytes.mix_steel_stainless": "不锈钢混合料",
+    "item.nyagibits_bytes.steel_damascus": "大马士革钢",
+    "item.nyagibits_bytes.steel_high_carbon_1080": "1080高碳钢",
+    "item.nyagibits_bytes.steel_high_carbon_15n20": "15N20高碳钢",
+    "item.nyagibits_bytes.steel_stainless": "不锈钢",
+    "item.nyagibits_bytes.billet_15n20": "散装混合₁₅N₂₀钢坯",
+    "item.nyagibits_bytes.billet_blasted_15n20": "鼓风熔炼₁₅N₂₀钢坯",
+    "item.nyagibits_bytes.billet_stainless": "散装混合PSiCrₓ₄钢坯",
+    "item.nyagibits_bytes.billet_blasted_stainless": "鼓风熔炼PSiCrₓ₄钢坯"
+}

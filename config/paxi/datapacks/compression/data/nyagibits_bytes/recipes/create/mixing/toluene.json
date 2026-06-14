@@ -1,0 +1,36 @@
+{
+    "type": "create:mixing",
+    "heatRequirement": "heated",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:sample_methyl_chloride"
+      },
+      {
+        "item": "nyagibits_bytes:sample_methyl_chloride"
+      },
+      {
+        "item": "nyagibits_bytes:sample_methyl_chloride"
+      },
+      {
+        "item": "nyagibits_bytes:sample_aluminum_trichloride"
+      },
+      {
+        "amount": 1000,
+        "fluid": "nyagibits_bytes:benzene_fluid"
+      }
+    ],
+    "results": [
+      {
+        "count": 3,
+        "item": "nyagibits_bytes:sample_toluene"
+      },
+      {
+        "count": 3,
+        "item": "chemlib:hydrochloric_acid"
+      },
+      {
+        "chance": 0.95,
+        "item": "nyagibits_bytes:sample_aluminum_trichloride"
+      }
+    ]
+  }

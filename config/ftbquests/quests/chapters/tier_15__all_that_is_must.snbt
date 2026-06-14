@@ -1,0 +1,35 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_15__all_that_is_must"
+	group: "6B3B606AC87356A0"
+	icon: "ae2:singularity"
+	id: "7FE5FC94BD026BE8"
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3BEACE9F3F1EC3AA"]
+			description: [
+				"你好!如果你看到这条消息,说明你来早了!整合包还在&e开发中&r!这里的&a任务&r只是为开发者提供快速概览"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			id: "360C9A23E1035CB7"
+			size: 6.0d
+			tasks: [
+				{
+					id: "561996A81AB855E8"
+					item: "ftbquests:missing_item"
+					type: "item"
+				}
+			]
+			title: "[...]&7[[...]]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["价值失却意义"]
+	title: " &6阶段 15&b - 凡存在者...必..."
+}

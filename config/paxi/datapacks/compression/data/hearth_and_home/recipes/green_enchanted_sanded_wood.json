@@ -1,0 +1,9 @@
+{
+    "type": "create:sandpaper_polishing",
+    "ingredients": [
+      {"item": "biomeswevegone:green_enchanted_planks"}
+    ],
+    "results": [
+      {"item": "everycomp:hearth_and_home/biomeswevegone/green_enchanted_sanded_wood"}
+    ]
+}

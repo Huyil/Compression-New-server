@@ -1,0 +1,180 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6tier_1"
+	group: "73C709C7C69A1BB6"
+	icon: "thermal:iron_gear"
+	id: "6B9A8B08F19D24EA"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["37FAB0261BCDF974"]
+			description: [
+				"&d我要把整合包作者打死&r,我该如何持续地并行自动化这么多东西"
+				""
+				"这里不提供&e提示&r,而是一个通用的设置,可以适配任何使用炼药台的配方:"
+				""
+				"1) 你真的应该每种配方只使用&b一个炼药台&r.虽然你可以在一个炼药台中做多种配方,但&c所有物品的吞吐量都会降低,并且确保它不卡住会变得困难得多.&r"
+				""
+				"2) 一个非常简单的(&b投掷器数量&r = &e物品数量&r + &a种子/催化剂物品&r)&d(例如,&e纯银雏菊&d有&e4个花瓣&d + &a1个种子&d,所以你在炼药台上方放&b5个投掷器&d)&r,在炼药台上方搭一个塔就能轻松完成任务.虽然不太优雅,但能完成合成."
+				""
+				"3) 将&b比较器&r连接到投掷器,并将它们连接到某种&b计时器&r,可以确保在缺少任何组件时设置不会尝试合成."
+				""
+				""
+				"&7[I'm going to beat the modpack author to death how am I meant to continuously automate so many of these in parallel]&f"
+				""
+				"&7[Instead of a Hint this would be a generalized setup that can be adapted towards any recipe using the apothecary:]&f"
+				""
+				"&7[1) You really should only have one apothecary per recipe. While you can do many recipes in one the throughput on all items becomes lower and ensuring it doesnt choke becomes a lot harder.]&f"
+				""
+				"&7[2) A very simple (amount of droppers = amount of items + the seed/catalyst item) ((as an example, the pure daisy is 4 petals + 1 seed so you'd put 5 droppers above the apothecary)) in a tower above the apothecary would very easily do the job. It's not very elegant but it will do the craft]&f"
+				""
+				"&7[3) Attaching comparators to the dispensers and wiring them up to some kind of timer can ensure the set up doesnt try to craft if any component is missing from the craft]&f"
+			]
+			icon: "botania:apothecary_taiga"
+			id: "6827AA0048A97E41"
+			rewards: [
+				{
+					id: "1938C50AB0776B89"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5F85C83C329DF33D"
+					title: "&a嘻唰唰&f"
+					type: "checkmark"
+				}
+			]
+			title: "大规模炼药自动化&7[Large Scale Apothecaric Automation]&f"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["639B2FF66B0FB1B4"]
+			icon: "botania:runic_altar"
+			id: "3614371A174ACFD6"
+			rewards: [
+				{
+					id: "1A8704EC0EABFB0B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "393EEBCCD2B4DFD2"
+					title: "还有别忘了活石!"
+					type: "checkmark"
+				}
+			]
+			title: "像动漫主角一样被注入了&7[Infused like an anime protagonist]&f"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["46FF0B8D87309F93"]
+			description: [
+				"你需要&e东西&r,而且你需要&e\"大量\"&r的数量!"
+				""
+				"这些东西通常&e非常复杂&r,且有&e许多步骤&r"
+				""
+				"我&c到底&r该怎么处理这个问题？"
+				""
+				"&b像工厂一样思考.&r"
+				""
+				"&bF&r确定根据当前生产你能制作的&e下一个直接的东西&r"
+				""
+				"&bA&r自动化该产品,使其能够&e在未来进行改造&r或&e并行扩展&r"
+				""
+				"&bC&r连接该设置到系统更广泛的架构,并&e调节该单元何时启动&r"
+				""
+				"&bT&r终结你脑海中认为这个输出复杂的想法,因为&e系统现在正在为你做&r,继续下一个任务!"
+				""
+				"&bO&r组织好你的系统!早期意大利面条式的混乱是可以接受的,但会增加新系统时会变得非常混乱,&e减慢你添加更多系统的能力&r"
+				""
+				"&bR&r享受你美丽的创造物源源不断地产出物品"
+				""
+				"&bY&r因无聊而打哈欠,然后屈服于对&e下一个目标的渴望&r"
+				""
+				""
+				"&7[You need THINGS and you need them in \"YES\" quantities!]&f"
+				""
+				"&7[These things tend to be VERY COMPLEX with MANY STEPS]&f"
+				""
+				"&7[How on earth am I meant to deal with this?]&f"
+				""
+				"&7[THINK F.A.C.T.O.R.Y.]&f"
+				""
+				"&7[Figure out the immediate next thing you are able to make given current production]&f"
+				""
+				"&7[Automate said product in a way that will let you retrofit it in future or scale in parallel]&f"
+				""
+				"&7[Connect the set up to the wider arcitecture of your system and modulate when that unit should turn on]&f"
+				""
+				"&7[Terminate the thought in your mind that this output is complex, as the system is doing it for you now, push onto the next task!]&f"
+				""
+				"&7[Organize your systems! A spaghetti mess is fine early on but makes tacking on new systems very messy and slows down your ability to add more]&f"
+				""
+				"&7[Relish in your beautiful creation pumping out the goods]&f"
+				""
+				"&7[Yawn in your boredom and cave into the desire for the next thing ]&f"
+			]
+			icon: "ae2:level_emitter"
+			id: "1675F38D81751F8F"
+			rewards: [
+				{
+					id: "5EE3FFB3CA746A04"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "416539414528BB00"
+					title: "Don't等!升级发射!"
+					type: "checkmark"
+				}
+			]
+			title: "像工厂一样思考&7[Think F.A.C.T.O.R.Y.]&f"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12057422FF5BBB46"]
+			description: [
+				"&c每时每刻,必须完成的巨大数量都被下一时刻的膨胀所淹没"
+				""
+				"&c我应该抓住每一个机会尽可能&b扩大规模&c."
+				""
+				""
+				"&7[With every passing moment the monumental amount that must be achieved is dwarfed by the swelling of the next moment]&f"
+				""
+				"&7[I should take every oportunity possible to scale as much as is possible]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "ae2:quantum_entangled_singularity"
+			id: "4FD48C7D4421186B"
+			rewards: [
+				{
+					id: "40F2F781C6779E38"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72F28908C017B3C3"
+					title: "等着？再加更多"
+					type: "checkmark"
+				}
+			]
+			title: "&c闲散之手让任务膨胀&7[Idle hands lets the task expand]&f"
+			x: 1.0d
+			y: 0.0d
+		}
+	]
+	title: " &6阶段 1&7[ Tier 1]&f"
+}

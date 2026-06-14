@@ -1,0 +1,28 @@
+{
+	chapter_groups: [
+		{
+			id: "6B3B606AC87356A0"
+			title: " &c通往虚无之路"
+		}
+		{
+			id: "73C709C7C69A1BB6"
+			title: " &6教程-教程"
+		}
+		{
+			id: "65E17C337454D8E2"
+			title: " &b配方缩放"
+		}
+		{
+			id: "1C682695BB4A0B06"
+			title: " &d自动化与你!"
+		}
+		{
+			id: "47E20928B684D853"
+			title: " &a化学与你!"
+		}
+		{
+			id: "5AA3D071C2D3B9FD"
+			title: " ?"
+		}
+	]
+}

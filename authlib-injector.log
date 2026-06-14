@@ -1,0 +1,4 @@
+Logging started at 2026-06-14T15:32:48.322265084Z
+[authlib-injector] [INFO] Version: 1.2.5
+[authlib-injector] [INFO] Authentication server: https://skin.blackyin.xyz/api/yggdrasil
+[authlib-injector] [INFO] Transformed [com.mojang.authlib.properties.Property] with [Yggdrasil Public Key Transformer]

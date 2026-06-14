@@ -1,0 +1,443 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_5__glowing_green"
+	group: "6B3B606AC87356A0"
+	icon: "mekanism:yellow_cake_uranium"
+	id: "30D659F3EEB7B307"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["57A3D76B7F9A031E"]
+			description: [
+				"你好!如果你在读这个,那说明你来早了!这个整合包还是&e开发中&r!这里的&a任务&f提供了开发意图的快速概述."
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			hide_until_deps_complete: true
+			icon: "nuclearcraft:uranium_rtg"
+			id: "15E201E7CE25E2A0"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0063D287229271ED"
+					title: "是时候分裂一些原子了"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15E201E7CE25E2A0"]
+			description: [
+				"核工反应堆固然不错,但一旦造好,它就只是静静地把物品转化为能量"
+				""
+				"计划中的新机制是&b中子轰击&r"
+				""
+				"在现实中,靠近&e强中子源&r(即反应堆核心)的材料,其原子核会&c与中子结合&r,变得不稳定并在仍处于反应堆物理结构内部时发生衰变.这会导致&c材料弱化,有时甚至变得具有放射性&r"
+				""
+				"&n这将如何转化为游戏玩法:&r"
+				"当反应堆处理完&a燃料&r后,内部组件(如棒、冷却器、石墨块等)将有几率转化为&e辐照版本&r"
+				""
+				"这些辐照方块将&c无法工作&r,&c不可破坏&r,但&n仍然可移动&r"
+				""
+				"这些辐照方块可以&e翻新&r,只需在旁边放置一种特殊液体以模拟现实中的冷却池"
+				""
+				"玩家的目标是设计你的反应堆,使其每个周期都能被&e掏空、更换并自动重启&r"
+				""
+				""
+				"&7[Nuclearcraft reactors are nice and all, but once you build one it just sits there converting items to power]&f"
+				""
+				"&7[The planned twist-up is a Neutron Bombardment mechanic ]&f"
+				""
+				"&7[In real life material close to heavy neutron sources (aka the heart of the reactor) are subject to having the neutrons combine with the nuclei of the atoms in said material, become unstable, and decay while still being part of the physical structure of the reactor. This leads to weakening of the material and in some cases becoming radioactive]&f"
+				""
+				"&7[How this will translate to gameplay:]&f"
+				"&7[When a reactor finishes processing fuel the internal components, rods, coolers, graphite blocks, ect will have a chance to convert to an irradiated version of themselves]&f"
+				""
+				"&7[These irradiated blocks will not function and be unbreakable, but still remain movable ]&f"
+				""
+				"&7[These irradiated blocks can be refurbished if a special liquid is placed next to them to replicate cooling pools irl]&f"
+				""
+				"&7[The goal as the player is to design your reactor in a way where per cycle it can be gutted, replaced, and rerun automatically]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "7A966108AC327A14"
+			tasks: [
+				{
+					id: "52F99E54B4A40852"
+					type: "checkmark"
+				}
+			]
+			title: "中子轰击&7[Neutron Bombardment]&f"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13E7A9A30CD0864B"]
+			description: [
+				"&b压缩&r将引入另一个贯穿始终的机制——&c物品衰变&r"
+				""
+				"计划模仿&a Vintage Story&r的方式实现,其中衰变时间与世界刻龄挂钩,以最小化实体滴答造成的卡顿"
+				""
+				"这里的相关性当然是:核材料不稳定,&n会&r &c在储存中腐烂&r,这意味着你的反应堆必须&b始终运行&r"
+				""
+				""
+				"&7[Compression will feature another overarching mechanic for item decay]&f"
+				""
+				"&7[The plan is to implement it similar to Vintage Story where decay time is tied to world tick age as a method to minimize lag from ticking entities]&f"
+				""
+				"&7[The relevance here is of course nuclear material is unstable and will rot away in storage meaning your reactors must be flowing at all times]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "5138DF291E95296A"
+			tasks: [
+				{
+					id: "37350931D0811382"
+					type: "checkmark"
+				}
+			]
+			title: "衰变!&7[Decay!]&f"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5138DF291E95296A"
+				"20A5420BEE6599AB"
+			]
+			description: [
+				"&d Corium&r 是一种在&c核反应堆灾难性熔毁&r中产生的液体"
+				""
+				"这个整合包追求自动化&b一切&r"
+				""
+				"我相信你知道这意味着什么,你很聪明,我相信你"
+				""
+				""
+				"&7[Corium is a liquid produced by melting down nuclear reactors in a catastrophic failure]&f"
+				""
+				"&7[This is a modpack about automating everything]&f"
+				""
+				"&7[I'm sure you know where this is going, you are smart, I believe in you]&f"
+			]
+			icon: "nuclearcraft:corium_bucket"
+			id: "2AFF7F1DA6E52A24"
+			tasks: [
+				{
+					id: "045BFB8E711A9D92"
+					type: "checkmark"
+				}
+			]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A966108AC327A14"]
+			description: [
+				"物理学研究通常需要元素的&e特定同位素&r,以更清晰地洞察潜在的核机制"
+				""
+				"生产同位素纯样品涉及要么&b轰击&r少量极纯材料,然后进行&b化学分离&r,要么像&c数十亿台离心机&r那样"
+				""
+				"&d第7级&r的聚变将是生产大量特定同位素的方法,但不会包含所有选项"
+				""
+				"&a核材料&r的情况略有不同,因为存在诸如&e气态六氟化铀膜分离&r等方法,这意味着&c\"糟糕\"的方法不会立刻适用于你需要大规模生产的东西"
+				""
+				"&b&n这也意味着chemlib将获得一个\"完整\"的元素周期表&r&r"
+				""
+				""
+				"&7[Physics research often requires specific isotopes of elements to gain clearer insights into underlying nuclear mechanisms]&f"
+				""
+				"&7[Production of isotopically pure samples involves either bombarding small samples of very pure material then undergoing chemical seperation, or like 11tybillion centrifuges]&f"
+				""
+				"&7[Fusion in Tier 7 will be the method to produce massive amounts of specific isotopes of material, but will not include the full selection]&f"
+				""
+				"&7[Nuclear material is a slightly different case due to methods such as gaseous uranium hexafluoide membrane seperation methods existing, meaning the \"terrible\" methods wont apply to the thing you need to scale right away]&f"
+				""
+				"&7[This also means chemlib will be getting a \"full\" periodic table]&f"
+			]
+			icon: "mekanism:isotopic_centrifuge"
+			id: "13E7A9A30CD0864B"
+			tasks: [
+				{
+					id: "1A45F9518CC0DCD1"
+					type: "checkmark"
+				}
+			]
+			title: "同位素分离&7[Isotopic Isolation]&f"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A966108AC327A14"]
+			description: [
+				"从翻新核组件中获得的材料将用于第5级的矿石线增益"
+				""
+				""
+				"&7[Material gathered from refurbished nuclear components will be used for Tier 5's ore-line boost]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "14F4CD294DB3A003"
+			tasks: [
+				{
+					id: "63664980888A8FAC"
+					type: "checkmark"
+				}
+			]
+			title: "辐照矿石&7[Irradiated Ore]&f"
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"13E7A9A30CD0864B"
+				"58AA75CF0D16F1FE"
+			]
+			description: [
+				"将&e核材料的单个原子&r附着到设计的有机化合物上,你就可以超精确地&a在你认为合适的地方送葬死亡&r!"
+				""
+				""
+				"&7[By attaching singular atoms of nuclear material to designed organic compounds you can be hyper selective about delivering death where you see fit!]&f"
+			]
+			icon: "nuclearcraft:neptunium_spallation_waste"
+			id: "62CF6ACDB44CE7F9"
+			tasks: [
+				{
+					id: "775782BAF3836BDE"
+					type: "checkmark"
+				}
+			]
+			title: "放射性药物&7[Radiopharmaceuticals]&f"
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["62CF6ACDB44CE7F9"]
+			description: [
+				"&e转基因生物的缩放器&r."
+				""
+				"如果一头小牛犊在发挥作用之前就被&a可怕的癌症&r杀死,那给它注入癌症有什么用？"
+				""
+				"制造核药摧毁癌症将极大提高存活几率,这样你就可以在对你&c有利&r的时候杀死它们."
+				""
+				""
+				"&7[A Scaler for GMO'd creatures.]&f"
+				""
+				"&7[What use is giving a baby cow horrific cancers if the cancers kill it before being useful?]&f"
+				""
+				"&7[Creating nuclear medicines to destroy cancer will dramatically improve survival chances so you can kill them when it benefits you specifically.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "6FA2CBB34F21FA35"
+			tasks: [
+				{
+					id: "7D6FE68370977DE8"
+					title: "癌症治疗"
+					type: "checkmark"
+				}
+			]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13E7A9A30CD0864B"]
+			description: [
+				"随着&e放射性示踪剂&r的出现,你可以一次性分析大片区域以定位资源.可以把它想象成&a GT矿脉扫描仪&r."
+				""
+				""
+				"&7[With the advent of radiotracers you can analyze very large areas at once to locate resources. Think of it like a GT Orescanner.]&f"
+			]
+			icon: "abyssal_decor:iron_dish"
+			id: "45E9C50C9AB0033D"
+			tasks: [
+				{
+					id: "740CC8A84B4ACF00"
+					title: "高级地质勘测"
+					type: "checkmark"
+				}
+			]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["13E7A9A30CD0864B"]
+			description: [
+				"也拼作 Caesium."
+				""
+				"锂提取中的微量元素.将会大量需要."
+				""
+				""
+				"&7[Also spelled Caesium.]&f"
+				""
+				"&7[Trace element from lithium extraction. Will be needed in bulk.]&f"
+			]
+			icon: "chemlib:cesium"
+			id: "7BC30300078A955C"
+			tasks: [
+				{
+					id: "3CA19667240F0EE0"
+					type: "checkmark"
+				}
+			]
+			title: "铯&7[Cesium]&f"
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7BC30300078A955C"]
+			description: [
+				"将&a结构组件&r样品嵌入放射性铯,可以进行&b结构分析&r并识别薄弱点."
+				""
+				"这将极大地帮助你精炼产品,并制造出更坚固可靠的材料."
+				""
+				""
+				"&7[By embeding samples of structural components with radioactive cesium you can perform structural analysis and identify weak points.]&f"
+				""
+				"&7[This will greatly aid in your ability to refine products and produce stronger more reliable materials.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "02B3557C8A7343FF"
+			tasks: [
+				{
+					id: "428D42F0CD919CDF"
+					type: "checkmark"
+				}
+			]
+			title: "铯-137 结构分析&7[Cesium-137 Structual Analysis]&f"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7BC30300078A955C"]
+			description: [
+				"这种特定风味的铯将让你最终制造出&e原子钟&r.这将是你在&c非常非常长的时间&r内最精确的计时装置."
+				""
+				""
+				"&7[This specific flavor of Cesium will allow you to finally produce Atomic Clocks. This will be your most accurate time-keeping piece for a very very long time.]&f"
+			]
+			icon: "minecraft:clock"
+			id: "0FCF9E9A808793A1"
+			tasks: [
+				{
+					id: "174BAF9C7835ED24"
+					type: "checkmark"
+				}
+			]
+			title: "铯-133 时钟&7[Cesium-133 Clocks]&f"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13E7A9A30CD0864B"]
+			description: [
+				"将普通的&e镍&r暴露在高中子通量环境下可将其转化为&e镍-63&r."
+				""
+				"当将其夹在某些材料之间时,可以制造出一种&a电池&r,以&b易于屏蔽且持久耐用&r的方式利用该镍的衰变."
+				""
+				"这使其非常适合那些难以更换电池且需要运行&c极长时间&r的应用场景."
+				""
+				""
+				"&7[Exposing standard nickel to a high neutron flux environment can convert it to nickel-63. ]&f"
+				""
+				"&7[Which when sandwiched between certain materials can create a battery feeding off the decay of that nickel in a way that is easily shielded and long lasting.]&f"
+				""
+				"&7[This makes it ideal for applications where servicing a battery is difficult and needs to function for very long periods of time.]&f"
+			]
+			icon: "sophisticatedbackpacks:battery_upgrade"
+			id: "176AE869399CA4F5"
+			tasks: [
+				{
+					id: "3CA1A8CB0ABD42B1"
+					type: "checkmark"
+				}
+			]
+			title: "贝塔伏特电池&7[Betavoltaic Batteries]&f"
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7A966108AC327A14"]
+			description: [
+				"将&e高放射性物质&r放在一个圆形花园的中心,你可以基本上疯狂触发植物、动物甚至微生物的&a突变随机数生成&r,以获得独特且&e工业相关&r的东西."
+				""
+				"自然,这种辐射源会&c衰变&r,产物往往&c不育&r,因此这两个方面都需要自动化和持续维持."
+				""
+				""
+				"&7[By placing a highly radioactive substance in the center of a circular garden you can essentially spam the mutation rng on plants, animals, or even microbes to get something unique and industrially relevant.]&f"
+				""
+				"&7[Naturally this radiation source will decay and the products tend to be sterile so both aspects will need to be automated and sustained.]&f"
+			]
+			icon: "mekanism:radioactive_waste_barrel"
+			id: "211A3228ECE3C96F"
+			tasks: [
+				{
+					id: "1DAD8CE15A04C1D7"
+					type: "checkmark"
+				}
+			]
+			title: "原子花园&7[The Atomic Garden]&f"
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["13E7A9A30CD0864B"]
+			description: [
+				"你以为提纯化合物已经很麻烦了？&e它还会更糟!&r"
+				""
+				"&a真正的核科学&r往往需要&e同位素纯&r的元素样品.这意味着chemlib列表将被&d大幅扩展,包含每种元素的所有同位素&r."
+				""
+				"&c是时候面对真正的元素周期表了&r."
+				""
+				""
+				"&7[You thought purifying your compounds was a pain? Well it gets worse!]&f"
+				""
+				"&7[Proper nuclear science often needs samples of elements that are isotopically pure. This means the chemlib list will be massively expanded to include every isotope of every element.]&f"
+				""
+				"&7[Time to face the true periodic table.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "20A5420BEE6599AB"
+			tasks: [
+				{
+					id: "4B0DC964E4006D8C"
+					type: "checkmark"
+				}
+			]
+			title: "轰击科学&7[Bombardment Science]&f"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7A966108AC327A14"]
+			description: [
+				"核反应堆的副产品."
+				""
+				"&a第一个人造元素&r."
+				""
+				"有许多独特的用途,当重新投入你的工厂时会有所帮助."
+				""
+				""
+				"&7[A byproduct of nuclear reactors.]&f"
+				""
+				"&7[First ever synthetic element discovered.]&f"
+				""
+				"&7[Has many unique use-cases that will aid your factory when fed back in.]&f"
+			]
+			icon: "chemlib:technetium"
+			id: "58AA75CF0D16F1FE"
+			tasks: [
+				{
+					id: "75673F3A87210677"
+					type: "checkmark"
+				}
+			]
+			title: "锝&7[Technetium]&f"
+			x: 0.5d
+			y: -1.0d
+		}
+	]
+	subtitle: ["拧转龙尾"]
+	title: " &6阶段 5&b - 荧荧绿意"
+}

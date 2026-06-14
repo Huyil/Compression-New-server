@@ -1,0 +1,41 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:pure_iron_dust"
+      },
+      {
+        "item": "nyagibits_bytes:pure_iron_dust"
+      },
+      {
+        "item": "nyagibits_bytes:pure_iron_dust"
+      },
+      {
+        "item": "nyagibits_bytes:pure_iron_dust"
+      },
+      {
+        "item": "chemlib:chromium"
+      },
+      {
+        "item": "chemlib:chromium"
+      },
+      {
+        "item": "chemlib:chromium"
+      },
+      {
+        "item": "chemlib:chromium"
+      },
+      {
+        "item": "chemlib:silicon"
+      },
+      {
+        "item": "chemlib:phosphorus"
+      }
+    ],
+    "results": [
+      {
+        "count": 4,
+        "item": "nyagibits_bytes:mix_steel_stainless"
+      }
+    ]
+  }

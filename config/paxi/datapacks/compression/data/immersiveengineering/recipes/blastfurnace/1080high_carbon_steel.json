@@ -1,0 +1,10 @@
+{
+    "type":"immersiveengineering:blast_furnace",
+    "input":{
+        "item":"nyagibits_bytes:billet_1080"
+            },
+        "result":{
+            "item":"nyagibits_bytes:billet_blasted_1080"
+                 },"slag":{
+                        "item":"chemlib:carbon_dust"
+                          },"time":12000}

@@ -1,0 +1,334 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_4__deoxyribonucleic_acid"
+	group: "6B3B606AC87356A0"
+	icon: {
+		Count: 1
+		id: "patchouli:guide_book"
+		tag: {
+			"patchouli:book": "alchemistry:alchemistry_book"
+		}
+	}
+	id: "02408EBC47E43AD8"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7BCAB430B974B009"]
+			description: [
+				"你好!如果你看到这条消息,说明你来早了!整合包还在&e开发中&r!这里的&a任务&r只是为开发者提供快速概览"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			hide_until_deps_complete: true
+			icon: "biomancy:flesh_bits"
+			id: "6BC5E6AD744988DD"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0238085D23E68C39"
+					title: "完全可以理解的恐怖"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BC5E6AD744988DD"]
+			description: [
+				"早期基因编辑技术很大一部分依赖于&a病毒和细菌&r来将基因片段注入植物"
+				""
+				"第四阶段早期的大量工作将涉及它们的培养、复制和修改"
+				""
+				""
+				"&7[A large portion of early gene editing technology relies on viruses and bacteria to inject gene segments into plants]&f"
+				""
+				"&7[A massive portion of early Tier 4 will involve their cultivation, replication, and modification]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "4B6C9F6092F50AF1"
+			tasks: [
+				{
+					id: "350644FFEFD22F79"
+					type: "checkmark"
+				}
+			]
+			title: "病毒学 \\ 细菌&7[Virology \\ Bacteria]&f"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B6C9F6092F50AF1"]
+			description: [
+				"&a植物&r将是你基因改造的首批受害者"
+				""
+				"某些种类的细菌可以强行将质粒插入植物细胞以改变其行为,自然,这一过程可以被改变"
+				""
+				""
+				"&7[Plants will be the first victims of your genetic tinkering]&f"
+				""
+				"&7[Certain species of bacteria can forcefully insert plasmids into plant cells to alter their behavior, and naturally this process can be changed]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "0BA4FA2C07E7E89C"
+			tasks: [
+				{
+					id: "4A49C58A22844AAC"
+					type: "checkmark"
+				}
+			]
+			title: "植物修改&7[Plant Modification]&f"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0BA4FA2C07E7E89C"]
+			description: [
+				"&b&d神秘农业&f&r将成为第四阶段的矿石缩放方案"
+				""
+				"该模组不会是一个无限资源消耗点,它将拥有自己的&a自定义系统&r并与&b气动工艺&r连接"
+				""
+				"种子&c不会&r从作物中复制,必须持续制作,因为植物是&c不育的&r"
+				""
+				"作物的生长将在&e\"模拟气候\"&r腔室中进行,涉及&e压力、温度、大气和营养物质&r"
+				""
+				"任何一项条件失败都会导致植物死亡或机器&c快速意外解体&r"
+				""
+				""
+				"&7[Mystical Agriculture will be the tier 4 ore-scaling]&f"
+				""
+				"&7[This mod will not be an infinite resource sink and will have its own custom system bridging to pneumaticcraft]&f"
+				""
+				"&7[The seeds will not be replicatable from the crops and must be made continuously as the plants are sterile]&f"
+				""
+				"&7[The growth of the crops will be in a \"simulated climate\" chamber involving pressure, temperature, atmosphere, and nutrients]&f"
+				""
+				"&7[Failing any of these conditions will result in either the plant dying or a rapid unscheduled dissassembly of the machine]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "3DE5749C16D38249"
+			tasks: [
+				{
+					id: "0D6E89582A4A064B"
+					type: "checkmark"
+				}
+			]
+			title: "&d神秘农业&f&7[Mystical Agriculture]&f"
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0BA4FA2C07E7E89C"
+				"3DE5749C16D38249"
+			]
+			description: [
+				"https://bmcbiotechnol.biomedcentral.com/articles/10.1186/s12896-018-0495-1"
+				""
+				"鸡可以被基因编辑来制作&e药物&r!就好像鸡在《我的世界》里被虐待得还不够似的"
+				""
+				""
+				"&7[https://bmcbiotechnol.biomedcentral.com/articles/10.1186/s12896-018-0495-1]&f"
+				""
+				"&7[Chickens can be gene edited to make drugs! As if chickens arnt abused enough in minecraft]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "4966D19B92DAF730"
+			tasks: [
+				{
+					id: "4E8BDF7BEEA55247"
+					type: "checkmark"
+				}
+			]
+			title: "鸡蛋公司&7[Egg.Inc]&f"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4966D19B92DAF730"]
+			description: [
+				"如何在不破坏游戏的情况下缩放动物和生物掉落物？给它们&e可怕的基因畸形!&r"
+				""
+				"你将能够为&e幼年动物&r制造&e病毒载体&r,它们长大后将成为外观极其诡异的动物,专门产出一种或两种掉落物"
+				""
+				"这些特性&c不可遗传&r,因此需要源源不断的幼年动物来维持"
+				""
+				"除了对幼年动物进行修改外,合子链\\\\\\\\植入将实现&b批量生产修改生物&r"
+				""
+				"修改后的动物需要&e特殊饮食&r和&e持续的医疗维护&r才能存活足够长的时间以供屠宰"
+				""
+				""
+				"&7[How to scale animal and mob products without killing my game? You give them horrible genetic deformities!]&f"
+				""
+				"&7[You will gain the capacity to produce viral vectors for baby animals that, once grown up, will result in extremely visually messed up animals that specialize in a drop or two]&f"
+				""
+				"&7[These traits are not heritable and thus will require a fresh stream of baby animals to maintain]&f"
+				""
+				"&7[Beyond modification of baby animals a zygote chain \\\\ implantation will enable mass produced modified life]&f"
+				""
+				"&7[Modified animals will require special diets and constant medical upkeep to keep alive long enough to be butchered ]&f"
+			]
+			icon: "farmersdelight:minced_beef"
+			id: "6C53A12D983F4273"
+			tasks: [
+				{
+					id: "09DE161FE051E480"
+					type: "checkmark"
+				}
+			]
+			title: "动物修改&7[Animal Modification]&f"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6C53A12D983F4273"
+				"6F6021449AD3CF86"
+				"23222F6C5ECEE7D0"
+			]
+			description: [
+				"具体实现细节尚未确定,但&c恐怖&r仍在继续"
+				""
+				""
+				"&7[Implementation specifics are yet to be decided, but the horrors continue]&f"
+			]
+			icon: "biomancy:bio_forge"
+			id: "7F97CAFFEC07F149"
+			tasks: [
+				{
+					id: "3C19B9DC1A407C52"
+					type: "checkmark"
+				}
+			]
+			title: "进入生物操控&7[Into Biomancy]&f"
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F97CAFFEC07F149"]
+			description: [
+				"&4恐怖在增长.&r"
+				""
+				"&43个模组以恶心的和谐共舞.&r"
+				""
+				"&7(因包含重大剧透元素,无更多信息)&r"
+				""
+				""
+				"&7[The horrors grow.]&f"
+				""
+				"&7[3 Mods dancing in a disgusting harmony.]&f"
+				""
+				"&7[(No information due to major spoiler element)]&f"
+			]
+			icon: "minecraft:sculk"
+			id: "57A3D76B7F9A031E"
+			tasks: [
+				{
+					id: "36E7FF0BF97DD0DF"
+					type: "checkmark"
+				}
+			]
+			title: "秘密最后一步&7[Secret Last Step]&f"
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C53A12D983F4273"]
+			description: [
+				"对生命的改造需要理解&e理性药物设计&r和&e基因工程技艺&r"
+				""
+				"对不同&e器官系统&r、&e干细胞培养&r的动物研究,以及往往残忍的实验,是深入理解分子机制和生命奥秘所必需的"
+				""
+				"这意味着,没错,我们将深入生物研究的阴暗面,涉及&c诱发的癌症、光遗传学大脑操控、胎儿组织来源的细胞&r,以及各种令人道德上头皮发麻的科学.这个整合包不会淡化科学"
+				""
+				"总之,谁想给狗装上&c&b&e&ai&bn &d&c&a&en&e&c&ae&b&r&r？"
+				""
+				""
+				"&7[Modification of life will require an understanding of rational drug design and genetic engineering technologies]&f"
+				""
+				"&7[Animal research involving different organ systems, stem cell culturing, and often cruel experiments are needed to gain a deep understanding of molecular machinery and what makes life tick]&f"
+				""
+				"&7[Which means yes, we will be diving into the research side of biology involving generated cancers, optogenetic brain manipulation, fetal tissue derived cell sources, and all sorts of morally toe curling science. This pack will not lessen the science ]&f"
+				""
+				"&7[Anyways who wants to give dogs brain cancer?]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "23222F6C5ECEE7D0"
+			tasks: [
+				{
+					id: "2E2E4927CCE519E5"
+					type: "checkmark"
+				}
+			]
+			title: "基因药物学&7[Genetic Pharmaceuticals]&f"
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6C53A12D983F4273"]
+			description: [
+				"这里饥饿值不存在了,食物配方可以变得和现实生活一样&c复杂得可怕&r!"
+				""
+				"食物将用于三件事:"
+				""
+				"&b即时&a痊愈&f\\\\\\\\ 对玩家的增益效果"
+				""
+				"&a村民交易"
+				""
+				"&b转基因动物的饲料"
+				""
+				""
+				"&7[With hunger not being a thing here, food recipes can be just as horribly complicated as real life!]&f"
+				""
+				"&7[Food will exist for 3 things:]&f"
+				""
+				"&7[Instant healing \\\\ buffs for the player]&f"
+				""
+				"&7[Villager Trading]&f"
+				""
+				"&7[Feedstock for modified animals]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "6F6021449AD3CF86"
+			tasks: [
+				{
+					id: "02D89F1456C96460"
+					type: "checkmark"
+				}
+			]
+			title: "食物&7[Food]&f"
+			x: -4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["57A3D76B7F9A031E"]
+			description: [
+				"你不会以为众神造个监狱却不装什么&c安保系统&r吧？"
+				""
+				"远处传来一阵令人不安的空气排开声……感觉&9变冷&r了……"
+				""
+				""
+				"&7[You didn't think the gods would create a prison without some sort of security system right?]&f"
+				""
+				"&7[In the distance you hear an alarming amount of air displaced.... It's getting colder....]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "chemlib:carbon_dioxide"
+			id: "2038DA8753EFBD01"
+			tasks: [
+				{
+					id: "1AD4D11E9B1BFDD0"
+					type: "checkmark"
+				}
+			]
+			title: "一场……Boss战？&7[A... Bossfight?]&f"
+			x: -7.0d
+			y: 1.0d
+		}
+	]
+	subtitle: ["生命即运动中的化学"]
+	title: " &6阶段 4&b - 脱氧核糖核酸"
+}

@@ -1,0 +1,276 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_9__looking_up"
+	group: "6B3B606AC87356A0"
+	icon: "minecraft:firework_rocket"
+	id: "293D11FE9470BC37"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1C225FA55CDFFC14"]
+			description: [
+				"你好!如果你正在读这个,那说明你来早了!整合包仍在&e开发中&r!&a任务&f 此处仅快速概述开发意图"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			id: "13ABA16FBB63A831"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0F512E7B5C6681BE"
+					item: "abyssal_decor:telescope_bottom"
+					type: "item"
+				}
+			]
+			title: "&c&a自然&f 的现实本质&7[The Nature of Reality]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AEF41DA549839C8"]
+			description: [
+				"专门用于辐射探测的仪器"
+				""
+				""
+				"&7[Instruments specialized in radiation detection]&f"
+			]
+			id: "3490E3BE0AC60DF6"
+			tasks: [
+				{
+					id: "7701B4F88C54678F"
+					item: "compactmachines:wall"
+					type: "item"
+				}
+			]
+			title: "同步加速器辐射探测器&7[Synchatron Radiation Detector]&f"
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3490E3BE0AC60DF6"]
+			description: [
+				"引力波观测站"
+				""
+				""
+				"&7[Gravitational wave observatories]&f"
+			]
+			id: "47DC6CAD43AFB0EB"
+			tasks: [
+				{
+					id: "32ABE940E3FB9001"
+					item: "compactmachines:wall"
+					type: "item"
+				}
+			]
+			title: "LIGO/VIRGO&7[LIGO/VERGO]&f"
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13ABA16FBB63A831"]
+			description: [
+				"这该死的地方自我循环.&c我&r需要了解更多关于实际底层结构的信息,才有可能突破."
+				""
+				""
+				"&7[This damn place loops in on itself. I need to learn more about the actual underlying structure if there is any hope of breaking through.]&f"
+			]
+			icon: "nyagibits_bytes:flake"
+			id: "452107C0B1FFC999"
+			tasks: [
+				{
+					id: "521E277BF145006D"
+					type: "checkmark"
+				}
+			]
+			title: "研究牢笼&7[Studying The Cage]&f"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["452107C0B1FFC999"]
+			description: [
+				"别无选择,只能加大工厂规模.在这里科学才是唯一重要的东西."
+				""
+				""
+				"&7[No choice but to amp up the factory more. Science is the only thing that matters here.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "0214702CEB20020B"
+			tasks: [
+				{
+					id: "4E2F4C9FD6B6932A"
+					type: "checkmark"
+				}
+			]
+			title: "天体物理-ish&7[Astrophysicsish]&f"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0214702CEB20020B"
+				"4AEF41DA549839C8"
+			]
+			description: [
+				"这些天体似乎都位于六边形内……那&b两个&r家伙肯定没蠢到给我这么充足的素材吧？……"
+				""
+				""
+				"&7[The celestial bodies seem to be within the hexagons.... Surely those two were not stupid enough to give me such ample material right?....]&f"
+			]
+			icon: "botania:tiny_planet_block"
+			id: "5458EE5AAA498F80"
+			tasks: [
+				{
+					id: "34D9F69EAE96DEBF"
+					type: "checkmark"
+				}
+			]
+			title: "行星和恒星？&7[Planets and Stars?]&f"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0214702CEB20020B"]
+			description: [
+				"&e阿雷西博&r - &7射电&r"
+				"&bALMA&r - &7微波&r"
+				"&a韦伯&r - &7红外&r"
+				"&dNGR&r - &7可见光&r"
+				"&cEUVST&r - &7紫外&r"
+				"&f钱德拉&r - &7X射线&r"
+				"&9FGST&r - &7伽马射线&r"
+				""
+				""
+				"&7[Arecibo - Radio]&f"
+				"&7[ALMA - Microwave]&f"
+				"&7[Webb - Infrared]&f"
+				"&7[NGR - Visible]&f"
+				"&7[EUVST - Ultraviolet]&f"
+				"&7[Chandra - Xrays]&f"
+				"&7[FGST - Gammarays]&f"
+			]
+			icon: "xkdeco:telescope"
+			id: "4AEF41DA549839C8"
+			tasks: [
+				{
+					id: "05DF0D9ACF284C5A"
+					type: "checkmark"
+				}
+			]
+			title: "巨型望远镜&7[Big Ass Telescopes]&f"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5458EE5AAA498F80"]
+			description: [
+				"[私人开发备注]"
+				""
+				""
+				"&7[[Private Dev Note]]&f"
+			]
+			icon: "create:cardboard"
+			id: "475C33429982B343"
+			tasks: [
+				{
+					id: "2D3AC2BB803150AD"
+					type: "checkmark"
+				}
+			]
+			title: "等等……&7[Wait...]&f"
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4AEF41DA549839C8"
+				"47DC6CAD43AFB0EB"
+			]
+			description: [
+				"在&k循环点&r之前进行引爆,以扫描回响寻找线索"
+				""
+				""
+				"&7[Detonations done before the loop point to scan reverberations for any hints]&f"
+			]
+			icon: "nuclearcraft:plutonium_rtg"
+			id: "5E9FDFCC7B1B985F"
+			tasks: [
+				{
+					id: "605F43CE6A0008E4"
+					type: "checkmark"
+				}
+			]
+			title: "违反外层空间条约&7[Violating the Outer Space Treaty]&f"
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5E9FDFCC7B1B985F"]
+			description: [
+				"高层大气中的灭世级爆炸.极端污染."
+				""
+				""
+				"&7[World ending explosions in the upper atmosphere. Extreme pollution]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "2E78DB96F929A4D7"
+			tasks: [
+				{
+					id: "084336A05AE3F4D1"
+					type: "checkmark"
+				}
+			]
+			title: "升级热核烟花&7[Escalating Thermonuclear Fireworks]&f"
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2E78DB96F929A4D7"
+				"452107C0B1FFC999"
+			]
+			description: [
+				"[私人开发备注]"
+				""
+				""
+				"&7[[Private Dev Note]]&f"
+			]
+			icon: "abyssal_decor:starlight"
+			id: "387A966943C84448"
+			tasks: [
+				{
+					id: "0BB89B2F8EB56974"
+					type: "checkmark"
+				}
+			]
+			title: "天堂流星&7[Heaven Meteor]&f"
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["387A966943C84448"]
+			description: [
+				"[私人开发备注]"
+				""
+				""
+				"&7[[Private Dev Note]]&f"
+			]
+			icon: "yuushya:strawberry_milk"
+			id: "2BCDCF44DD6E2703"
+			tasks: [
+				{
+					id: "7E3AF1337EC558DC"
+					type: "checkmark"
+				}
+			]
+			title: "一根不可能长的吸管&7[An Impossibly Long Straw]&f"
+			x: -3.5d
+			y: 4.0d
+		}
+	]
+	subtitle: ["一切有形终将腐朽.."]
+	title: " &6阶段 9&b - 向外观望"
+}

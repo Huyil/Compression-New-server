@@ -1,0 +1,8 @@
+{
+    "type":"minecraft:stonecutting",
+    "ingredient":{
+        "item": "nyagibits_bytes:ball_plastic_ii"
+        },
+            "result": "yuushya:venetian_blinds",
+            "count":1
+        }

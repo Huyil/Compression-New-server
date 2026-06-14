@@ -1,0 +1,3824 @@
+{
+	autofocus_id: "12057422FF5BBB46"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6tier_0"
+	group: "73C709C7C69A1BB6"
+	icon: "ae2:energy_acceptor"
+	id: "3132E1AF7B578CC7"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1D8A454B0BE4AF89"]
+			description: [
+				"请注意,教程将不会介绍如何实现内部沉思系统已展示的机械动力自动化.这些标签页专为整合包特定的瓶颈点设计."
+				""
+				""
+				"&7[As a note, the tutorials won't go over how to do create automations that the internal ponder system is able to show. These tabs are for pack specific choke points]&f"
+			]
+			icon: "create:goggles"
+			id: "18F5C12EAF8B07CB"
+			subtitle: "沉思于宝珠&7[Ponder the orb]&f"
+			tasks: [
+				{
+					id: "70AF4FB1D571ED33"
+					title: "[W] 沉思!"
+					type: "checkmark"
+				}
+			]
+			title: "[W] 沉思!&7[[W] To Ponder!]&f"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["147F646960AE4EBE"]
+			description: [
+				"本任务标签页旨在深入探讨&d\"空无之路\"&r主线任务.如果你经验丰富,或愿意稍微动动脑筋,这些任务完全可以忽略.但如果你感到迷茫或不知如何进展,&a那么这就是为你准备的!&r"
+				""
+				"{@pagebreak}"
+				"除本任务外,不会奖励任何浆果(&b外部任务除外)&r,但你会获得所需的全部背景和信息.&e原版机制将被解释&r,我们不会假设你已经了解."
+				""
+				"最终,大多数内容都将创建沉思,以减少对频繁翻阅任务书的依赖,但这仍在进行中."
+				""
+				"{@pagebreak}"
+				"&c本组任务也打破了主线&n叙事驱动&r&c的特点,包含&n&l&o刻意的误导&r&c."
+				""
+				"&4如果你想避开这些任务&c,&n只有本说明的初始任务会提供一个可领取的浆果&r&c."
+				""
+				"&e你已被警告."
+				""
+				""
+				"&7[This tab of quests is designed to really get into the weeds with the main \"Path To Null\" quest line. These quests are entirely ignorable if you are experienced or are willing to scramble your brains a bit but for anyone feeling lost or unsure how to progress this is for you!]&f"
+				""
+				"&7[{@pagebreak}]&f"
+				"&7[No berries will be rewarded (outside of this one quest) but you will be provided with as much context and information as needed. Vanilla mechanics will be explained, no knowledge assumptions will be made.]&f"
+				""
+				"&7[Eventually ponders will be created for most things to reduce reliance on tabbing into the quest book but that is an ongoing project.]&f"
+				""
+				"&7[{@pagebreak}]&f"
+				"&7[This set of quests also breaks from the story driven nature of the main line, including lintentional misdirection. ]&f"
+				""
+				"&7[If you wish to avoid these quests, only the introductory quest for this one read-me will have a berry to claim. ]&f"
+				""
+				"&7[You have been warned.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "botania:white_shiny_flower"
+			id: "12057422FF5BBB46"
+			rewards: [
+				{
+					id: "13A0AF4994FE63FA"
+					item: "nyagibits_bytes:tier_zero_strawberry"
+					type: "item"
+				}
+			]
+			size: 2.0d
+			subtitle: "请耐心阅读至末尾 <3&7[Please read till the end <3]&f"
+			tasks: [
+				{
+					id: "2A1C0BE6E27EF35F"
+					title: "&b你可以的"
+					type: "checkmark"
+				}
+			]
+			title: "&d&a教程&f&7[The Tutorial-Tutorial]&f"
+			x: 0.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["18F5C12EAF8B07CB"]
+			description: [
+				"你做出了第一个&e&a白雏菊&f!&r 太棒了!但它的确很慢……"
+				""
+				"如果你遇到这种情况,请记住:这个世界很&d大&r,你完全可以&b多造几个&r."
+				""
+				""
+				"&7[You made your first Pure Daisy! Horray! But it sure is awfully slow..]&f"
+				""
+				"&7[If you find yourself in this situation just remember: the world is big, you can simply make more of them]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "botania:overgrowth_seed"
+			id: "4BE7C54B1F7E2DBB"
+			subtitle: "更多更多更多&7[More More MORE]&f"
+			tasks: [
+				{
+					id: "34299759064CD574"
+					title: "还有,别忘了,规模!"
+					type: "checkmark"
+				}
+			]
+			title: "规模规模规模!&7[Scale Scale Scale!]&f"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["10A6343D18D3A913"]
+			description: [
+				"你可能想在这个阶段避开搭建树木农场.但在这个整合包中,不要向这种诱惑屈服.无一例外,&d所有东西都需要大规模生产&r.养成一种心态:当&e一种新材料被引入生产链时&r,就要考虑大规模采集或生成."
+				""
+				"就像你的第一种可收集资源&e木材&r一样,也许值得寻找那些能产出特别大树苗的树种."
+				""
+				""
+				"&7[You may be tempted to avoid setting up a tree plot this early on. Do not give in to such temptations in this modpack. Without exception everything will be needed at scale. Get into the mindset when a new material is introduced to the chain to look to large scale collection or generation]&f"
+				""
+				"&7[In theme with your first collectable, wood, it may be worth looking for especially large tree yielding saplings]&f"
+			]
+			icon: "biomeswevegone:willow_sapling"
+			id: "21625928069FF7FA"
+			subtitle: "&d夸克&f 小号树很适合做这个&7[Quark Trumpet trees are nice for this]&f"
+			tasks: [
+				{
+					id: "1CC98EA7493C4FF2"
+					title: "或者做吧,I'm又不是你爸妈"
+					type: "checkmark"
+				}
+			]
+			title: "不要逃避自动化农场!&7[Do Not Avoid Farms!]&f"
+			x: 0.0d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"7182388FCC361CB0"
+				"322E8B40B0197798"
+				"02B7D7FBFBAF0412"
+			]
+			description: [
+				"前期等待甘蔗生长相当烦人,而且会在服务器上软锁进度.所以现在前期纸张只需要树皮!&b我建议一次做63个批次&r."
+				"{@pagebreak}"
+				"切菜板也可以用&n发射器&r&a自动化&r:"
+				""
+				"{image:compression:textures/quests/cutting_board_example.png width:154 height:81 align:center}"
+			]
+			icon: "farmersdelight:tree_bark"
+			id: "1E28F7EFBEC2EC36"
+			subtitle: "需要切菜板"
+			tasks: [
+				{
+					id: "7FA2D464D11AA7F3"
+					title: "哈哈,狗才这么说,汪汪,哈"
+					type: "checkmark"
+				}
+			]
+			title: "剥原木"
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"7182388FCC361CB0"
+				"322E8B40B0197798"
+			]
+			description: [
+				"熔炉太慢？你有没有想过……&d多造几个&r？"
+				""
+				""
+				"&7[Furnace taking forever? Have you considered simply making more?]&f"
+			]
+			icon: "minecraft:furnace"
+			id: "27A36AE6319647D5"
+			subtitle: "Minecraft有一个神奇的特性:你可以放置不止一个方块,这很了不起&7[Minecraft has this magical thing where you can place more than 1 thing down, it's awesome]&f"
+			tasks: [
+				{
+					id: "70CA2F3BB925A06C"
+					title: "还有别忘了种树场来产木炭"
+					type: "checkmark"
+				}
+			]
+			title: "超级熔炉&7[Supa' Smelter]&f"
+			x: 1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1E28F7EFBEC2EC36"]
+			description: [
+				"此时对纸的需求极低,仅用于砂纸.&b一两组纸应该足够舒适地用到你能自动化生产的时候了."
+				""
+				""
+				"&7[Paper demand at this point is extremely low and only needed for sand paper. A stack or two of paper should last very comfortably up until you can automate it]&f"
+			]
+			icon: "minecraft:paper"
+			id: "0DBAF3F8573D1C7D"
+			subtitle: "满是木刺&7[Full of splinters]&f"
+			tasks: [
+				{
+					id: "707FE4FA1714CEDD"
+					title: "把它折成纸飞机,别,别扔向那两个人——"
+					type: "checkmark"
+				}
+			]
+			title: "严格来说可食用&7[Technically Edible]&f"
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["27A36AE6319647D5"]
+			description: [
+				"活石需要两次熔炼圆石？是时候把你的熔炉数量加倍,圆石产量也加倍了 ;)"
+				""
+				""
+				"&7[Living rock needs twice smelted cobble? Guess it's time to twice up your furnaces and twice up your cobble ;)]&f"
+			]
+			icon: "minecraft:smooth_stone"
+			id: "036E9DF57584653C"
+			subtitle: "现阶段只需两个熔炉和几个漏斗即可&7[Just use 2 furnaces and some hoppers at this stage]&f"
+			tasks: [
+				{
+					id: "1743F4C83B6774BC"
+					title: "一次多做点,行不？"
+					type: "checkmark"
+				}
+			]
+			title: "一次性批量处理,痛苦更少&7[If you do a lot at once, it sucks less]&f"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["036E9DF57584653C"]
+			description: [
+				"你的第一把漂亮的多用工具"
+				""
+				"现在,在你匆匆跑去用到它坏掉之前,&a建议用这把工具再囤积几把工具&r,以防万一,你懂的."
+				""
+				"&dShift &a右击改变&f模式"
+				""
+				""
+				"&7[Your first beautiful aiot]&f"
+				""
+				"&7[Now, before you scurry off and use it until failure it is recommended to use this tool to help you stock up a few more tools, just in case yaknow]&f"
+				""
+				"&7[Shift Right-click to change modes]&f"
+			]
+			icon: {
+				Count: 1
+				id: "aiotbotania:livingrock_aiot"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "02B7D7FBFBAF0412"
+			subtitle: "你也可以粉碎多用工具&7[You can also crush the AIOT]&f"
+			tasks: [
+				{
+					id: "55EB901377A47920"
+					title: "这玩意儿看着像战斗通行证"
+					type: "checkmark"
+				}
+			]
+			title: "你会用上一段时间&7[You will use this for a while]&f"
+			x: 0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0DBAF3F8573D1C7D"]
+			description: [
+				"手持一个物品,另一只手拿着&d砂纸&r,就可以……嗯,打磨(动词)该物品."
+				""
+				""
+				"&7[By placing an item in hand and sand paper in the other hand you can well.. sand (verb) the item]&f"
+			]
+			icon: {
+				Count: 1
+				id: "create:sand_paper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "342544B909351001"
+			subtitle: "这里已加强!&7[It's buffed here!]&f"
+			tasks: [
+				{
+					id: "2445212A48348148"
+					title: "打磨方块真的让动画变得一塌糊涂,笑死"
+					type: "checkmark"
+				}
+			]
+			title: "啊呜啊呜啊呜——等等不对……&7[Omnomnom- wait no thats not..]&f"
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["342544B909351001"]
+			description: [
+				"一张砂纸大约可以打磨出&e32个磨制石."
+				""
+				"我建议一次制作&b一两组&d磨制活石&r."
+				""
+				""
+				"&7[A singular sand paper is able to yield about 32 polished stones. ]&f"
+				""
+				"&7[I'd recommend making a stack or two of Polished Livingrock at a time]&f"
+			]
+			icon: "botania:polished_livingrock"
+			id: "21EBC179B83DE39D"
+			subtitle: "移动石头&7[Shmove Stone]&f"
+			tasks: [
+				{
+					id: "5722504F0BC5FACB"
+					title: "你大概能像冰壶一样推这个"
+					type: "checkmark"
+				}
+			]
+			title: "第一目平滑度&7[1 grit smoothness]&f"
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["02B7D7FBFBAF0412"]
+			description: [
+				"铁!&c我等不及每个模组都要用七万亿个铁了."
+				""
+				"前期铁的两种主要来源是&b铁巨石&r,或在主要撞击坑中发现的&e块状碳金属岩&r."
+				""
+				"&7更多关于巨石的信息请参见&b配方规模&r&7 > &a矿石线&r&7."
+				""
+				""
+				"&7[Iron! I can't wait for every mod to use 7 trillion of it]&f"
+				""
+				"&7[Your two main sources of iron early on will be from Iron Boulders or the bulk Agglomerated Carbo-Metallic Rock found in the main impact crater.]&f"
+				""
+				"&7[More info on boulders under Recipe Scaling > Ore Line.]&f"
+			]
+			icon: "minecraft:iron_ingot"
+			id: "1800AA593EB0F020"
+			subtitle: "这不是铁锭吗——这个双关语行不通,算了&7[Isn't It Iron Ing- The pun doesn't work the same way never mind]&f"
+			tasks: [
+				{
+					id: "33ED2F956DA3DD2B"
+					title: "弑星者……"
+					type: "checkmark"
+				}
+			]
+			title: "最稳定的元素&7[The most stable element]&f"
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"21EBC179B83DE39D"
+				"02B7D7FBFBAF0412"
+				"1800AA593EB0F020"
+				"342544B909351001"
+			]
+			description: [
+				"&b蚀刻活木!&r虽然原材料很便宜,但微观合成相当繁琐."
+				""
+				"为了帮助前期发展,建议&e批量&r制作这些材料,并且&e批量&r制作组件."
+				""
+				"&a什么是\"批量？\"&r,基本上就是不要只做够一个物品的量,而是做够一组备用."
+				"{@pagebreak}"
+				"如果你想速通到&d24台动力组装机&r&e(手动使用的最小数量)&r,在&c零基础设施或自动化&r的情况下,需要&b14个蚀刻活木&r.考虑到&a齿轮箱&r的用途,瞄准一组(64个)是明智的."
+				""
+				""
+				"&7[Etched Living Wood! While the raw components are very cheap it is rather microcrafty. ]&f"
+				""
+				"&7[To aid in early game progression it is recommended that these are made in bulk and the components made in bulk. ]&f"
+				""
+				"&7[What is \"in bulk?\", basically instead of crafting enough for 1 item, you craft enough for a stack to have on hand]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[If you are looking to speedrun towards 24 mechanical assemblers (being the bare minimum to manually use), that will require 14 etched living wood assuming zero infrastructure or automation so it would be smart to aim for about a stack especially considering how useful gearboxes are]&f"
+			]
+			icon: "nyagibits_bytes:etched_living_wood"
+			id: "07342BD3CA400AA9"
+			subtitle: "它有两种活木,仔细看&7[It has 2 types of living wood look closely]&f"
+			tasks: [
+				{
+					id: "0B188CF97EFAF1A3"
+					title: "木头,但呃,更木"
+					type: "checkmark"
+				}
+			]
+			title: "会需要很多&7[Gonna need a lot of these]&f"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["07342BD3CA400AA9"]
+			description: [
+				"万能&b&a安山机壳&f&r.它可以制作各种机器,开启你的自动化之旅.另外,其中大约80%都会变成&e齿轮箱&r,所以做好心理准备吧."
+				""
+				""
+				"&7[The All Powerful Andesite Casing. This can make all sorts of machines to begin your automation journey. Also like 80% of these will become gear boxes so just get mentally ready for that]&f"
+			]
+			icon: "create:andesite_casing"
+			id: "1D8A454B0BE4AF89"
+			subtitle: "如果你能忍受,就尽可能多做,生活会变得更轻松&7[Life becomes easier if you just make as many as you can tolerate making]&f"
+			tasks: [
+				{
+					id: "4B62995520C52A92"
+					title: "I'm关于变速箱没开玩笑"
+					type: "checkmark"
+				}
+			]
+			title: "你工厂的骨架&7[Your Factory's Bones]&f"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3E7BB1B6448D05B6"]
+			description: [
+				"机械动力机器的一个巧妙之处(由Vazkii制作)在于,输入旋转的方式在机器本身上是可见的."
+				""
+				"对于&b动力压制器&r,你可以看到侧面类似于&e传动杆&r,这意味着在这里连接传动杆可以驱动机器."
+				""
+				"&b动力压制器&r本身,一旦获得旋转,会压碎其下方的任何有效物品(如果存在配方).有时需要&a基底&r来完成合成.对于不需要基底的合成,&a置物台&r可以固定物品,以防你忘记导致物品消失."
+				""
+				"顺便一提,你可能会注意到机器内部传动杆的两侧都在旋转,这是紧凑设计中的一个关键特性,因为&d大多数机器都能以某种方式传递旋转&r,只需注意它们的外观即可."
+				""
+				""
+				"&7[The neat (mod by vazkii) thing about create machines is that how you input the rotation is visible on the machine itself.]&f"
+				""
+				"&7[For the mechanical press you can see the sides resemble that of a shaft meaning connecting a shaft here will run the machine.]&f"
+				""
+				"&7[The mechanical press itself once given rotation, will perform a craft by squashing whatever is below it given it's a valid item (if it exists as a recipe). Sometimes a basin is needed for the craft. For non basin crafts a depot can hold the items in place so you don't have to worry about them despawning if you forget]&f"
+				""
+				"&7[As a side note you may notice both sides of the shaft within the machine rotate, this is a key feature in compacting setups as most machines can pass rotation through themselves in some way, just need to pay attention to how they look visually.]&f"
+			]
+			icon: "create:mechanical_press"
+			id: "05C0FBBDDC62201D"
+			subtitle: "压碎,哎呀你的手指没了&7[Smoosh, oops your fingers are gone]&f"
+			tasks: [
+				{
+					id: "283C706FF609A978"
+					title: "自带LiveLeak水印"
+					type: "checkmark"
+				}
+			]
+			title: "无需岗前安全培训&7[No Safety Training Video Needed]&f"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["05C0FBBDDC62201D"]
+			description: [
+				"桶!我想我不需要解释这个,因为你很聪明,我相信你."
+				""
+				"哦,我觉得现在是时候把那个&a水车&r移到更好的位置了."
+				""
+				""
+				"&7[A Bucket! I don't think I need to explain this one cause you are smart, I believe in you]&f"
+				""
+				"&7[Oh and I guess now is a good time to move that water wheel to a better spot]&f"
+			]
+			icon: "minecraft:bucket"
+			id: "52DEE1B4C6CC1A19"
+			subtitle: "天哪……还有更多……不……&7[Dear God... There's More... No...]&f"
+			tasks: [
+				{
+					id: "3F04A8A215AEB90B"
+					title: "天哪…… There's还有更多…… 不——"
+					type: "checkmark"
+				}
+			]
+			title: "这……是个桶&7[This... Is a Bucket]&f"
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["52DEE1B4C6CC1A19"]
+			description: [
+				"滴水石？用来干嘛？"
+				""
+				"嗯,&c熔岩&r是自动化生产&a安山岩&r所需的,而滴水石能提供相当免费的熔岩来源!"
+				""
+				"怎么做？很简单!"
+				""
+				"只需按照这个设计:"
+				"[L]&r - 熔岩源方块"
+				"[D]&r - &a滴水石块&r"
+				"[d]&r - &a滴水石锥&r"
+				"[a] - 空气间隙"
+				"&b[C] - 炼药锅"
+				""
+				"然后你可以用机械动力的&d流体管道&r将熔岩抽到储罐中。"
+				"大约20-40个炼药锅的布置足以舒适地度过第0阶段。"
+				""
+				""
+				"&7[Dripstone? What for?]&f"
+				""
+				"&7[Well Lava is needed for automatic production of Andesite and dripstone is able to get you a fairly free source of lava!]&f"
+				""
+				"&7[How? It's Simple!]&f"
+				""
+				"&7[Simply follow this design:]&f"
+				"&7[[L] - Lava Source Block]&f"
+				"&7[[D] - Dripstone Block]&f"
+				"&7[[d] - Pointed Dripstone]&f"
+				"&7[[a] - Air Gap]&f"
+				"&7[[C] - Cauldron]&f"
+				""
+				"&7[From here you can use mechanical pipes from create to pull the lava into a tank.]&f"
+				"&7[A setup of about 20-40 cauldrons is sufficient to comfortably get through Tier 0 ]&f"
+			]
+			icon: "minecraft:dripstone_block"
+			id: "74717735BC45A113"
+			subtitle: "烈焰棒蛋糕循环是另一种选择&7[Blaze-cake loops are the other option]&f"
+			tasks: [
+				{
+					id: "6F8A948EEDB18F19"
+					title: "找到这些需要些时间,沿途标记矿岩"
+					type: "checkmark"
+				}
+			]
+			title: "滴落风格&7[Dripped Tf Out]&f"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6E61C014A48DD33A"]
+			description: [
+				"终于,你摆脱了手动挖掘圆石的束缚.工业革命降临于你!因为你有了&d动力钻头&r."
+				""
+				"钻头一旦获得旋转,就会&e破坏&r它前方的任何方块!"
+				"破坏速度取决于方块的&b硬度&r和钻头的&b速度&r."
+				""
+				""
+				"&7[Finally you are free from the shackles of peasantry manually mining cobblestone. The industrial revolution is upon thee! For you have a mechanical drill]&f"
+				""
+				"&7[The drill, once supplied with rotation, will break whatever is infront of it!]&f"
+				"&7[The speed of breaking determined by how tough the block is, and how fast the drill is]&f"
+			]
+			icon: "create:mechanical_drill"
+			id: "6FCB5BABEA5C0B68"
+			subtitle: "自动化,建造那个圆石生成机.我们在圆石上添加了一个沉思&7[AUTOMATE, MAKE THAT COBBLE GEN. WE ADDED A PONDER ON COBBLESTONE]&f"
+			tasks: [
+				{
+					id: "19FB7DD9AB8C857B"
+					title: "We'll马上就到集群了 Δ"
+					type: "checkmark"
+				}
+			]
+			title: "一块一块地破坏方块&7[Breaking Blocks, One At A Time]&f"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["05C0FBBDDC62201D"]
+			description: [
+				"溜槽像漏斗,但垂直向下速度更快.它们无法向侧面输出,除非使用&a漏斗&r或&a原版漏斗&r.但它们有一个优点:配合&b鼓风机&r可以垂直运输物品.请注意:&d鼓风机扇叶的旋转方向很重要,请确保鼓风机在吹风而不是吸风&r."
+				""
+				""
+				"&7[Chutes are like hoppers, but way faster straight dowards. They cant output to the side unless you use funnels or a vanilla hopper but they do have the upside of being able to send items vertically with the use of an encased fan. Do Note: The direction the fan spins matters so double check the fan is pushing instead of sucking]&f"
+			]
+			icon: "create:chute"
+			id: "6E61C014A48DD33A"
+			subtitle: "也可以用&a右击&r扳手开一个窗户&7[Can also be right clicked with a wrench to create a window]&f"
+			tasks: [
+				{
+					id: "4F159802ED0D4F8F"
+					title: "毫无风格地坠落"
+					type: "checkmark"
+				}
+			]
+			title: "重力之威&7[By The Power Of Gravity]&f"
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"6FCB5BABEA5C0B68"
+				"74717735BC45A113"
+			]
+			description: [
+				"[W] 沉思！&r"
+				""
+				"对于任何尚未体验过在空岛中意外做出黑曜石之痛苦的人，&e这里有一个相当简单的&e圆石生成机&r设置方案：&r"
+				"{@pagebreak}"
+				"&c注意：&r下面的设置需&b想象为垂直&r放置，高度为3个方块，钻头在上方，漏斗在下方。"
+				""
+				"[L] - 熔岩源方块&r"
+				"&7[C] - 圆石生成位置&r"
+				"&3[W] - 水源方块&r"
+				"&b[w] - 流动水"
+				"&d[D] - 钻头"
+				"&a[H] - 溜槽/漏斗"
+				""
+				"     &d[D]"
+				"[L] .&7[C] &b[w]&3[W]"
+				"     &a[H] &b[w]"
+				""
+				"（忽略那个句号，它是用来对齐文本的）"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[For anyone that hasn't been graced by the agony of accidentally making obsidian on a skyblock here is a fairly simple setup for a cobblestone generator that will work:]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Do Note: The setup written below is to be visualized being vertical, 3 blocks tall, so the drill is up top and the hopper is below]&f"
+				""
+				"&7[[L] - Lava Source Block]&f"
+				"&7[[C] - Where the cobblestone forms]&f"
+				"&7[[W] - Water Source Block]&f"
+				"&7[[w] - Flowing Water]&f"
+				"&7[[D] - Drill]&f"
+				"&7[[H] - Chute/Hopper]&f"
+				""
+				"&7[     [D]]&f"
+				"&7[[L] .[C] [w][W]]&f"
+				"&7[     [H] [w]]&f"
+				""
+				"&7[(ignore that period, it was to align the text)]&f"
+			]
+			icon: "minecraft:cobblestone"
+			id: "2E96FA6479D27C27"
+			subtitle: "不要拖延,制造生成机,制造它,制造它&7[Don't procrastinate making this, make the gen, make it, MAKE IT]&f"
+			tasks: [
+				{
+					id: "4E0429AA56BFE6E8"
+					title: "就这样永远做下去吧"
+					type: "checkmark"
+				}
+			]
+			title: "别意外做出黑曜石&7[Don't Make Obsidian By Accident]&f"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2E96FA6479D27C27"]
+			description: [
+				"流入了这么多圆石!这些熔炉太慢了,更糟的是,它们还吃燃料!"
+				""
+				"好消息!这是一个&d技术问题&r,解决方案是&b&a鼓风机&f&r!"
+				""
+				"外壳风扇可以&e完全替代&r&e熔炉和烟熏炉&r的使用,且具有额外功能."
+				"{@pagebreak}"
+				"通过在外壳风扇前方直接放置&b水&r、&c熔岩&r或&6火焰&r,使其向前吹风,这股气流可以&b冲洗&r、&c吹炼&r或&6烟熏&r掉落在其前方的物品."
+				""
+				"一次掉落的数量确实会影响处理时间,但效果相当小"
+				"{@pagebreak}"
+				"与机械动力类似,&a平台&r在这里也适用,但除了手动使用外,&b真正的自动化方案&r是让一个风扇对着一条缓慢移动的长传送带吹风,以确保物品被处理"
+				"{@pagebreak}"
+				""
+				"{image:compression:textures/quests/fan_example.png width:137 height:77 align:center}"
+			]
+			hide_until_deps_complete: true
+			icon: "create:encased_fan"
+			id: "285BEA3F3B3B139E"
+			subtitle: "不再用熔炉了!"
+			tasks: [
+				{
+					id: "78831C9D99160BCF"
+					title: "确保它在吹风!"
+					type: "checkmark"
+				}
+			]
+			title: "冶炼但好得多得多"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["285BEA3F3B3B139E"]
+			description: [
+				"虽然不如其他选择有用,但&b清洗&r在你能自动化打磨之前,提供了一些&d宝石类&r矿石的前期处理方法.它也可以用来制作&e黏土&r,这很平衡."
+				""
+				"[F] - &a鼓风机&r"
+				"&3[W] - 水"
+				"&7[B] - 非固体方块（台阶/告示牌）"
+				""
+				"[F]&3[W]&7[B]&3-->"
+				""
+				""
+				"&7[While not as useful as the other options, washing offers some early game processing of gem-type ores before you get access to automatic sanding. It could also serve to make clay which makes it balanced]&f"
+				""
+				"&7[[F] - Encased Fan]&f"
+				"&7[[W] - Water]&f"
+				"&7[[B] - Non-solid block (slab/sign)]&f"
+				""
+				"&7[[F][W][B]-->]&f"
+			]
+			icon: "minecraft:water_bucket"
+			id: "5E49A44D84677908"
+			subtitle: "咕噜咕噜咕噜&7[Blub Blub Blub]&f"
+			tasks: [
+				{
+					id: "384A468811ECD1E6"
+					title: "&a嘻唰唰&f I'm在洗澡"
+					type: "checkmark"
+				}
+			]
+			title: "用力冲洗&7[Washing Vigorously ]&f"
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["285BEA3F3B3B139E"]
+			description: [
+				"想一次熔炼所有东西？在鼓风机前放一些&c熔岩&r,看着它让你的所有熔炉彻底过时.注意:&e食物类物品&r会被&4摧毁&r."
+				""
+				"替代&b&a爆裂熔炉&r的配方."
+				""
+				"[F] - &a鼓风机&r"
+				"[L] - 熔岩"
+				"&7[B] - 非固体方块（台阶/告示牌）"
+				""
+				"[F]&c[L]&7[B]&c-->"
+				""
+				""
+				"&7[Want to smelt everything at once? Plop down some lava in front of that fan and watch as it makes all of your furnaces absolutely obsolete. Do note: food-type items will get destroyed by this.]&f"
+				""
+				"&7[Replaces Blast Furnace recipes]&f"
+				""
+				"&7[[F] - Encased Fan]&f"
+				"&7[[L] - Lava]&f"
+				"&7[[B] - Non-solid block (slab/sign)]&f"
+				""
+				"&7[[F][L][B]-->]&f"
+			]
+			icon: "minecraft:lava_bucket"
+			id: "16D01481957D30C3"
+			subtitle: "超级高炉&7[Super blast furnace]&f"
+			tasks: [
+				{
+					id: "79C3C6E1CEBEA4C3"
+					title: "哗啦——嗷,好烫"
+					type: "checkmark"
+				}
+			]
+			title: "超级熔炉&7[The Ultra Furnace]&f"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["285BEA3F3B3B139E"]
+			description: [
+				"不如使用&c熔岩&r有用,但同样重要.在鼓风机前放置&c火&r,可以处理任何&e食物类&r物品.虽然你的胃可能深不见底,但&a海带&r仍需要处理以用于机器."
+				""
+				"替代&b烟熏炉&r的配方."
+				""
+				"[F] - &a鼓风机&r"
+				"[F] - 火"
+				"&4[N] - 下界岩"
+				""
+				"[F]&c[F]-->"
+				"   &4.[N]"
+				""
+				""
+				"&7[Less usefull than using lava but still as important. Placing fire in front of the fan allows it to process any food-type item. And while your stomach may be bottomless, kelp still needs to be processed for machinery]&f"
+				""
+				"&7[Replaces Smoker recipes]&f"
+				""
+				"&7[[F] - Encased Fan]&f"
+				"&7[[F] - Fire]&f"
+				"&7[[N] - Netherrack]&f"
+				""
+				"&7[[F][F]-->]&f"
+				"&7[   .[N]]&f"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:flint_and_steel"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4C1E98828193DC20"
+			subtitle: "超级烟熏炉&7[Super smoker]&f"
+			tasks: [
+				{
+					id: "045B99E423E5691A"
+					title: "这……算不算火焰喷射器？"
+					type: "checkmark"
+				}
+			]
+			title: "其实不需要钢&7[Doesn't Actually Need Steel]&f"
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["16D01481957D30C3"]
+			description: [
+				"[W] 沉思！&r"
+				""
+				"&d&a动力锯&r很酷，而且对于&e拉 伸&r你的资源至关重要！"
+				""
+				"&b原木&r现在加工成木板会产出&d6个&r而不是4个"
+				"&b原木&r也可以自动去皮&c（但你得不到树皮）&r"
+				""
+				"&b活石&r加工成传动轴，现在比例为1合金:&d6个传动轴&r，而不是1:4"
+				""
+				"当放置在某种机械装置上时，锯也可以&a砍倒整棵树&r！"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[Mechanical Saws are rad and important for ]&f"
+				"&7[s t r e t c h i n g your resources further!]&f"
+				""
+				"&7[Logs processed to planks now will yield 6 instead of 4]&f"
+				"&7[Logs can also be auto de-barked (but you get no bark)]&f"
+				""
+				"&7[Livisite processed into shafts will now do it at a rate of 1 alloy : 6 shafts instead of 1 : 4]&f"
+				""
+				"&7[Saws can also chop down entire trees when placed on some sort of mechanical contraption!]&f"
+			]
+			icon: "create:mechanical_saw"
+			id: "58FEDD50B927AA01"
+			subtitle: "尽量不要让木屑飞进你的眼球&7[Try not to send the splinters into your eyeballs]&f"
+			tasks: [
+				{
+					id: "24ECD0732076BA15"
+					title: "医生讨厌这个减重70磅的诡异妙招(你的腿没了)"
+					type: "checkmark"
+				}
+			]
+			title: "自动截肢进展!&7[An Automatic Amputation Advancement!]&f"
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["16D01481957D30C3"]
+			description: [
+				"[W] 沉思！&r"
+				""
+				"&d磨石！&r这个小机器可以将各种材料研磨成粉末。有些&e金属&r通过磨石处理后，会有&b轻微增产&r。"
+				"{@pagebreak}"
+				"在游戏的这个阶段，它的真正力量在于让你能够制作出&a沙砾&r。"
+				""
+				"有了自动沙砾，你可以再次处理它来获得&a燧石&r。有了这两种材料，你就完成了&e2/3&r的路程，距离更&e快的安山岩生产&r只差一步。"
+				"{@pagebreak}"
+				"&d磨石&r还可以提高大多数植物的&b染料&r产量，并让你从&b混合种子&r中获得更多作物。"
+				""
+				"&e注意：&r"
+				"值得指出的是，一旦你自动化了灵魂沙，&d石英路线&r就存在了。它可能同样快，但依赖于&c自动合成&r，而在这个阶段还不可用。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[The Millstone! This small machine is able to grind up various materials into their powders. Some metals will gain a slight increased yield from passing them through.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[The real power this grants at this stage of the game is allowing you to create gravel]&f"
+				""
+				"&7[With automatic gravel you can pass it through once more to gain flint. With both of these components you are 2/3rds of the way to a much faster andesite production]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[The millstone can also boost the dye yields of most plants and let you source more crops from mixed seeds]&f"
+				""
+				"&7[Note:]&f"
+				"&7[It is worth pointing out the quartz rout exists once you automate soul sand. It can be just as fast but relies on autocrafting which isnt available at this stage]&f"
+			]
+			icon: "create:millstone"
+			id: "4181778D139B2C3C"
+			subtitle: "什么意思,我还没法做面包？&7[What do you mean I can't make bread yet?]&f"
+			tasks: [
+				{
+					id: "474BC7B82491247E"
+					title: "怎么有这么多压手指的机器"
+					type: "checkmark"
+				}
+			]
+			title: "&a每日粉碎&7[The Daily Grind]&f"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["16D01481957D30C3"]
+			description: [
+				"[W] 沉思！&r"
+				""
+				"&b&a动力收割机&r！"
+				""
+				"当放置在&e移动装置&r上时，它会收集收割机碰撞到的作物，并自动重新种植该作物。"
+				"{@pagebreak}"
+				"当前最相关的可收获作物是&a海带&r和&a工业大麻&r，但如果你更有野心，其他相关作物包括&e小麦、卷心菜、番茄、亚麻、胡萝卜和土豆&r。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[The Mechanical Harvester!]&f"
+				""
+				"&7[When placed on a moving contraption these will collect crops the harvester collides with and automagically replants said crop]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[The most immediately relevant crops to harvest will be kelp and industrial hemp but if you are feeling extra ambitious some other relevant crops include wheat, cabbage, tomatoes, flax, carrots, and potatoes]&f"
+			]
+			icon: "create:mechanical_harvester"
+			id: "1EFBCCBE696089FD"
+			subtitle: "麦田怪圈时间&7[Crop circle time]&f"
+			tasks: [
+				{
+					id: "1D654742A42A5381"
+					title: "星露谷物语拖拉机模组啊"
+					type: "checkmark"
+				}
+			]
+			title: "苏美尔人肯定会喜欢这个&7[The Sumerians Would Of Loved This]&f"
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4C1E98828193DC20"]
+			description: [
+				"&a海带&r,没错,就这样,开始种植吧."
+				""
+				"带有&c火&r的鼓风机可以批量烟熏海带."
+				""
+				""
+				"&7[Kelp yeah no that's it, start farming it.]&f"
+				""
+				"&7[Industrial fans with fire will smoke kelp in bulk]&f"
+			]
+			icon: "minecraft:dried_kelp"
+			id: "5D9FCC6B40A02869"
+			subtitle: "美味&7[Makilishious]&f"
+			tasks: [
+				{
+					id: "4EF7DBF155582209"
+					title: "M&m &a海带汁&f"
+					type: "checkmark"
+				}
+			]
+			title: "海带化&7[Kelpification]&f"
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5E49A44D84677908"]
+			description: [
+				"说起清洗,敏锐的你们可能注意到有一个配方可以将沙砾以低概率转化为铁粒."
+				""
+				"在大多数其他整合包中,这在前期还算可行,但我必须强调:一旦你获得了&d粉碎轮&r,每块铁矿石将产出4个输出,这将远远超过铁粒发生器的效率."
+				""
+				""
+				"&7[That being said about washing, the astute among you might of noticed a recipe to turn gravel into iron nuggets at a low rate.]&f"
+				""
+				"&7[In most other packs this would be somewhat viable for early game, but I will stress that as soon as you get access to crushing wheels you will get 4 outputs per iron ore which will massively outpace an iron nugget generator]&f"
+			]
+			icon: "minecraft:iron_nugget"
+			id: "08C44A71E0B4E6B7"
+			subtitle: "或者你正在进行某种奇怪的挑战,我也不确定&7[Or maybe you are doing a weird challenge run I dunno]&f"
+			tasks: [
+				{
+					id: "72EB68C616BBE390"
+					title: "相信我,这不值得——Nyagi"
+					type: "checkmark"
+				}
+			]
+			title: "其实不值得&7[Not actually worth it]&f"
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"5D9FCC6B40A02869"
+				"632B5FB5A7EDC8F3"
+			]
+			description: [
+				"&b传送带&r!!1!"
+				""
+				"传送带将是一个你会疯狂使用到极致的工厂组件."
+				""
+				"它们可以&e移动物品&r,甚至可以&e传递旋转力&r."
+				""
+				"它们与某些装卸组件的配合行为&e有些特殊&r，所以请确保查阅[W]沉思以了解详情。"
+				"{@pagebreak}"
+				"&d注意：&r在你尝试制作传送带之前，先准备好一个不错的&a藤蔓&r农场。&b动力收割机&r&c无法&r收集藤蔓。&b使用剪刀的机械手&r可以做到，但在这个阶段&c还不可用&r。&a早期方法&r是可能的，需要一些创造性思维。"
+				""
+				""
+				"&7[Belts!!1!]&f"
+				""
+				"&7[Belts will be a factory component you will spam the living hell out of]&f"
+				""
+				"&7[They can move items around and even transfer rotational force]&f"
+				""
+				"&7[Their behaviors with certain loading/unloading components can be somewhat specific so make sure to consult the [w] ponder to see specifics]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Note: Before you go off to try to make belts get a good vine farm running. Mechanical harvesters are unable to collect vines. Deployers with shears are able to do so, but thats unavailable at this stage. Earlier methods are possible with some out of the box thinking]&f"
+			]
+			icon: "create:belt_connector"
+			id: "224ED8218767CAAA"
+			subtitle: "马铃薯肯尼什&7[Potato Kenishes]&f"
+			tasks: [
+				{
+					id: "5720C480753ED402"
+					title: "我们在移动'"
+					type: "checkmark"
+				}
+			]
+			title: "让意大利面开始吧!&7[Let the Spaghetti Begin!]&f"
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["20D167D82EF73539"]
+			description: [
+				"接下来的 &e&n教程-教程&r 任务中,具体生产物品将只包含一份 &a清单&r 和 &b推荐吞吐率&r."
+				""
+				"更长的描述将保留用于介绍大规模自动化中的新 &d概念&r.现在,接下来的这些任务旨在让你将所学付诸实践!"
+				"{@pagebreak}"
+				"&a&n&l清单:&r"
+				""
+				"&d自动化锂维斯合金.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e每个锂维斯合金混合机最多4个锯.&r"
+				""
+				""
+				"&7[Moving forward in the Tutorial-Tutorial quests for specific production items will simply consist of a checklist and recommended throughput rate.]&f"
+				""
+				"&7[Longer descriptions will be reserved to introducing new concepts in mass automation. For now these next quests serve to put what you've learned into practice!]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated Livisite Alloy.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[Maximum 4 saws per livisite alloy mixer.]&f"
+			]
+			icon: "create:shaft"
+			id: "0B5F5B6B7780F35A"
+			subtitle: "列个清单,检查两遍,妈的又坏了&7[Making a list, checking it twice, god dammit what broke now]&f"
+			tasks: [
+				{
+					id: "2D6253845875BE2C"
+					title: "检查清单时间到!"
+					type: "checkmark"
+				}
+			]
+			title: "她在我的合金上锯到轴&7[She Saw On My Alloy Till I Shaft]&f"
+			x: 0.0d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"5D9FCC6B40A02869"
+				"1EFBCCBE696089FD"
+			]
+			description: [
+				"关于 &a大麻&r 的特别说明"
+				""
+				"1) 你只需要收获作物的 &b顶部&r,因为它是两格高的作物"
+				""
+				"2) 看在上帝的份上,&e大规模生产这个,别犯傻&r.你 &n将会&r 大量用到它.如果你认为你的农场足够大,再增加50%并翻倍."
+				""
+				""
+				"&7[A special note about Hemp]&f"
+				""
+				"&7[1) You only need to harvest the top of the crop as it is a two tall crop]&f"
+				""
+				"&7[2) Please for the love of god scale this one up silly style. You will use this in very large amounts. If you think your farm is large enough, add 50% and double it still]&f"
+			]
+			icon: "immersiveengineering:hemp_fiber"
+			id: "632B5FB5A7EDC8F3"
+			subtitle: "看到噩梦分形&7[Seeing nightmare fractals]&f"
+			tasks: [
+				{
+					id: "527F869F3EA1D369"
+					title: "可惜不是那种好玩的大麻"
+					type: "checkmark"
+				}
+			]
+			title: "工业规模的绳子&7[Industrial Scales Of Rope]&f"
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["10A2398723CBC444"]
+			description: [
+				"值得指出的是,今后你应该为每条生产线制作一台 &a新机器&r!"
+				""
+				"至于木板生产,它们用于制作 &b齿轮&r 和 &b框架木材&r,以供制作蚀刻木."
+				""
+				""
+				"&7[It is worth pointing out moving forward you should make a new machine for every production line!]&f"
+				""
+				"&7[As for plank production they are used in cogs and framed woods for etched wood.]&f"
+			]
+			icon: "botania:livingwood_planks"
+			id: "3A9D304009725ECF"
+			subtitle: "有人记得这个吗？没有？天哪我老了&7[Does anyone remember this? No? God I'm old]&f"
+			tasks: [
+				{
+					id: "4F3742A5CA352D70"
+					title: "我觉得这个梗比某些玩家年纪都大"
+					type: "checkmark"
+				}
+			]
+			title: "像2011年那样木板&7[Planking like it's 2011]&f"
+			x: -1.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4181778D139B2C3C"]
+			description: [
+				"是砾石时间!"
+				""
+				"将你的 &e自动化圆石农场&r 连接到新的 &a磨石&r,享受无尽的砾石."
+				"{@pagebreak}"
+				"至于 &b燧石&r,你可以将新获得的砾石送入 另一个磨石&r 来生产燧石."
+				""
+				"虽然这确实能提供燧石,但这涉及一个 &e新概念&r,对于确保你的工厂平稳运行并避免陷入 &c陷阱&r(&d自动化风格整合包&r的新手玩家容易遇到的问题)非常重要."
+				"{@pagebreak}"
+				"通过将砾石生成器接入燧石生成器,你引入了 &c瓶颈&r."
+				""
+				"如果某个环节 &e太快&r消耗燧石,其他依赖砾石的系统自身就会缺少原材料."
+				""
+				"这可以通过简单 &e扩大&r 砾石产量来完全满足燧石生产来解决."
+				""
+				"或者你可以设计 &b&l&n&o并行化&r 系统"
+				"{@pagebreak}"
+				"简而言之,当设计 &b并行化&r 系统时,你将它们视为独立的单元."
+				""
+				"为什么要把砾石制造机的产物喂给燧石制造机,而你可以直接 &e给燧石制造机 &n&l&o它自己的砾石制造机&r？"
+				""
+				"这样两条生产线就能互不影响地生产!"
+				""
+				"{@pagebreak}"
+				"这种工厂设计理念将有助于确保 &c瓶颈&r 在基础材料生产中变得 &a更容易解决&r,并使 &a扩张更顺畅&r."
+				""
+				"总之,这可能是你见过的最长的关于制造砾石的任务了,现在就动手吧."
+				""
+				""
+				"&7[It's Gravlin' time.]&f"
+				""
+				"&7[Hook up your automatic cobblestone farm to your new millstones and bask in your endless gravel.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[As for the flint you can feed your new gravel into another millstone to produce the flint. ]&f"
+				""
+				"&7[While that does work to supply flint, this gets into a new concept that will be important to ensuring your factory hums along smoothly and avoid falling into pitfalls players new to automation styled packs tend to run into.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[By feeding your gravel generator into a flint generator you introduce a bottleneck into your system. ]&f"
+				""
+				"&7[If something ends up eating flint too quickly other systems that rely on gravel will themselves be starved. ]&f"
+				""
+				"&7[This can be solved by simply scaling up your gravel production to fully saturate your flint production. ]&f"
+				""
+				"&7[Or you could design lparallelized systems]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[In short when you design systems to be parallelized you are treating them as self contained units. ]&f"
+				""
+				"&7[Why feed from the gravel maker to the flint maker when you can simply give the flint maker lits own gravel maker? ]&f"
+				""
+				"&7[That way both lines can produce without impacting each other!]&f"
+				""
+				"&7[{@pagebreak}]&f"
+				"&7[This design concept for factories will help ensure bottlenecks are a lot easier to resolve for very basic material production and will make for smoother expansions.]&f"
+				""
+				"&7[Anyways thats probably the longest quest you've seen talking about making gravel, go on now, make it.]&f"
+			]
+			icon: "minecraft:gravel"
+			id: "02755BE7FF325275"
+			subtitle: "设计良好的模块&7[Designing good modules]&f"
+			tasks: [
+				{
+					id: "4D5C797E2A1043D6"
+					title: "高速骑车摔倒的绝佳道具"
+					type: "checkmark"
+				}
+			]
+			title: "更小更锋利的岩石&7[Smaller Sharper Rocks]&f"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["05C0FBBDDC62201D"]
+			description: [
+				"&d呼哈,一把 &e扳手&d!&r 一个永远占用背包栏的东西"
+				""
+				"它们可以通过 &eShift+右键&r 瞬间收集机械动力组件,或者直接 &e&a右击&f&r 旋转它们"
+				""
+				""
+				"&7[Huzza a Wrench! Something to forever take up an inventory slot]&f"
+				""
+				"&7[These can instantly collect create components upon a shift right-click, or simply rotate them with a right click]&f"
+			]
+			icon: "create:wrench"
+			id: "544FEAEF78746D88"
+			subtitle: "请尽快制作&7[Please make this asap]&f"
+			tasks: [
+				{
+					id: "1BB1402E6EC90A66"
+					title: "我已经弄丢了10毫米套筒,该死的"
+					type: "checkmark"
+				}
+			]
+			title: "我想我已经开过闪避的玩笑了&7[I think I already made the dodging joke]&f"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4BE7C54B1F7E2DBB"]
+			description: [
+				"你很可能还没有 &e桶&r,所以只能将 &b水车&r 塞进任何有流水的地方."
+				""
+				"它们可以 &d垂直&r 或 &d水平&r 放置,流水的数量实际上并不影响 &a应力单位 (SU)&r 的输出速率,所以你觉得好看就行."
+				""
+				"另外!&aSU输出速率&r 被大幅增强了 &7(见下一页)&r."
+				"{@pagebreak}"
+				"&c旧&r 值与 &b新&r 值:"
+				""
+				"&l&a水车&f&r"
+				"&c32&r → &b&n512&r"
+				""
+				"&l大型 &a水车&f&r"
+				"&c512&r → &b&n8,192&r"
+				""
+				"&l风车 &7(最大)&r"
+				"&c8,192&r → &b&n131,072&r"
+				""
+				"&l&a蒸汽机&f&r"
+				"&c4,096&r → &b&n约400万&r"
+				""
+				""
+				"&7[You very likely don't have access to a Bucket yet so just cram this water wheel literally anywhere you can with some flowing water.]&f"
+				""
+				"&7[These can be placed vertically or horizontally and the amount of flowing water does not actually influence the stress unit (SU) output rate, so however looks nicer to you is perfectly fine.]&f"
+				""
+				"&7[Also! SU output rates are massively buffed (see next page).]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Old VS New Values:]&f"
+				""
+				"&7[lWater Wheel]&f"
+				"&7[32 → 512]&f"
+				""
+				"&7[lLarge Water Wheel]&f"
+				"&7[512 → 8,192]&f"
+				""
+				"&7[lWindmill (Max)]&f"
+				"&7[8,192 → 131,072]&f"
+				""
+				"&7[lSteam Engine]&f"
+				"&7[4,096 → ~4 Million]&f"
+			]
+			icon: "create:water_wheel"
+			id: "3E7BB1B6448D05B6"
+			subtitle: "极其简陋的装置&7[Giga jank setup]&f"
+			tasks: [
+				{
+					id: "6EC96F33073D4A59"
+					title: "还有一个更大的"
+					type: "checkmark"
+				}
+			]
+			title: "被水推动的轮子&7[A Wheel Pushed By Water]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C1E98828193DC20"]
+			description: [
+				"虽然 &b石英砾石&r 本身除了多种独特物品外还含有大量石英,但有时你只需要普通的石英来制作 &e玫瑰石英&r."
+				"{@pagebreak}"
+				"谢天谢地,如果你已经找到了 &e灵魂沙或灵魂土&r,它们可以互相转化,更重要的是,可以用于 &a鼓风机&r 替代 &c下界岩&r,使其产生 &3灵魂火&r."
+				""
+				"这使得 \"灵魂缠扰\" 配方成为可能,沙子现在可以变成灵魂沙,并洗出 &d石英"
+				""
+				""
+				"&7[While Quartz boulders have high amounts of quartz themselves in addition to multiple unique items, sometimes you just need regular ol' quartz to craft rose quartz.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Thankfully if you already have found either soul sand or soul soil they can be converted into each other, and more importantly, used in an encased fan in place of netherrack to give it a soul fire instead.]&f"
+				""
+				"&7[This allows for \"haunting\" recipes, sand can now become soul sand and washed into quartz]&f"
+			]
+			icon: "minecraft:soul_soil"
+			id: "6CC15C25470A8A6F"
+			subtitle: "被诅咒者的灵魂填入土壤,成为工厂的承重结构&7[The souls of the damned packed into soil is load bearing for the factory]&f"
+			tasks: [
+				{
+					id: "7E2E7A48F908B7F8"
+					title: "灵魂喂养机器!"
+					type: "checkmark"
+				}
+			]
+			title: "哦~惊悚&7[Oooooo Spooky]&f"
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"5E49A44D84677908"
+				"08C44A71E0B4E6B7"
+			]
+			description: [
+				"铁粒的配方可能没用,但你知道什么有用吗？&a石英!&r"
+				""
+				"清洗 &b&a灵魂沙&f&r 会以低概率返回下界石英.它将面临与矿石处理类似的 &e问题&r,即被大规模生产所超越,不过第0级所需的量要少得多"
+				""
+				"话虽如此,你仍然会想找到 &d石英砾石&r,因为它们包含AE2的压印器,以及更高级的石英类型,能让某些配方更简单"
+				""
+				""
+				"&7[The iron nugget recipe may be useless, but you know what isn't? Quartz!]&f"
+				""
+				"&7[Washing Soul Sand returns nether quartz at a low rate. It will suffer from a similar issue of being outscaled with ore processing, however, the volume needed in Tier 0 is far less]&f"
+				""
+				"&7[That being said, you will still want to find quartz boulders as they contain presses for Ae2, and fancier quartz types that make certain recipes easier]&f"
+			]
+			icon: "minecraft:quartz"
+			id: "168B98C3C815C316"
+			subtitle: "嗯~矿物!&7[Mmmmineral!]&f"
+			tasks: [
+				{
+					id: "2388905353082287"
+					title: "我猜它也给金"
+					type: "checkmark"
+				}
+			]
+			title: "如果没有下界,怎么得到&a下界石英&f？&7[How Nether Quartz If No Nether?]&f"
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["02755BE7FF325275"]
+			description: [
+				"有了避免 &c瓶颈&r 的概念,我们可以开始生产 &b安山岩&r 了!"
+				"{@pagebreak}"
+				"在盆中放入一些 &4熔岩&r,你之前自动化的 &e燧石和砾石&r 可以被压制成崭新的安山岩方块."
+				""
+				"哦,但你注意到配方了吗？每次合成需要 &a2&r 个燧石和 &a1&r 个砾石."
+				"{@pagebreak}"
+				"向你工厂事业中的 &b新概念&r 打声招呼,那就是 &e&l&n&o比例!!!&r"
+				""
+				"&n这意味着什么？&r 某些配方的原料消耗速度不同,在我们的例子中,安山岩的 &e燧石:砾石&r 消耗比是 &a2:1&r."
+				""
+				"这里隐含的建议就是,简单地 &e将燧石产量翻倍&r,相对于砾石产量."
+				"{@pagebreak}"
+				"重要的是,&c并不严格需要&r 精确计算出来."
+				""
+				"当然,你 &o可以&r 计算每一步所需的时间,并设置一个 &e完美比例&r,使 &e输入速率&r 与 &e消耗速率&r 完全一致."
+				""
+				"但是……你完全可以凭感觉来,然后 \"&aeh差不多了&r\"."
+				""
+				"只要你能大量复制这些装置,任何装置都能让你的工厂 &4成长&r."
+				""
+				""
+				"&7[With that concept of avoiding bottlenecks behind us we can start producing andesite!]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[With some lava in a basin your previously automated flint and gravel can be pressed into a fresh block of andesite.]&f"
+				""
+				"&7[Oh but did you catch that about the recipe? It takes 2 flint and 1 gravel per craft.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Say hello to a new concept in your factory endevors called lratios!!!]&f"
+				""
+				"&7[What does that mean? Well certain recipes do not consume ingredients at the same pace, in our example andesite is 2:1 on it's flint:gravel consumption rate. ]&f"
+				""
+				"&7[The hidden suggestion here is to simply double your flint production relative to your gravel production.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[And as an important point it's not strictly necessary to math this out. ]&f"
+				""
+				"&7[Sure you could time how long each step makes and do a perfect ratio setup where input rates are exactly the same as consumption rate. ]&f"
+				""
+				"&7[But... you are allowed to just eyeball it and go \"eh good enough\".]&f"
+				""
+				"&7[So long as you can spam the setups any setup will let your factory grow.]&f"
+			]
+			icon: "minecraft:andesite"
+			id: "60A789A9FD9C1289"
+			subtitle: "比例很重要&7[Ratios are important]&f"
+			tasks: [
+				{
+					id: "2E66033937FAB433"
+					title: "I've一直想给石头算个比例 <3 18.7k"
+					type: "checkmark"
+				}
+			]
+			title: "火成妙计&7[Igneously Ingenious]&f"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"60A789A9FD9C1289"
+				"10A2398723CBC444"
+			]
+			description: [
+				"通过一个小型的机械动力压实装置生产出 &d安山岩&r,你就可以着手自动化你的锂维斯需求了."
+				""
+				"制造 &e锂维斯&r 的方法 &n完全一样&r,就像 &a活木&r 或 &b活石&r."
+				"{@pagebreak}"
+				"你 &o可以&r 把安山岩塞进现有的活木装置里,但是再次强调,&n&l&n&e为了避免死锁&r,为工厂需要的每种转化设置 &n&a专门的转化&r 会更 &b明智&r."
+				"{@pagebreak}"
+				"为什么 &none&r 件东西 &c慢&r 而 &nmany&r 件东西 &a快&r？想想看."
+				""
+				""
+				"&7[With a small create compacting setup pumping out andesite you can look towards automating your livisite needs.]&f"
+				""
+				"&7[Creating livisite works exactly the same way as living wood or living stone. ]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[You could just cram the andesite into your existing living wood setup but, again, lto avoid deadlocks, it would be more wise to set up dedicated conversion for each type of conversion needed in your factory.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Why have one thing slow when many thing faster? Think think.]&f"
+			]
+			icon: "nyagibits_bytes:livisite_stone"
+			id: "77853C5852B161C9"
+			subtitle: "当然我们得让机械动力更难,别哭了,以后会更糟,而且你现在就有很多工作要做!&7[Of course we had to make create harder stop crying it'll only get worse from here besides you have a lot of work to do starting right now!]&f"
+			tasks: [
+				{
+					id: "0358C989006DAE87"
+					title: "你是个农民吗？自动化这个"
+					type: "checkmark"
+				}
+			]
+			title: "安山岩植物化&7[Andesite But Botanified]&f"
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["16D01481957D30C3"]
+			description: [
+				"两次吹过的圆石叫 &b&a平滑石头&f&r"
+				""
+				"虽然制作容易,但通过机械动力自动化却 &e出奇地棘手&r.无论 &b工业风扇&r 的速度如何,实际处理时间保持不变"
+				""
+				"这让处理变得 &a狡猾&f,因为 &c不像 &b&a动力辊压机&f&r,传送带上的物品不会停下处理.物品只会经过而没有足够的时间加热"
+				""
+				"有三种主要方法可以解决这个问题(&c其中一种相当糟糕&r)"
+				""
+				"1) &n&c糟糕&f 的方法&r:传送带上移动的物品会 &a保留其加热进度&r,只要下一个传送带方块被 &e另一个风扇&r 吹着.这就会产生一个糟糕的解决方案:在整个传送带长度上疯狂放置风扇.当然,这个方法 &c传送带越快越糟糕&r"
+				""
+				"2) &n&e还行&f 的方法&r:与其疯狂放风扇,你可以 &a将一段传送带减速&r 到最低速度,然后让 &a单个风扇 &b水平 &a吹过传送带&r,使物品在吹风流中停留足够长的时间"
+				""
+				"3) &n&a最好&f 的方法&r:投资一些 &b黄铜漏斗&r 或 &b智能溜槽&r,你可以让物品停靠在 &b工作台&r 上,只有当它们完成加热后,通过 &e过滤输出&r 组件才被送出"
+				""
+				"你也可以继续使用熔炉,我猜"
+				""
+				""
+				"&7[Twice blasted cobble call that Smooth Stone]&f"
+				""
+				"&7[While easy to make, automating it via create is surprisingly tricky. No matter the speed of the industrial fan the actual processing time remains the same]&f"
+				""
+				"&7[This is tricky to deal with since unlike the Mechanical Press items on belts won't stop to be processed. Items will simply pass by without having enough time to cook]&f"
+				""
+				"&7[There are three main ways to solve this (one of them being quite bad)]&f"
+				""
+				"&7[1) The bad one: Items moving on belts will retain their cooking progress so long as the next belt tile is being blasted by another fan. This creates the terrible solution of spamming the living hell out of fans for the full length of the belt. This method of course being worse the faster your belt is]&f"
+				""
+				"&7[2) The ok one: Instead of fan spam you can slow down a segment of belt to its minimum speed and point a singular fan to blow horizontally across the belt so that the items sit in the blasting stream long enough]&f"
+				""
+				"&7[3) The best one: By investing in some brass funnels or smart chutes you can allow items to park at a depot and only be sent off after they finish cooking by filtering the output component]&f"
+				""
+				"&7[You could also just, keep using furnaces I guess]&f"
+			]
+			icon: "minecraft:smooth_stone"
+			id: "5F863127930E520A"
+			tasks: [
+				{
+					id: "2A0EF9C00B2D0234"
+					title: "啊啊啊啊啊啊……*叮*"
+					type: "checkmark"
+				}
+			]
+			title: "我们又开吹了&7[We're Blastin' Off Agaaaa]&f"
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"5F863127930E520A"
+				"77853C5852B161C9"
+			]
+			description: [
+				"通过一个小型的石头熔炼装置生产出 &e平滑石头&r,你就可以着手自动化你的活石需求了."
+				""
+				"这实际上就是对你之前做的两次纯雏菊自动化再 &n&a做一次&r."
+				""
+				"&b你能行&r!你现在已经是这方面的专家了."
+				""
+				""
+				"&7[With a small stone smelting setup pumping out smooth stone you can look towards automating your livingrock needs.]&f"
+				""
+				"&7[This really just involves doing what you did for the previous two pure daisy automations a third time.]&f"
+				""
+				"&7[You got this! You're practically a pro at this by now.]&f"
+			]
+			icon: "botania:livingrock"
+			id: "679AC30680D0664F"
+			subtitle: "第三轮,鼓掌!!!&7[Give it up for round 3!!!]&f"
+			tasks: [
+				{
+					id: "2787B0407B298C66"
+					title: "你是个农民吗？自动化这个"
+					type: "checkmark"
+				}
+			]
+			title: "我不喜欢我的石头活着&7[I Don't Like My Rocks Being Alive]&f"
+			x: 1.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["77853C5852B161C9"]
+			description: [
+				"既然你已经有了自动化的锂维斯供应,&e锂维斯合金&r 就变得轻而易举了!"
+				""
+				"一个漏斗将铁粒送入装有搅拌器的盆,即可获得合金,几乎无需 &a个人干预&r!"
+				""
+				"什么？你一直在手工合成,而 &c没看到搅拌器配方&r？那么我想这就是一个关于 &e检查配方&r 的好教训."
+				"{@pagebreak}"
+				"&7附注,最后那句话是因为我(&lNyagi&r&7 开发者)在几个Twitch录像中直接看到有人错过了半价合金的搅拌器配方."
+				""
+				""
+				"&7[Now that you have automatic livisite supplies, livisite alloy becomes trivial! ]&f"
+				""
+				"&7[A hopper feeding iron nuggets into a basin with a mixer will grant you alloy for next to no personal involvement!]&f"
+				""
+				"&7[Whats that? You were crafting it the whole time and didn't see the mixer recipe? Well guess thats a good lesson in checking the recipes then.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Side note, that last line was included due to me (lNyagi the dev) directly seeing several twitch vods where people miss the mixer recipe for half cost alloys.]&f"
+			]
+			icon: "nyagibits_bytes:livisite_alloy"
+			id: "7667563D092228C1"
+			subtitle: "记得检查配方!&7[Always check recipes!]&f"
+			tasks: [
+				{
+					id: "64DE96B837DABA64"
+					title: "岩石和金属怎么这样混合？"
+					type: "checkmark"
+				}
+			]
+			title: "&a安山合金&f的双胞胎&7[Andesite Alloy's Twin]&f"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["58FEDD50B927AA01"]
+			description: [
+				"在现阶段没有 &b机械手&r 的情况下,你可能会想放弃自动化农场,直到你能做出一个来."
+				"{@pagebreak}"
+				"然而,这却是一个 &c不必要的负担&r."
+				""
+				"建立一个 &b无机械手&r 的农场仍然会大大减少你收集基础资源的 &e个人劳动参与&r."
+				""
+				"跑过去种树苗仍然比你自己重新种植和收获 &a工作量小&r."
+				"{@pagebreak}"
+				"另外,由于 &b&d夸克&f&r 模组,发射器可以放置方块和作物."
+				""
+				"所以如果你愿意制作一个 &e非传统农场&r 并摆弄红石,你可以在这个阶段完全自动化它."
+				"{@pagebreak}"
+				"&7可能还有一个利用发射器的秘密机制,可以完全避免机械手……"
+				""
+				""
+				"&7[Without access to Deployers at this stage you may be tempted to forgo an automated farm until you can make one.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[This, however, is an unecessary burden upon yourself. ]&f"
+				""
+				"&7[Setting up the farm deployerless will still aid massively in reducing your personal labor involvement with collecting a basic resource. ]&f"
+				""
+				"&7[Running over to replant saplings is still less work than replanting and harvesting yourself.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Also, thanks to the mod Quark dispensers are able to place blocks and crops. ]&f"
+				""
+				"&7[So if you are willing to make an unconventional farm and fiddle with redstone you can fully automate it at this stage.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[There also may be a secret mechanic with dispensers to avoid deployers entirely...]&f"
+			]
+			icon: "minecraft:oak_sapling"
+			id: "663739E71D834D27"
+			subtitle: "或者如果你懂基础红石,可以全自动&7[Or fully automatic if you know basic redstone]&f"
+			tasks: [
+				{
+					id: "3AD5F789DC4A2ABB"
+					title: "按下这个按钮,整个亚马逊都会消失!"
+					type: "checkmark"
+				}
+			]
+			title: "半自动砍伐&7[Semiautomatic Deforestation]&f"
+			x: -1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["663739E71D834D27"]
+			description: [
+				"通过一个砍树装置生产出 &e原木&r,你就可以着手自动化你的 &n活木需求&r."
+				""
+				"机械手还稍微有点遥不可及 &7(除非你直奔它们去了)&r,但 &a发射器&r,感谢 &d夸克&f&r,可以放置方块."
+				"{@pagebreak}"
+				"利用你的 &a树场&r,原木可以通过传送带送入一些发射器,并 &b用红石脉冲&r 将其放置在纯雏菊周围."
+				""
+				"你现在有了自动 &e启动纯雏菊转化循环&r 的方法!"
+				"{@pagebreak}"
+				"现在要收集活木,你需要知道 &o&n何时&r 可以破坏方块."
+				""
+				"&a&n两种方法:&r"
+				""
+				"&e时间法&r,通过机械动力的脉冲中继器,设置为 &n~&a1分钟&f&r."
+				""
+				"&e直接检测&r,使用 &d智能观察者&r 过滤目标转化方块,或者使用原版观察者配合 &c二进制计数器&r,在设定次数的更新后输出信号."
+				"{@pagebreak}"
+				"一旦你有了 &a定时器或直接检测&r,来自两者的红石信号就可以接入你 &e选择的收集方法&r."
+				""
+				"这可以是带有 &a钻头&r 的移动机械动力装置,或者专门为每个纯雏菊方块配备的 &a钻头&r,或者其他东西,大概也是 &a钻头&r."
+				"{@pagebreak}"
+				"&n&e&l但注意我们在这里做了什么&r&r.这个 复杂任务&r 被 &a分解成较小的问题&r 来解决,每个问题你都有选择如何处理."
+				""
+				"&n&b&l这是一个非常重要的原则&r&r,在之后处理整合包中更复杂的自动化任务时尤其如此."
+				""
+				"不要将任务视为 &c一个整体巨石&r,&n&a真正尝试分解步骤&r&r,看看任务实际上要求你做什么.你往往会发现它比预期的要 &e简单&r."
+				"{@pagebreak}"
+				"&b输送&r → &e放置&r → &a定时 &7(或) &a检测&r → &d破坏&r → &c收集&r → &4永远循环&r →"
+				""
+				""
+				"&7[With a tree chopping setup pumping out logs you can look towards automating your livingwood needs.]&f"
+				""
+				"&7[Deployers are still a bit out of reach (unless you rushed them) but dispensers, thanks to Quark, can place blocks.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[With your tree farm, the logs can be belted into some dispensers, and pulsed with redstone to place around a pure daisy.]&f"
+				""
+				"&7[You now have a way to automatically start a pure daisy conversion cycle!]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Now to collect the living wood you'll need to know when you can break the blocks. ]&f"
+				""
+				"&7[Two ways you can do this: ]&f"
+				""
+				"&7[A timer, via create's pulse repeater, set to ~1 minute.]&f"
+				""
+				"&7[Direct detection with a smart observer filtered to the target conversion block, or a vanilla observer with binary counters set to throw an output after a set number of updates.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Once you have the timer or the direct detection, a redstone signal from either can then be wired into your chosen collection method. ]&f"
+				""
+				"&7[This could be some moving create contraption with drills, or drills dedicated to each pure daisy tile, or something else, probably with drills.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[lBut notice what we did here. This complex task was broken up into smaller problems to solve, all of which you had choices on how to handle. ]&f"
+				""
+				"&7[lThis is a very important principle when it comes to taking on more complicated automation tasks later in the pack.]&f"
+				""
+				"&7[Instead of viewing the entire monolith of the task, really try to break down the steps, see what the task actually asks of you. You will often find that it is easier than anticipated.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Deliver → Place → Clock (or) Detect → Break → Collect → Loop Forever →]&f"
+			]
+			icon: "botania:livingwood_log"
+			id: "10A2398723CBC444"
+			subtitle: "如何分解复杂任务&7[How to break up a complex task]&f"
+			tasks: [
+				{
+					id: "08016D774DCA4EF6"
+					title: "你是个农民吗？自动化这个"
+					type: "checkmark"
+				}
+			]
+			title: "木头……不是已经活了吗？&7[Isn't... Wood Already Alive?]&f"
+			x: -1.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["60A789A9FD9C1289"]
+			icon: "create:andesite_alloy"
+			id: "7A974BCCA6882D04"
+			tasks: [
+				{
+					id: "7388F1D5147842E8"
+					type: "checkmark"
+				}
+			]
+			title: "锂维斯合金的双胞胎&7[Livisite Alloy's Twin]&f"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["679AC30680D0664F"]
+			description: [
+				"等等,但是 &b砂带机&r 被 &c黄铜外壳&r 锁住了.我们难道不需要自动化吗？"
+				""
+				"&e好眼力&r!但 &e还不够锐利&r."
+				""
+				"这个配方正是一个 &o邀请&r,让你更仔细地查看现有配方."
+				""
+				"&n&o&d学会深入浏览REI中的配方链&r.你可能会发现一个变通方法…… &7提示 提示&r."
+				""
+				""
+				"&7[Wait but the belt sander is locked behind a brass casing. Don't we need to automate things?]&f"
+				""
+				"&7[Good eye! But not sharp enough.]&f"
+				""
+				"&7[This recipe specifically is an invitation to look more closely at existing recipes. ]&f"
+				""
+				"&7[Learn to dive through the recipe chains in REI. You may spot a work around.... Hint Hint.]&f"
+			]
+			icon: "botania:polished_livingrock"
+			id: "1ECD32BB25F43FC0"
+			subtitle: "自动打磨？!&7[Automatic Sanding?!]&f"
+			tasks: [
+				{
+					id: "73671101896D22B9"
+					type: "checkmark"
+				}
+			]
+			title: "砂动&7[Shmove]&f"
+			x: 1.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"1ECD32BB25F43FC0"
+				"7667563D092228C1"
+				"3A9D304009725ECF"
+			]
+			description: [
+				"现在,你的&n活木板&r、&n活体合金&r和&n磨制活石&r都已实现自动化,在建造你的&d镂空活木&r自动化之前,你需要做一个重要的决定."
+				""
+				"&a&n自动合成&r,搭配&b工艺板条箱&r,并处理&c红石&r."
+				""
+				"&4&n手动合成&r,直到&e机械合成器&r可用."
+				"{@pagebreak}"
+				"这是一个&n&e重要决定&r,因为这个配方并不是唯一一个需要在你能制造机械合成器之前&o&e手动合成&r的配方."
+				""
+				"具体来说,有&d10个配方&r属于高难度合成类型,其中一个涉及&c不可堆叠物品&r."
+				"{@pagebreak}"
+				"这个决定取决于你的&e个人喜好&r和对手动任务的&e容忍度&r."
+				""
+				"之所以提出这个决定,是因为你会遇到多个节点,你可能很想&c推迟自动化&r,直到你能拼凑出更好的方案."
+				""
+				"这个决定是否明智,取决于在你&c放弃现有选项&r的同时,需要多久才能达到那个\"&a更好的东西&r\"."
+				""
+				""
+				"&7[Now, with your livingwood planks, livisite alloy, and polished livingrock all automated you have an important decision before bulding your etched living wood automation.]&f"
+				""
+				"&7[Autocraft with crafty crates and deal with redstone.]&f"
+				""
+				"&7[Manually craft until mechanical crafters are available.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[This is an important decision to make because this recipe won't be the only one that needs crafting before you can create mechanical crafters.]&f"
+				""
+				"&7[Specifically 10 recipes are hard crafting-type requirements. One of which features an unstackable item.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[The decision here is of personal taste and tolerance for manual tasks.]&f"
+				""
+				"&7[And this decision is brought up because there will be several points where you may be tempted to put off automation until you can claw up to something better.]&f"
+				""
+				"&7[Whether or not that is a good decision comes down to the time it will take to get to that \"better thing\" while also forgoing the available option.]&f"
+			]
+			icon: "nyagibits_bytes:etched_living_wood"
+			id: "1440D789406EF358"
+			subtitle: "抉择,抉择……&7[Decisions Decisions...]&f"
+			tasks: [
+				{
+					id: "105D977024CBD48C"
+					title: "选择你的毒药"
+					type: "checkmark"
+				}
+			]
+			title: "附带配方眼疲劳&7[Comes With Recipe Eye Strain]&f"
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"7A974BCCA6882D04"
+				"1440D789406EF358"
+			]
+			description: [
+				"随着&b镂空活木&r和&b安山合金&r在工厂中大量产出,你现在可以&a几乎不劳神&r地享受&d安山机壳&r了."
+				""
+				"如果你选择快速部署一个&e机械手&r来自动完成最后一步,那么&o个人参与度&r会更低."
+				"{@pagebreak}"
+				"现在,这里有一个&n&a重要的思维转变&r,对于未来的发展至关重要."
+				""
+				"配方复杂度从此会以难以置信的速度攀升,很容易让人感到&c不知所措&r."
+				"{@pagebreak}"
+				"能帮助你平息这些想法的思维转变是:"
+				""
+				"当新事物实现&a自动化&r后,你可以放心地&b忘记之前的所有步骤&r."
+				"{@pagebreak}"
+				"更明确地说,让我们来思考制作&d齿轮箱&r."
+				""
+				"自然而然地,看到配方时,你需要考虑每一个&e子组件&r的合成,因为以前都是手工完成的."
+				""
+				"但现在有了&a自动化的机壳&r,很大一部分脑内配方追踪就&n不再需要了&r."
+				"{@pagebreak}"
+				"现在你可以&n只考虑如何制作&d齿轮&r了,一半工作已经完成!"
+				""
+				"而且,如果你把齿轮的合成也&a自动化&r,那么任何涉及齿轮箱的用途都可以被抽象为\"&b基本免费&r\"或\"&b无关紧要&r\"."
+				"{@pagebreak}"
+				"这样,你可以&d聚焦视野&r于直接可及的事物,同时解放大脑,无需担心之前的一切."
+				""
+				"毕竟,你在家做意大利面时,不会去想&e如何制作面条、酱汁、奶酪和肉&r,你只是专注于做意大利面."
+				""
+				"&l&o&b现在就去铺开你的机械意大利面吧!&r"
+				""
+				""
+				"&7[With both etched living wood and andesite alloy being cranked out in the factory you can now enjoy andesite casings for little to no personal involvement.]&f"
+				""
+				"&7[Even less personal involvement if you chose to rush a deployer to finish the final step automatically. ]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Now here is an important shift in thinking that is vital to internalize moving forward.]&f"
+				""
+				"&7[Recipe complexity ramps up incredibly fast beyond this point and it can be very easy to get overwhelmed.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[The shift in thinking that can help quell those thoughts is this:]&f"
+				""
+				"&7[When a new thing is automated, you can safely forget about all the previous steps.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[To be more clear about this let's think about crafting Gearboxes.]&f"
+				""
+				"&7[Naturally when seeing the recipe you are needing to factor in crafting every single sub-component since it was all done by hand.]&f"
+				""
+				"&7[But now with automated casings, a large chunk of that mental recipe tracking simply doesn't need to happen anymore.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Now you have the luxury of only thinking about crafting the cogs. Half the work is already done!]&f"
+				""
+				"&7[And if you automate crafting the cogs well, that means any use-case that has a gearbox involved can be abstracted away to being \"basically free\" or \"irrelevant.\"]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[In this way you can tighten your view to what is directly available to you while also freeing your brain from needing to worry about everything that comes before.]&f"
+				""
+				"&7[After all when you make spaghetti at home you don't think about making the noodles, sauce, cheese, and meat. You simply focus on making spaghetti.]&f"
+				""
+				"&7[lNow go and make your mechanical spaghetti sprawl!]&f"
+			]
+			icon: "create:andesite_casing"
+			id: "24F263BFA0B3056C"
+			subtitle: "更少劳动 = 现在免费*!&7[Less Labor = It's free* now!]&f"
+			tasks: [
+				{
+					id: "16A5B52FE76B8D2F"
+					title: "外壳现在便宜了!"
+					type: "checkmark"
+				}
+			]
+			title: "半手动封装&7[Semi Manual Encasement]&f"
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["6E61C014A48DD33A"]
+			description: [
+				"[W] 思考！&r"
+				""
+				"&d植物魔法&f是一个科技模组，所以它有……嗯，可以说是一个存储系统，但它更像是一个&o物流&r系统。"
+				"这就是魔像，一个通常因为需要后期资源而被大多数人忽略的系统。但在这里，它非常早期就可用了。"
+				""
+				"开始前，先制作一个&3&a主媒体火花&f&r和几个&d&a多媒体火花&f&r。"
+				"然后，将火花放置在你希望魔像网络访问的任何容器上方。"
+				""
+				"网络中必须有一个主媒体火花，但它本身无法访问容器。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[Botania is a tech mod, so it has a...well it can be a storage system, but it's more of a logistics system.]&f"
+				"&7[This is corporea, a system usually ignored by most due to requiring lategame resources. Not here, it is available very early on.]&f"
+				""
+				"&7[To begin, make a Master Corporea Spark and a few Corporea Sparks.]&f"
+				"&7[Then, place the sparks over any inventory you want your corporea network to access.]&f"
+				""
+				"&7[There must be one master spark somewhere in the network, but it will not be able to access an inventory itself.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "botania:corporea_spark"
+			id: "1BDC7381D6607E31"
+			subtitle: "大规模重排？!&7[Massive retier?!]&f"
+			tasks: [
+				{
+					id: "7F1B5A8DA51F3038"
+					title: "电击"
+					type: "checkmark"
+				}
+			]
+			title: "最好的存储系统&7[The Best Storage System]&f"
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1BDC7381D6607E31"]
+			description: [
+				"[W] 思考！&r"
+				""
+				"要相互连接，&n两个&r魔像火花必须在彼此&a8格&r范围内。"
+				""
+				"如果只是架设桥接空隙，你可以使用魔像方砖&b扩展网络&r，而无需不必要地添加更多容器。"
+				"{@pagebreak}"
+				"它们也是放置&d主媒体火花&r的绝佳位置，因为主媒体火花本身无法访问容器，但受到&e相同的放置限制&r。"
+				""
+				"它们看起来也很酷。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[To connect to each other, two corporea sparks must be within 8 blocks of eachother.]&f"
+				""
+				"&7[To place sparks just to bridge a gap, you can use Corporea blocks and extend the network without needlessly adding more inventories.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[They're also perfect to place the master corporea spark on, since it can't access an inventory anyway, but is subject to the same placement restrictions.]&f"
+				""
+				"&7[They also just look cool.]&f"
+			]
+			icon: "botania:corporea_block"
+			id: "785652262D0F8C91"
+			subtitle: "岩石但闪闪发光&7[Rock but glittery]&f"
+			tasks: [
+				{
+					id: "651A918E5FCB1D7C"
+					title: "紫色"
+					type: "checkmark"
+				}
+			]
+			title: "闪亮的方块&7[Sparkly Block]&f"
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["785652262D0F8C91"]
+			description: [
+				"[W] 思考！&r"
+				""
+				"&d&a多媒体索引&f&r是玩家从魔像网络中提取物品的主要方式。"
+				""
+				"使用时，&a站在附近&r，然后&a开始说话&r &7（发送聊天消息）&r"
+				"如果索引准备就绪，你会在它附近看到&b一圈火花&r，并且在打开聊天框时会看到一条消息。"
+				"{@pagebreak}"
+				"你的消息不会发送到世界聊天，而是会被&e解读&r为请求，然后从连接的容器中取出物品，并从索引中弹出。"
+				""
+				"&n示例&r：说\"&d3个铁锭&r\"会从网络中弹出&d3个铁锭&r。"
+				"请求的完整可能性相当复杂，因此建议查阅植物魔法辞典&a了解更多信息&f。"
+				"{@pagebreak}"
+				"还有与&eREI&r搜索的特殊互动！请务必查看&l&d自动化与你！&f > &b&a寄生巢穴&f必须生长&r"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[The Corporea Index is the main method for a player to withdraw items from a corporea network.]&f"
+				""
+				"&7[To use it, stand near it, and start talking (send a chat message)]&f"
+				"&7[If the index is ready to use, you will see a circle of sparks near it and a message while the chat box is open.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Instead of being sent out to the world, your message will be interpreted as a request and the item will be withdrawn from a connected inventory and pop out of the index.]&f"
+				""
+				"&7[Example: Saying \"3 iron ingots\" will pop 3 iron ingots from the network.]&f"
+				"&7[The full possibilities of requests are quite complex, so it's recommended to consult the lexica botania for more info.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[There is also special interactions with REI search! Make sure to check out lAutomation and You! > The Factory Must Grow]&f"
+			]
+			icon: "botania:corporea_index"
+			id: "616464677ADE6DB4"
+			subtitle: "思考这个……呃,小玩意儿&7[Ponder the or- uh, thingy]&f"
+			tasks: [
+				{
+					id: "09D40251E15BA879"
+					title: "嘿!给我!"
+					type: "checkmark"
+				}
+			]
+			title: "说出你的需求&7[Speaking Your Demands]&f"
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["616464677ADE6DB4"]
+			description: [
+				"[W] 思考！&r"
+				""
+				"&d&a多媒体漏斗&f&r是你使用魔像网络自动运输物品的主要方式。"
+				""
+				"使用时，将其放置在一个容器上方，然后在它上面放一个&b魔像火花&r以连接到网络。"
+				"{@pagebreak}"
+				"在漏斗上放一个&e物品展示框&r，然后将要请求的物品放入展示框。"
+				""
+				"旋转它来选择数量："
+				""
+				"&l数量：&r 1, 2, 4, 8, 16, 32, 48, 64"
+				""
+				"最后，给予它一个&c红石脉冲&r来请求物品，并将其放入&a下方的容器&r中，或者&7如果漏斗下方有一个实心方块且该方块下方还有容器&r，则通过该方块放入容器中。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[The Corporea Funnel is your main method of automatically transporting items with the corporea network.]&f"
+				""
+				"&7[To use it, place it over an inventory, then place a corporea spark on it to connect it to the network.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Place an item frame on the funnel, then put the item to request in the frame. ]&f"
+				""
+				"&7[Rotate it to select the amount:]&f"
+				""
+				"&7[lAmounts: 1, 2, 4, 8, 16, 32, 48, 64]&f"
+				""
+				"&7[Finally, give it a redstone pulse to request the item and put it in the inventory underneath or, if there is a solid block under the funnel and an inventory below that, into that inventory through the block.]&f"
+			]
+			icon: "botania:corporea_funnel"
+			id: "1829036099806630"
+			subtitle: "谁还需要AE2?&7[Who even needs ae2?]&f"
+			tasks: [
+				{
+					id: "72C76F78F54F4570"
+					title: "心灵感应偷走"
+					type: "checkmark"
+				}
+			]
+			title: "给我!但在这边&7[Gimmi! But over here]&f"
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["616464677ADE6DB4"]
+			description: [
+				"[W] 思考！&r"
+				""
+				"&a多媒体拦截器&f在魔像请求无法满足时会发出一个&c红石脉冲&r。"
+				""
+				"在它上面放一个&e物品展示框&r会将其作用过滤为仅展示框中的物品。"
+				""
+				"&c红石脉冲&r可以用于任何用途，但预期用途是激活一个合成该物品的系统。"
+				""
+				"这用于自动化非常巧妙。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[The Corporea Interceptor emits a redstone pulse whenever a corporea request cannot be fulfilled.]&f"
+				""
+				"&7[Placing an item frame on it will filter its action to just the item within the frame.]&f"
+				""
+				"&7[The redstone pulse can be used for anything, but the intended use is to activate a system that crafts the item.]&f"
+				""
+				"&7[Deceptively useful for automation.]&f"
+			]
+			icon: "botania:corporea_interceptor"
+			id: "4FDDF94EC02A0D02"
+			subtitle: "实际构建你的配方树&7[Physically making your recipe tree]&f"
+			tasks: [
+				{
+					id: "21B47D2ED5678E91"
+					title: "自动化合成!只是更痛苦!"
+					type: "checkmark"
+				}
+			]
+			title: "让我帮你拿&7[Let me get that for you]&f"
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4FDDF94EC02A0D02"]
+			description: [
+				"[W] 思考！&r"
+				""
+				"&d拦截器&r对于自动化很有用，但它不处理物品补充后满足原始请求的任务。"
+				""
+				"这个任务由&a多媒体固定器&f完成。"
+				"将其放置在&a多媒体拦截器&r的&n旁边&r。无需在固定器上放置火花。"
+				"{@pagebreak}"
+				"当拦截器激活时，固定器会&a记住&r原始请求是什么。向其发送一个&c红石脉冲&r会&b重新触发原始请求&r，无论它来自网络中的哪个位置（漏斗、索引或魔方）。"
+				""
+				"换句话说，它的作用是当物品补充完毕时通知网络，并尝试再次满足该请求。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[The Interceptor is useful for automation, but it doesn't handle fulfulling the original request once the item has been resupplied.]&f"
+				""
+				"&7[That task goes to the Corporea Retainer.]&f"
+				"&7[Place it next to a Corporea Interceptor. No need to place a spark on the retainer.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[When the interceptor activates, the retainer will remember what the original request was. Sending a redstone pulse to it will re-trigger the original request, from wherever in the network it came from, be it a funnel, index or cube.]&f"
+				""
+				"&7[In other words, its purpose is to signal to the network when an item has been resupplied and to try to fulfill the request again.]&f"
+			]
+			icon: "botania:corporea_retainer"
+			id: "56BAD950091D55D1"
+			subtitle: "我忘了&7[I forgor]&f"
+			tasks: [
+				{
+					id: "1B6CBF03963F7EF1"
+					title: "我想起来了"
+					type: "checkmark"
+				}
+			]
+			title: "等等,这又该放哪儿？&7[Hold up where does this go again?]&f"
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["12057422FF5BBB46"]
+			description: [
+				"为什么合成台的配方变了&r？!"
+				""
+				"压缩是一个&d专家包&r!这意味着原版和其他模组的机制被&b大幅修改&r并交叉整合,以产生独特的体验."
+				""
+				"&e当然,这里的体验就像住在一个地板是砂纸传送带的房间里,但别怕,&e教程-教程任务线&r会温柔地鞭打你,而不是粗暴地鞭打你 <3&r"
+				""
+				""
+				"&7[Why is the crafting table recipe changed?!]&f"
+				""
+				"&7[Compression is an expert pack! Meaning the mechanics from base game and other mods are HEAVILY modified and cross-integrated to produce a unique experience]&f"
+				""
+				"&7[Granted the experience here is like living in a room where the floor is a sand paper conveyor belt, but do not fear, the Tutorial-Tutorial quest line will gently beat you instead of un-gently beating you <3]&f"
+			]
+			icon: "minecraft:crafting_table"
+			id: "6F181CBD1F58B946"
+			subtitle: "查看REI!!!!&7[Check REI!!!!]&f"
+			tasks: [
+				{
+					id: "567009DA0DF35843"
+					title: "0.1.0,时光飞逝"
+					type: "checkmark"
+				}
+			]
+			title: "来自热门游戏《我的世界》的合成小玩意儿&7[The Crafting Thing From The Hit Game Minecraft]&f"
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6F181CBD1F58B946"]
+			description: [
+				"你可能注意到了天空中美丽的&cr&ea&ei&an&b&9o&dw&r.这表示世界是&e玻璃花园&r种类."
+				""
+				"这意味着一个重要的事情:&dShift键 + &a右键点击&f &5泥土&d来获得卵石!&r"
+				""
+				"卵石可以合成为&b圆石&r"
+				""
+				""
+				"&7[You may have noticed the beautiful rainbow up in the sky. This is an indicator that the world is of the Garden Of Glass variety.]&f"
+				""
+				"&7[This means 1 important thing. Shift right click dirt for pebbles!]&f"
+				""
+				"&7[Pebbles can be crafted into cobblestone]&f"
+			]
+			icon: "minecraft:cobblestone"
+			id: "10A6343D18D3A913"
+			subtitle: "是草方块,不是普通的草&7[Grass blocks not regular grass]&f"
+			tasks: [
+				{
+					id: "720B2AE71E75F8CC"
+					title: "用自动点击器做这个声音巨大"
+					type: "checkmark"
+				}
+			]
+			title: "压碎&a地属性&f&7[Pound The Ground]&f"
+			x: 0.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["322E8B40B0197798"]
+			description: [
+				"&d&a花药台&f&r将是你的第二个主要合成器."
+				""
+				"使用时,只需用&b碗&r装满&b水&r,然后根据配方将物品扔进花药台."
+				""
+				"最后,花药台会要求一个&e试化品(完成物品)&r,将其扔入即可完成合成."
+				""
+				""
+				"&7[The Petal Apothecary will be your second main crafer ]&f"
+				""
+				"&7[To use it, simply fill it with water using a bowl and toss items into the apothecary corresponding to the recipe]&f"
+				""
+				"&7[Finally a reagent item (finishing item) will be requested by the apothecary, toss it in and the craft will complete]&f"
+			]
+			icon: "botania:apothecary_default"
+			id: "56B11633B6E55BF8"
+			subtitle: "它需要水,来自碗的水,一碗水,请别忘了水&7[It needs water, water from a bowl, bowl of water, please don't forget the water]&f"
+			tasks: [
+				{
+					id: "79DA56623F6003CD"
+					title: "Don't忘了水,它需要水"
+					type: "checkmark"
+				}
+			]
+			title: "你的另一个合成台&7[Your Other Crafting Table]&f"
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["56B11633B6E55BF8"]
+			description: [
+				"&e关于一碗水的小贴士:&r"
+				""
+				"水只能在&e1格深的水面&r处收集,因为互动需要右键点击水源方块下方的方块."
+				""
+				""
+				"&7[Small note about the bowl of water:]&f"
+				""
+				"&7[Water can only be collected in 1 block deep portions of water as the interaction requires the right-click target to be a block under the water source block]&f"
+			]
+			icon: {
+				Count: 1
+				id: "botania:water_bowl"
+				tag: {
+					Fluid: {
+						Amount: 1000
+						FluidName: "minecraft:water"
+					}
+				}
+			}
+			id: "7182388FCC361CB0"
+			subtitle: "双周付薪,第二周的水汤&7[Paid biweekly, week 2 water soup]&f"
+			tasks: [
+				{
+					id: "4C7D97DC908013F0"
+					title: "bou' o' wo'ta'"
+					type: "checkmark"
+				}
+			]
+			title: "挖木特&7[Wamter]&f"
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["616464677ADE6DB4"]
+			description: [
+				"[W] 思考！&r"
+				""
+				"要使用&d&a多媒体水晶魔方&f&r，将其放置在任何地方，然后用一个&b魔像火花&r连接到网络。"
+				""
+				"然后，&n右键点击&r一个物品。魔方现在会显示该物品在魔像网络中的数量。"
+				"{@pagebreak}"
+				"&n左键点击&r它会请求&e一个&r该物品，并使其在魔方附近弹出。&nShift+左键点击&r会请求&a一组&r。"
+				""
+				"为防止意外更改查看的物品，&nShift+右键点击&r魔方，使用一个&b&a森林法杖&f&r来锁定它。"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[To use the Corporea Crystal Cube, place it anywhere and connect it to the network with a corporea spark.]&f"
+				""
+				"&7[Then, right-click it with an item. The cube will now show the amount of that item in its corporea network.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Left-Clicking it will request one of said item and pop it near the cube. Shift-Left-Clicking will request a stack.]&f"
+				""
+				"&7[To prevent accidentially changing the viewed item, shift-right-click the cube with a Wand of the Forest to lock it.]&f"
+			]
+			icon: "botania:corporea_crystal_cube"
+			id: "71893BAA75FC3D55"
+			subtitle: "不不,这才是要思考的魔方.但另一个东西也是个魔方？管他呢,我不知道&7[No no this is the cube to ponder. But the other thing is also a cube? Whatever idk]&f"
+			tasks: [
+				{
+					id: "5676DF0C1A4544BD"
+					title: "眯眼看的话基本上就是个抽屉"
+					type: "checkmark"
+				}
+			]
+			title: "思考这个……魔方？&7[Pondering the...Cube?]&f"
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1BDC7381D6607E31"]
+			description: [
+				"其中一些方块过于复杂,无法用合理的文字解释."
+				""
+				"&a植物魔法辞典&d植物魔法&f&r包含了所有关于&d植物魔法&f的信息."
+				"用一本书和树苗合成基础版本,然后将其与一个&a多媒体火花&r结合,即可立即查看大部分条目."
+				""
+				"魔像在\"&d末影奇异饰品&f&r\"部分有解释."
+				""
+				""
+				"&7[Some of these blocks are too complex to explain in a reasonable amount of words.]&f"
+				""
+				"&7[The Lexica Botania contains all the information about all things Botania.]&f"
+				"&7[Craft the basic one with a book and a sapling, then combine it with a Corporea Spark to see most entries right away.]&f"
+				""
+				"&7[Corporea is explained in the \"Ender Artifacts\" section.]&f"
+			]
+			icon: {
+				Count: 1
+				id: "botania:lexicon"
+				tag: {
+					"botania:elven_unlock": 1b
+				}
+			}
+			id: "2A713A1369B51963"
+			subtitle: "呵,不错&7[Heh, Neat]&f"
+			tasks: [
+				{
+					id: "76957459384BF856"
+					title: "Patchouli是Vazkii制作的模组!"
+					type: "checkmark"
+				}
+			]
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["21625928069FF7FA"]
+			description: [
+				"你可以在世界各地找到&a神秘花&r."
+				"通常以小簇的形式出现,共有16种不同颜色,每种都有矮株和高株两个变种."
+				""
+				"它们以其独特的彩色外观和发出的精灵般的闪光而容易辨认."
+				""
+				"它们都可以合成为&2神秘花瓣&r,这是制作纯银雏菊和推进进程所需的材料."
+				""
+				"&a要获得更多,将一片花瓣种在地上,然后使用骨粉."
+				""
+				"&e注:纯银雏菊可以使用任何颜色的花瓣合成,而不仅仅是白色."
+				"&c但你最终需要所有颜色的花瓣."
+				""
+				""
+				"&7[You can find Mystical flowers scattered all over the world.]&f"
+				"&7[Typically found in small clusters, there's 16 different colors, and each one has both a short and a tall variant.]&f"
+				""
+				"&7[They're easily recognizable from their unique colorful look and the wisp-like sparkles they emit.]&f"
+				""
+				"&7[They all craft into Mystical Petals which you'll need to make the pure daisy and progress.]&f"
+				""
+				"&7[To get more, plant a petal in the ground and use bonemeal on it.]&f"
+				""
+				"&7[Note: The pure daisy is craftable with any color petal instead of just white.]&f"
+				"&7[You will however eventually need the full spectrum of them.]&f"
+			]
+			icon: "botania:white_mystical_flower"
+			id: "322E8B40B0197798"
+			subtitle: "使用你的花袋!&7[Use your flower pouch!]&f"
+			tasks: [
+				{
+					id: "6C0F8A288A4D0E0C"
+					title: "如此闪亮!"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["7667563D092228C1"]
+			description: [
+				"现在,来尝尝&e&l&o缩放配方&r的滋味."
+				""
+				"构建相同设置的复制品很快就会变得&c枯燥&r,尤其在没有大规模建造工具的情况下."
+				""
+				"相反,这个包允许你&d交换输入&r为更复杂的版本,从而每次获得更多产出!"
+				""
+				"本例中,将铁粒换为&a黄铜粒&r."
+				"{@pagebreak}"
+				"这样,现有设置可以&a与你一同成长&r,而不是每次升级都需要&c拆除&r."
+				""
+				""
+				"&7[And now, for a taste of lscaling recipes.]&f"
+				""
+				"&7[Building copies of the same setup gets old quickly, especially without mass construction tools.]&f"
+				""
+				"&7[Instead this pack opts for letting you swap inputs for more complex versions and getting more per craft! ]&f"
+				""
+				"&7[In this case swapping the iron nugget for a brass nugget.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[This way existing setups can grow with you instead of needing to be torn up every upgrade.]&f"
+			]
+			icon: "create:brass_nugget"
+			id: "02F4BEF888F769B9"
+			subtitle: "缩放机制时间!&7[Scale mechanic time!]&f"
+			tasks: [
+				{
+					id: "15D1D29AD2B6E5BA"
+					title: "更多"
+					type: "checkmark"
+				}
+			]
+			title: "提升 I&7[Boost I]&f"
+			x: -1.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"7667563D092228C1"
+				"02F4BEF888F769B9"
+			]
+			description: [
+				"还需要&o更多&r合金？幸运的是,只需添加一个简单的&d青铜粒&r就能再次加倍产量!"
+				""
+				"什么？搅拌机还在执行&c旧配方&r？"
+				""
+				"这就是&b过滤器&r发挥作用的地方!"
+				"{@pagebreak}"
+				"你可能已经注意到,盆配方会在实际合金之前显示&e副产物物品&r."
+				""
+				"&a这并非错误&r!"
+				""
+				"{image:compression:textures/quests/filter_basin_livisite.png width:185 height:100 align:center}"
+				""
+				"由于&c内部问题&r,盆只遵循输出列表中&n第一个&r物品的&b过滤器&r."
+				"{@pagebreak}"
+				"这允许你将盆或&b列表过滤器&r过滤到该副产物物品."
+				""
+				"{image:compression:textures/quests/filter_ui.png width:185 height:68 align:center}"
+				""
+				"你现在可以&o&n&6保证&r你的机器执行你想要的配方!"
+			]
+			icon: "thermal:bronze_nugget"
+			id: "1D5E49CF2F3ED329"
+			subtitle: "过滤技术"
+			tasks: [
+				{
+					id: "304525D1F29F1BD9"
+					title: "更多更多"
+					type: "checkmark"
+				}
+			]
+			title: "加速 II"
+			x: -1.5d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"7667563D092228C1"
+				"1D5E49CF2F3ED329"
+			]
+			description: [
+				"&o&l还是不够活体合金？!&r"
+				""
+				"扔进一个&d康斯坦坦粒&r,并且记得更换过滤器!"
+				""
+				""
+				"&7[lStill not enough livisite alloy?!]&f"
+				""
+				"&7[Toss in a constantan nugget, and be sure to change the filters!]&f"
+			]
+			icon: "thermal:constantan_nugget"
+			id: "47A9A4193B7EB0DA"
+			subtitle: "缩放!缩放!缩放!&7[Scale Scale Scale!]&f"
+			tasks: [
+				{
+					id: "183B8AAB456F7DC0"
+					title: "更多更多更多!!!"
+					type: "checkmark"
+				}
+			]
+			title: "提升 III&7[Boost III]&f"
+			x: -1.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"7A974BCCA6882D04"
+				"025F10E72C0B8392"
+			]
+			description: [
+				"还需要&o更多&r合金？幸运的是,只需添加一个简单的&d铸铁粒&r就能再次加倍产量!"
+				""
+				"什么？搅拌机还在执行&c旧配方&r？"
+				""
+				"这就是&b过滤器&r发挥作用的地方!"
+				"{@pagebreak}"
+				"你可能已经注意到,盆配方会在实际合金之前显示&e副产物物品&r."
+				""
+				"&a这并非错误&r!"
+				""
+				"{image:compression:textures/quests/filter_basin_andesite.png width:185 height:100 align:center}"
+				""
+				"由于&c内部问题&r,盆只遵循输出列表中&n第一个&r物品的&b过滤器&r."
+				"{@pagebreak}"
+				"这允许你将盆或&b列表过滤器&r过滤到该副产物物品."
+				""
+				"{image:compression:textures/quests/filter_ui.png width:185 height:68 align:center}"
+				""
+				"你现在可以&o&n&6保证&r你的机器执行你想要的配方!"
+			]
+			icon: "createdeco:industrial_iron_nugget"
+			id: "2B48314A99226E2F"
+			subtitle: "过滤技术"
+			tasks: [
+				{
+					id: "551FC147A78420F6"
+					title: "更多更多"
+					type: "checkmark"
+				}
+			]
+			title: "加速 II"
+			x: 1.5d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"7A974BCCA6882D04"
+				"2B48314A99226E2F"
+			]
+			description: [
+				"&o&l还是不够安山合金？!&r"
+				""
+				"那你运气不好了,因为下一级需要&d钢粒&r."
+				""
+				"想知道在制作&e鼓风炉砖&r之前,有没有办法&e从世界上搜刮一些&r……"
+				""
+				""
+				"&7[lStill not enough andesite alloy?!]&f"
+				""
+				"&7[Well you're out of luck, for the next level up needs steel nuggets. ]&f"
+				""
+				"&7[Wonder if there's any way to scrounge some from the world before making a blast brick furnace...]&f"
+			]
+			icon: "immersiveengineering:nugget_steel"
+			id: "133C259229A0E4EF"
+			subtitle: "哦豁,还不到时候,抱歉!&7[Oooo not quite yet sorry!]&f"
+			tasks: [
+				{
+					id: "7742C51FB7F3452A"
+					title: "更多——啊:("
+					type: "checkmark"
+				}
+			]
+			title: "提升 III……等等&7[Boost III... wait]&f"
+			x: 1.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["7A974BCCA6882D04"]
+			description: [
+				"现在,来尝尝&e&l&o缩放配方&r的滋味."
+				""
+				"构建相同设置的复制品很快就会变得&c枯燥&r,尤其在没有大规模建造工具的情况下."
+				""
+				"相反,这个包允许你&d交换输入&r为更复杂的版本,从而每次获得更多产出!"
+				""
+				"本例中,将铁粒换为&a殷素粒&r."
+				"{@pagebreak}"
+				"这样,现有设置可以&a与你一同成长&r,而不是每次升级都需要&c拆除&r."
+				""
+				""
+				"&7[And now, for a taste of lscaling recipes.]&f"
+				""
+				"&7[Building copies of the same setup gets old quickly, especially without mass construction tools.]&f"
+				""
+				"&7[Instead this pack opts for letting you swap inputs for more complex versions and getting more per craft! ]&f"
+				""
+				"&7[In this case swapping the iron nugget for an invar nugget.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[This way existing setups can grow with you instead of needing to be torn up every upgrade.]&f"
+			]
+			icon: "thermal:invar_nugget"
+			id: "025F10E72C0B8392"
+			subtitle: "缩放机制时间!&7[Scale mechanic time!]&f"
+			tasks: [
+				{
+					id: "5EF291C10B84E126"
+					title: "更多"
+					type: "checkmark"
+				}
+			]
+			title: "提升 I&7[Boost I]&f"
+			x: 1.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["3B239E07261D8D7D"]
+			description: [
+				"&a&n&l检查清单:&r"
+				""
+				"&d已自动化的&a安山机壳&f.&r"
+				""
+				"&e拥有一个机械手.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e每1-2个&a安山机壳&f机械手搭配1个&a黄铜机壳&f机械手.&r"
+				""
+				""
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated Andesite Casings.]&f"
+				""
+				"&7[Having a deployer.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1 Deployer on Brass Casings per 1-2 Deployers on Andesite Casings.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "create:brass_casing"
+			id: "38D12B5F0800566A"
+			subtitle: "一个更盒子的盒子&7[A boxier box]&f"
+			tasks: [
+				{
+					id: "113D434898B7B3BE"
+					title: "闪亮盒子"
+					type: "checkmark"
+				}
+			]
+			title: "一个闪亮的新资源消耗处&7[A Shiny New Resource Sink]&f"
+			x: 0.5d
+			y: 23.5d
+		}
+		{
+			dependencies: [
+				"552DD25027690140"
+				"36EA315878C88EBE"
+				"49C19A8B5519A87F"
+				"67839BBF21FEC1E4"
+				"526B74809D6455D8"
+			]
+			description: [
+				"&a&n&l检查清单:&r"
+				""
+				"&d已自动化的8物品输入系统.&r"
+				"&e&a与门&f控制或同步输入黄铜管道应该能帮上忙.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e每个粗制&a机械零件&f堆使用1台压制机.&r"
+				""
+				""
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated 8 item input system.]&f"
+				"&7[AND Gate control or sync-input brass tunnel should help here.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1 Press on Pile of Crude Mechanical Parts.]&f"
+			]
+			icon: "nyagibits_bytes:pile_of_crude_mechanical_parts"
+			id: "3B239E07261D8D7D"
+			subtitle: "整合在一起&7[Putting it all together]&f"
+			tasks: [
+				{
+					id: "4C0BD3355FC976A7"
+					title: "快到了……"
+					type: "checkmark"
+				}
+			]
+			title: "一堆乱七……有用的组件&7[A Pile Of Bullsh- Useful Components]&f"
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"37084732C1D76991"
+				"21F5BFE011A81849"
+			]
+			description: [
+				"&a&n&l检查清单:&r"
+				""
+				"&d已自动化的齿轮 \\\\\\\\ 大齿轮.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e每个齿轮堆(&n无序合成&r&e)使用1台搅拌机.&r"
+				""
+				""
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated Cogs \\\\ Large Cogs.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1 Mixer on Pile Of Cogs (Shapeless Crafting).]&f"
+			]
+			icon: "nyagibits_bytes:pile_of_cogs"
+			id: "552DD25027690140"
+			subtitle: "只需再走52步!&7[Only 52! moves to go]&f"
+			tasks: [
+				{
+					id: "56016B980A85F811"
+					title: "这个应该简单"
+					type: "checkmark"
+				}
+			]
+			title: "汉诺塔零件&7[Tower of Hanoi Piece]&f"
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["21F5BFE011A81849"]
+			description: [
+				"&a&n&l检查清单:&r"
+				""
+				"&d已自动化的活木&a处理&f(原木去皮原木台阶).&r"
+				""
+				"&e用于提升输入的齿轮(&n推荐&r&e).&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e每台&a大齿轮&f使用1-2台合成器.&r"
+				""
+				""
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated Living Wood Processing (Logs -> Stripped Log Slabs).]&f"
+				""
+				"&7[Cogs for boosted input (Recommended).]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1-2 Crafters on Large Cogwheels.]&f"
+			]
+			icon: "create:large_cogwheel"
+			id: "37084732C1D76991"
+			subtitle: "这真的让我的齿轮卡住了&7[This REALLY grinds my cogs]&f"
+			tasks: [
+				{
+					id: "06E9B5B15771CC1F"
+					title: "更多合成步骤!!!"
+					type: "checkmark"
+				}
+			]
+			title: "齿轮++&7[Cogwheel++]&f"
+			x: 0.5d
+			y: 19.5d
+		}
+		{
+			dependencies: ["0B5F5B6B7780F35A"]
+			description: [
+				"&a&n&l清单:&r"
+				""
+				"&d自动化活木.&r"
+				""
+				"&d自动化活木 &a处理&f(原木木板).&r"
+				""
+				"&e黄铜粒合成以提升输入(&n推荐&r&e).&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e1-4台锯子处理木板台阶.&r"
+				""
+				"&e1-2台合成器处理木板楼梯.&r"
+				""
+				"&e1-2台合成器处理齿轮.&r"
+				""
+				""
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated Living Wood.]&f"
+				""
+				"&7[Automated Living Wood Processing (Logs -> Planks).]&f"
+				""
+				"&7[Brass nugget crafting for boosted input (Recommended).]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1-4 Saws on Planks -> Slabs.]&f"
+				""
+				"&7[1-2 Crafters on Planks -> Stairs.]&f"
+				""
+				"&7[1-2 Crafters on Cogwheels.]&f"
+			]
+			icon: "create:cogwheel"
+			id: "21F5BFE011A81849"
+			subtitle: "这真让我心烦&7[This really grinds my cogs]&f"
+			tasks: [
+				{
+					id: "59AEB3A224B856BA"
+					title: "500个合成步骤"
+					type: "checkmark"
+				}
+			]
+			title: "电脑!500个齿轮&7[Computer! 500 Cogwheels]&f"
+			x: -0.5d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"685AF8C450180B2F"
+				"49C19A8B5519A87F"
+			]
+			description: [
+				"&a&n&l清单:&r"
+				""
+				"&d自动化 &a金板&f.&r"
+				""
+				"&d自动化 &a金粒&f.&r"
+				""
+				"&d自动化栅栏.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e1-2台合成器处理扳手.&r"
+				""
+				""
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated Gold Plates.]&f"
+				""
+				"&7[Automated Gold Nuggets.]&f"
+				""
+				"&7[Automated Fences.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1-2 Crafters on Wrenches.]&f"
+			]
+			icon: "create:wrench"
+			id: "526B74809D6455D8"
+			subtitle: "哦哦哦,无法堆叠,真烦人&7[OOOO an unstackable how annoying]&f"
+			tasks: [
+				{
+					id: "0E40395B313FFB72"
+					title: "扳手"
+					type: "checkmark"
+				}
+			]
+			title: "自动化... 扳手... 当然为什么不呢&7[Automating... Wrenches.. Sure why not]&f"
+			x: -1.5d
+			y: 21.0d
+		}
+		{
+			dependencies: ["552DD25027690140"]
+			description: [
+				"&a&n&l清单:&r"
+				""
+				"&d自动化 &a安山合金&f.&r"
+				""
+				"&d自动化/巨石来源的红石.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e1台合成器处理 &a起重机杆&f.&r"
+				""
+				""
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated Andesite Alloy.]&f"
+				""
+				"&7[Automated/Boulder-sourced Redstone.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1 Crafter on Gantry Shaft.]&f"
+			]
+			icon: "create:gantry_shaft"
+			id: "36EA315878C88EBE"
+			subtitle: "水平移动&7[Horizontal shmovement]&f"
+			tasks: [
+				{
+					id: "19BD4C1F28640B88"
+					title: "也很简单"
+					type: "checkmark"
+				}
+			]
+			title: "你可能已经有了这些&7[You Probably Have These Already]&f"
+			x: 1.5d
+			y: 19.5d
+		}
+		{
+			dependencies: ["552DD25027690140"]
+			description: [
+				"&a&n&l清单:&r"
+				""
+				"&d自动化 &a黄铜粒&f.&r"
+				""
+				"&d自动化蚀刻活木.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e1台合成器处理 &a手摇曲柄&f.&r"
+				""
+				""
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated Brass Nuggets.]&f"
+				""
+				"&7[Automated Etched Living Wood.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1 Crafter on Hand Crank.]&f"
+			]
+			icon: "create:hand_crank"
+			id: "49C19A8B5519A87F"
+			subtitle: "使劲摇&7[Crankin' It']&f"
+			tasks: [
+				{
+					id: "15523A33AC70F5C9"
+					title: "关于一头猪的事"
+					type: "checkmark"
+				}
+			]
+			title: "这就是为什么我的惯用手很强壮&7[This Is Why My Dominant Arm Is Jacked]&f"
+			x: -1.5d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"5A823DC796D1B3C7"
+				"36EA315878C88EBE"
+			]
+			description: [
+				"&a&n&l清单:&r"
+				""
+				"&d自动化 &a黄铜粒&f.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e1台合成器处理 &a黄铜手部零件&f.&r"
+				""
+				""
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated Brass Nuggets.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1 Crafter on Brass Hand.]&f"
+			]
+			icon: "create:brass_hand"
+			id: "67839BBF21FEC1E4"
+			subtitle: "*指着你*&7[*points at you*]&f"
+			tasks: [
+				{
+					id: "6AA88DF55B07B260"
+					title: "啵"
+					type: "checkmark"
+				}
+			]
+			title: "伟大的挖鼻屎工具&7[Great Nose Picker Tool]&f"
+			x: 1.5d
+			y: 21.0d
+		}
+		{
+			dependencies: ["20D167D82EF73539"]
+			description: [
+				"在&e&n教程-教程&r任务中,关于特定生产物品的后续内容将仅包含一个&a清单&r和&b推荐吞吐率&r."
+				""
+				"较长的描述将保留用于介绍大规模自动化中的新&d概念&r.现在,接下来的任务旨在让你将所学付诸实践!"
+				"{@pagebreak}"
+				"&a&n&l清单:&r"
+				""
+				"&d铜 \\\\\\\\ 锌巨石已收获.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e2-4台全时运行混合器用于黄铜冶炼.&r"
+				""
+				"&e2-4台全时运行压力机用于黄铜压碎.&r"
+				""
+				""
+				"&7[Moving forward in the Tutorial-Tutorial quests for specific production items will simply consist of a checklist and recommended throughput rate.]&f"
+				""
+				"&7[Longer descriptions will be reserved to introducing new concepts in mass automation. For now these next quests serve to put what you've learned into practice!]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[lChecklist:]&f"
+				""
+				"&7[Copper \\\\ Zinc boulders harvested.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[2-4 Full up-time mixers for brass smelting.]&f"
+				""
+				"&7[2-4 Full up-time presses for brass smashing.]&f"
+			]
+			icon: "create:brass_sheet"
+			id: "5A823DC796D1B3C7"
+			subtitle: "很快失去光泽&7[Tarnishes quite quickly]&f"
+			tasks: [
+				{
+					id: "550DF1A49CD43DC1"
+					title: "检查清单时间到!"
+					type: "checkmark"
+				}
+			]
+			title: "抗菌长方形&7[Antimicrobial Rectangle]&f"
+			x: 2.5d
+			y: 20.0d
+		}
+		{
+			dependencies: ["20D167D82EF73539"]
+			description: [
+				"在&e&n教程-教程&r任务中,关于特定生产物品的后续内容将仅包含一个&a清单&r和&b推荐吞吐率&r."
+				""
+				"较长的描述将保留用于介绍大规模自动化中的新&d概念&r.现在,接下来的任务旨在让你将所学付诸实践!"
+				"{@pagebreak}"
+				"&a&n&l清单:&r"
+				""
+				"&d自动化铁板生产.&r"
+				""
+				"&d甜菜根或自动化红色神秘花圃.&r"
+				""
+				"&d玻璃生产 \\\\\\\\ 破碎玻璃.&r"
+				""
+				"&d红石 \\\\\\\\ 石英巨石已收获.&r"
+				""
+				"&b&n&l推荐机器比例:&r"
+				""
+				"&e1台合成器处理未磨制的玫瑰石英&r"
+				""
+				"&e1-8台砂带机处理玫瑰石英&r"
+				""
+				""
+				"&7[Moving forward in the Tutorial-Tutorial quests for specific production items will simply consist of a checklist and recommended throughput rate.]&f"
+				""
+				"&7[Longer descriptions will be reserved to introducing new concepts in mass automation. For now these next quests serve to put what you've learned into practice!]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[lChecklist:]&f"
+				""
+				"&7[Automated iron sheet production.]&f"
+				""
+				"&7[Beetroot or automated red mystical flower plot.]&f"
+				""
+				"&7[Glass production \\\\ Breaking of glass.]&f"
+				""
+				"&7[Redstone \\\\ Quartz boulders harvested.]&f"
+				""
+				"&7[lRecommended Machine Ratio:]&f"
+				""
+				"&7[1 Crafter on unpolished rose quartz]&f"
+				""
+				"&7[1-8 Belt Sanders on rose quartz]&f"
+			]
+			icon: "create:electron_tube"
+			id: "685AF8C450180B2F"
+			subtitle: "终于!一个&a哔波哔波&f小玩意!&7[Finally! A Beep Boop Doohicky!]&f"
+			tasks: [
+				{
+					id: "4ECB6D1E0FAFE459"
+					title: "检查清单时间到!"
+					type: "checkmark"
+				}
+			]
+			title: "闪闪烁烁&7[Blinky Blinky]&f"
+			x: -2.5d
+			y: 20.0d
+		}
+		{
+			dependencies: ["24F263BFA0B3056C"]
+			description: [
+				"现在,为了&e完成最后一个任务&r,你还应该尽力让你的基地实现&d模块化&r."
+				""
+				"模块化是什么意思？&a问得好&r!"
+				"{@pagebreak}"
+				"早期你可能只是&e把机器随意乱放&r."
+				""
+				"虽然短期内可行,但长远来看,你会得到一些……"
+				"{@pagebreak}"
+				"极度&c混乱的面条式布局&r……"
+				""
+				"{image:compression:textures/quests/absolute_mess.png width:185 height:100 align:center}"
+				""
+				"真正的问题在于,如果某台机器&e开始落后&r,要扩展它几乎不可能,除非彻底拆掉整个系统."
+				"{@pagebreak}"
+				"因此,在建造工厂区块时,&a可扩展性&r是需要考虑的因素."
+				""
+				"这里我们将借鉴一个来自&l&6异星工厂&r的概念,叫做 \"&b主总线&r.\""
+				"{@pagebreak}"
+				"这里我们正在生产&6圆石&r、&c沙砾&r、&e燧石&r和&a安山岩&r.&b按传送带颜色区分&r."
+				""
+				"{image:compression:textures/quests/main_bus_example.png width:185 height:100 align:center}"
+				"{@pagebreak}"
+				"沿着橙色路径,我们看到它从&6圆石&r生成器&o流向&r一条向&a左&f移动的主传送带."
+				""
+				"{image:compression:textures/quests/bus_cobble.png width:185 height:116 align:center}"
+				""
+				"然后在配方需要&6圆石&r的地方设置分岔.这里是通过磨石将&6圆石&r -> &c沙砾&r."
+				"{@pagebreak}"
+				"此配方完成后,&c沙砾&r再次被带到主传送带线路上,并送往&a左&f."
+				""
+				"{image:compression:textures/quests/bus_gravel.png width:185 height:116 align:center}"
+				""
+				"这里我们看到它有两个分岔,一个送到磨石制作&e燧石&r,另一个送到&a安山岩&r生产."
+				"{@pagebreak}"
+				"遵循&b类似&r的工厂方案,是一种相当简单的方法,可以&a无限扩展单个生产模块&r,同时清晰显示生产点和终点."
+				""
+				"{image:compression:textures/quests/bus_structure.png width:185 height:116 align:center}"
+				""
+				"当然,为了适合截图,这里布局非常紧凑."
+				""
+				"你可以在实际布置模块位置时发挥&b创意&r.去建造一些漂亮又实用的建筑吧!"
+			]
+			hide_until_deps_complete: true
+			icon: "botania:auto_crafting_halo"
+			id: "20D167D82EF73539"
+			size: 1.5d
+			subtitle: "我说的是模块化,不是草坪基地,我会当场把你击倒!"
+			tasks: [
+				{
+					id: "6A882C5E413C70B0"
+					title: "工业立方体"
+					type: "checkmark"
+				}
+			]
+			title: "&b模块化工厂"
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["38D12B5F0800566A"]
+			icon: "create:mechanical_crafter"
+			id: "21209E96C5A2C04B"
+			tasks: [
+				{
+					id: "5A4896C469CA579F"
+					type: "checkmark"
+				}
+			]
+			title: "自动组装&7[Automatic Assembly]&f"
+			x: -0.5d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3631B3D7904473FD"]
+			icon: "nyagibits_bytes:livisite_slate"
+			id: "1DD0A837E5B7A273"
+			tasks: [
+				{
+					id: "474B6A192D01BD8C"
+					type: "checkmark"
+				}
+			]
+			title: "豪华台面&7[Premium Countertops]&f"
+			x: 0.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["1DD0A837E5B7A273"]
+			icon: "create:deployer"
+			id: "12EE3392A6C9FA69"
+			tasks: [
+				{
+					id: "6C230AEF80BCA941"
+					type: "checkmark"
+				}
+			]
+			title: "把开发者打死&7[Beating the devs to death]&f"
+			x: 0.0d
+			y: 26.5d
+		}
+		{
+			dependencies: [
+				"004CFAF493A18544"
+				"539EF754B3E06E0F"
+				"12EE3392A6C9FA69"
+				"5B1A9BD6B04AC2A6"
+				"79D71E372579392D"
+			]
+			icon: "nyagibits_bytes:pen"
+			id: "572376FFCBF1346B"
+			tasks: [
+				{
+					id: "67B4727F82770E0D"
+					type: "checkmark"
+				}
+			]
+			title: "是时候涂鸦了&7[Time To Scribble]&f"
+			x: 0.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["3631B3D7904473FD"]
+			icon: "minecraft:ink_sac"
+			id: "451CB901650E8F5B"
+			tasks: [
+				{
+					id: "6C1AB4CFDCCEECA3"
+					type: "checkmark"
+				}
+			]
+			title: "超满的鱿鱼&7[Extra Full Squids]&f"
+			x: 2.5d
+			y: 25.0d
+		}
+		{
+			dependencies: ["3631B3D7904473FD"]
+			icon: "nyagibits_bytes:tiny_spring"
+			id: "539EF754B3E06E0F"
+			tasks: [
+				{
+					id: "1DE0B0E76EA8BED4"
+					type: "checkmark"
+				}
+			]
+			title: "弹弹的&7[Sproingy]&f"
+			x: 1.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["3631B3D7904473FD"]
+			icon: "nyagibits_bytes:ball_bearing"
+			id: "004CFAF493A18544"
+			tasks: [
+				{
+					id: "10892B36811CA1FD"
+					type: "checkmark"
+				}
+			]
+			title: "哦不,我洒得到处都是&7[Oh no I spilled them everywhere]&f"
+			x: -1.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["6F2D142E58E23CAA"]
+			icon: "nyagibits_bytes:ink_cartridge"
+			id: "79D71E372579392D"
+			tasks: [
+				{
+					id: "15E7A777C33F27D1"
+					type: "checkmark"
+				}
+			]
+			title: "管中的墨水&7[Ink in da tube]&f"
+			x: 1.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["451CB901650E8F5B"]
+			icon: "nyagibits_bytes:thin_casing"
+			id: "6F2D142E58E23CAA"
+			tasks: [
+				{
+					id: "3219FEE602C20327"
+					type: "checkmark"
+				}
+			]
+			title: "迷你湿纸团发射器&7[Tiny Wet Paper Ball Shooter]&f"
+			x: 2.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["3631B3D7904473FD"]
+			icon: "thermal:cured_rubber"
+			id: "5B1A9BD6B04AC2A6"
+			tasks: [
+				{
+					id: "2921BDFBD89E8C5D"
+					type: "checkmark"
+				}
+			]
+			title: "就像口香糖让人觉得恶心&7[It's Like If Gum Was Disgusting]&f"
+			x: -2.5d
+			y: 25.0d
+		}
+		{
+			dependencies: [
+				"1829036099806630"
+				"56BAD950091D55D1"
+			]
+			description: [
+				"[W] 思索！&r"
+				""
+				"&d植物魔法&f的&a机巧箱&r是一种&e非常便宜&r且&e非常快速&r的自动合成器，适用于任何默认的3x3配方"
+				""
+				"那么有什么陷阱呢？"
+				""
+				"机巧箱必须一次&d一个物品&r按&d正确顺序&r接收配方，以填满其自身库存，然后才会处理配方"
+				""
+				"成品将从箱子底部&a弹出&r，要么落入世界，要么进入有效的库存"
+				""
+				"这意味着如果你的&c红石搞砸了&r，物品进入顺序错误，机巧箱就会&c卡住&r，什么也通不过"
+				""
+				"你的合成设置的&a速度和可靠性&r&b100%取决于你&r，以及你如何精心设计物品进入箱子和取出物品的顺序，&d纯粹是技能考验&r"
+				""
+				""
+				"&7[[W] To Ponder!]&f"
+				""
+				"&7[Botania's Crafty Crate is a very cheap and very fast autocrafter for any default 3x3 recipes]&f"
+				""
+				"&7[So whats the catch?]&f"
+				""
+				"&7[The crafty crate must take in a recipe 1 item at a time in the correct sequence to fill up its own inventory and only then will the recipe process]&f"
+				""
+				"&7[The resulting item will be ejected from the bottom of the crate either into the world or into a valid inventory]&f"
+				""
+				"&7[This means that if your redstone messes up and items enter out of order the crafty crate will choke and nothing will pass through]&f"
+				""
+				"&7[The speed and reliability of your crafting setups is 100% up to you, and how tightly you can engineer the sequence of items entering the crate and extraction of said items, a pure skill check]&f"
+			]
+			icon: "botania:crafty_crate"
+			id: "607E9B99520A22A2"
+			subtitle: "分子装配机被锁定在三级,练好了再来&7[Molecular assemblers are locked to tier 3, get good]&f"
+			tasks: [
+				{
+					id: "0754A61387637A99"
+					title: "这基本上就是个原版合成器,但更困难"
+					type: "checkmark"
+				}
+			]
+			title: "自动合成,但是需要技能考验&7[Autocrafting, But With A Skill Check]&f"
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["607E9B99520A22A2"]
+			description: [
+				"你可能注意到有些配方在物品(如桶或剪刀)之间有空槽"
+				""
+				"要用机巧箱进行这种合成,你需要找到一套&a合成占位符&r"
+				""
+				"顾名思义,这些是可以放入机巧箱但&e充当空槽&r的物品,允许后续物品放入正确位置"
+				""
+				"合成完成后,这些占位符会与成品一起&a从箱子中弹出&r"
+				""
+				"还有由占位符合成的&d合成模板&r,右键点击箱子后,可以直接&b封锁箱子的指定一组槽位&r"
+				""
+				""
+				"&7[You may notice some recipes have empty slots between items like buckets or shears]&f"
+				""
+				"&7[To do crafts like this with the crafty crate you'll need to get your hands on a set of Crafting Placeholders]&f"
+				""
+				"&7[As the name implies these are items that can be slotted into a crafty crate but act as an empty space, allowing any following items to slot into their correct spots]&f"
+				""
+				"&7[When the craft completes these placeholders are ejected from the crate along with the completed craft]&f"
+				""
+				"&7[There are also Crafting Patterns you can craft from placeholders that, when right-clicked onto a crate, outright block a designated set of slots from the crate]&f"
+			]
+			icon: "botania:placeholder"
+			id: "6BA3B2FBB446A92C"
+			subtitle: "哦,它们现在满地都是&7[Aww they are all over the floor now]&f"
+			tasks: [
+				{
+					id: "686CD95637389CBF"
+					title: "嗯嗯原版威化饼"
+					type: "checkmark"
+				}
+			]
+			title: "这些小混蛋&7[These Little Shits]&f"
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"21209E96C5A2C04B"
+				"38D12B5F0800566A"
+			]
+			icon: "create:belt_connector"
+			id: "3631B3D7904473FD"
+			tasks: [
+				{
+					id: "61DDD6E2BCDDC8EE"
+					type: "checkmark"
+				}
+			]
+			title: "关于序列化组装&7[About Sequenced Assemblies]&f"
+			x: 0.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["38D12B5F0800566A"]
+			hide_until_deps_complete: true
+			icon: "create:cardboard"
+			id: "5106D178346697BD"
+			tasks: [
+				{
+					id: "72FC98D18568AADF"
+					type: "checkmark"
+				}
+			]
+			title: "工厂重建规划&7[Factory Rebuild Planning]&f"
+			x: 3.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"5106D178346697BD"
+				"572376FFCBF1346B"
+				"49C5B73F889B93FE"
+			]
+			dependency_requirement: "one_completed"
+			hide_until_deps_complete: true
+			icon: "create:packager"
+			id: "735E537316779397"
+			tasks: [
+				{
+					id: "3ACA4E8D4C69716F"
+					type: "checkmark"
+				}
+			]
+			title: "全自动 第三部分&7[Full Auto Part III]&f"
+			x: 3.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["5106D178346697BD"]
+			icon: "create:package_frogport"
+			id: "43FA3306245C8508"
+			tasks: [
+				{
+					id: "659A705056EE6D17"
+					type: "checkmark"
+				}
+			]
+			title: "全自动 第一部分&7[Full Auto Part I]&f"
+			x: 4.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["43FA3306245C8508"]
+			icon: "create:stock_ticker"
+			id: "49C5B73F889B93FE"
+			tasks: [
+				{
+					id: "5E847D271F2EC375"
+					type: "checkmark"
+				}
+			]
+			title: "全自动 第二部分&7[Full Auto Part II]&f"
+			x: 4.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["735E537316779397"]
+			icon: "create:factory_gauge"
+			id: "430C94D9517D5D9D"
+			tasks: [
+				{
+					id: "4D31CD555D32F2A0"
+					type: "checkmark"
+				}
+			]
+			title: "全自动 第四部分&7[Full Auto Part IV]&f"
+			x: 3.5d
+			y: 29.0d
+		}
+		{
+			dependencies: ["572376FFCBF1346B"]
+			hide_until_deps_complete: true
+			icon: "minecraft:book"
+			id: "47F680540FB93E79"
+			tasks: [
+				{
+					id: "186A395BC85A9892"
+					type: "checkmark"
+				}
+			]
+			title: "一本空书&7[An Empty Book]&f"
+			x: 0.5d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"572376FFCBF1346B"
+				"47F680540FB93E79"
+			]
+			icon: "nyagibits_bytes:lab_notebook"
+			id: "03A815CBCA0DBB53"
+			tasks: [
+				{
+					id: "60B8824250314F86"
+					type: "checkmark"
+				}
+			]
+			title: "一本写满字的书&7[Book Full of Words]&f"
+			x: 0.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["29BC304ECFD216ED"]
+			icon: "nyagibits_bytes:sturdy_box"
+			id: "15CCC13268A61E5A"
+			tasks: [
+				{
+					id: "14ED733BBE9FA569"
+					type: "checkmark"
+				}
+			]
+			x: -3.0d
+			y: 33.0d
+		}
+		{
+			dependencies: [
+				"660F85642D39AD82"
+				"0740C8BA77017C14"
+				"05BF53187F0ECE8B"
+				"000D944FF68C9795"
+			]
+			icon: "nyagibits_bytes:soil_sample"
+			id: "031FC7BF6DBACBDA"
+			tasks: [
+				{
+					id: "71FD5B0A1E190265"
+					type: "checkmark"
+				}
+			]
+			title: "各种泥土球&7[Ball of Various Dirts]&f"
+			x: -3.0d
+			y: 31.0d
+		}
+		{
+			dependencies: ["30CB9B465E44B168"]
+			icon: "minecraft:piston"
+			id: "29BC304ECFD216ED"
+			tasks: [
+				{
+					id: "3D98AD348A536169"
+					type: "checkmark"
+				}
+			]
+			x: -3.5d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"29BC304ECFD216ED"
+				"15CCC13268A61E5A"
+				"031FC7BF6DBACBDA"
+			]
+			icon: "nyagibits_bytes:crude_compression_test"
+			id: "39F43B22D41B03F0"
+			tasks: [
+				{
+					id: "4BBF9E52B535F11A"
+					type: "checkmark"
+				}
+			]
+			x: -2.5d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"2EC39D6B00E83562"
+				"03A815CBCA0DBB53"
+			]
+			dependency_requirement: "one_completed"
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:lab_notebook_with_crude_compression_data"
+			id: "11DB025ACD257549"
+			tasks: [
+				{
+					id: "63C33F76A1A3AFF4"
+					type: "checkmark"
+				}
+			]
+			x: -1.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["39F43B22D41B03F0"]
+			icon: "nyagibits_bytes:used_crude_compression_test"
+			id: "2EC39D6B00E83562"
+			tasks: [
+				{
+					id: "128E64507B14D82C"
+					type: "checkmark"
+				}
+			]
+			x: -1.5d
+			y: 32.0d
+		}
+		{
+			dependencies: ["3721EAFBBF12DED2"]
+			icon: "minecraft:mud"
+			id: "0740C8BA77017C14"
+			tasks: [
+				{
+					id: "04FEC17C2033AD81"
+					type: "checkmark"
+				}
+			]
+			title: "湿泥土&7[Wet Dirt]&f"
+			x: -2.0d
+			y: 30.5d
+		}
+		{
+			dependencies: ["660F85642D39AD82"]
+			icon: "minecraft:dirt"
+			id: "3721EAFBBF12DED2"
+			tasks: [
+				{
+					id: "62D8D38671847BED"
+					type: "checkmark"
+				}
+			]
+			title: "脏泥土&7[Dirty Dirt]&f"
+			x: -2.0d
+			y: 29.5d
+		}
+		{
+			dependencies: ["05BF53187F0ECE8B"]
+			icon: "minecraft:clay"
+			id: "000D944FF68C9795"
+			tasks: [
+				{
+					id: "4AE52426A707AED6"
+					type: "checkmark"
+				}
+			]
+			title: "小湿沙&7[Tiny Wet Sand]&f"
+			x: -2.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["6E710D3AFF2C376F"]
+			icon: "minecraft:sand"
+			id: "05BF53187F0ECE8B"
+			tasks: [
+				{
+					id: "4AC5FDF4C648A445"
+					type: "checkmark"
+				}
+			]
+			title: "砂质沙&7[Sandy Sand]&f"
+			x: -3.0d
+			y: 29.0d
+		}
+		{
+			dependencies: ["6E710D3AFF2C376F"]
+			icon: "minecraft:coarse_dirt"
+			id: "660F85642D39AD82"
+			tasks: [
+				{
+					id: "2F763F6B400B601F"
+					type: "checkmark"
+				}
+			]
+			title: "&a粗糙泥土&f&7[Rough Dirt]&f"
+			x: -3.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["03A815CBCA0DBB53"]
+			hide_until_deps_complete: true
+			icon: "minecraft:gravel"
+			id: "6E710D3AFF2C376F"
+			tasks: [
+				{
+					id: "042DE37B475F3056"
+					type: "checkmark"
+				}
+			]
+			title: "大前沙&7[Big Pre-Sand]&f"
+			x: -3.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["6E710D3AFF2C376F"]
+			icon: "create:piston_extension_pole"
+			id: "30CB9B465E44B168"
+			tasks: [
+				{
+					id: "4C59F7DE1534E2B9"
+					type: "checkmark"
+				}
+			]
+			x: -4.5d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"15CCC13268A61E5A"
+				"41A6D23F9FD20AEB"
+			]
+			icon: "nyagibits_bytes:crude_material_properties_test"
+			id: "268903A6E46B5500"
+			tasks: [
+				{
+					id: "768E327237E217C7"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: 34.0d
+		}
+		{
+			dependencies: [
+				"36D04E231A17BDB7"
+				"268903A6E46B5500"
+			]
+			icon: "nyagibits_bytes:used_crude_material_properties_test"
+			id: "72D13894AD693D88"
+			tasks: [
+				{
+					id: "57BA9DD913218A50"
+					type: "checkmark"
+				}
+			]
+			x: -1.0d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"03A815CBCA0DBB53"
+				"72D13894AD693D88"
+				"41A6D23F9FD20AEB"
+			]
+			dependency_requirement: "one_completed"
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:lab_notebook_with_crude_material_properties_data"
+			id: "79BEC631B6F6A2CB"
+			tasks: [
+				{
+					id: "7DD6E941E11CDBBD"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"175BC8F5D75985F2"
+				"03A815CBCA0DBB53"
+				"11DB025ACD257549"
+			]
+			dependency_requirement: "one_completed"
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:lab_notebook_with_crude_acidics_data"
+			id: "41A6D23F9FD20AEB"
+			tasks: [
+				{
+					id: "3313119B6E8161BC"
+					type: "checkmark"
+				}
+			]
+			x: 0.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["75474EF033B15515"]
+			icon: "nyagibits_bytes:used_crude_acidics_test"
+			id: "175BC8F5D75985F2"
+			tasks: [
+				{
+					id: "4CC9CE93F7D83B6C"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 34.0d
+		}
+		{
+			dependencies: [
+				"78BE8C217A1971B2"
+				"36D04E231A17BDB7"
+			]
+			icon: "nyagibits_bytes:crude_acidics_test"
+			id: "75474EF033B15515"
+			tasks: [
+				{
+					id: "6222A496517CC0A0"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["75329A546B4CC7FB"]
+			icon: "nyagibits_bytes:bottle_of_malic_and_citric_acid"
+			id: "36D04E231A17BDB7"
+			tasks: [
+				{
+					id: "4A962A48F2673F66"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 35.0d
+		}
+		{
+			dependencies: ["77D688DBAECDEA3E"]
+			icon: "nyagibits_bytes:bottle_of_anthocyanin"
+			id: "78BE8C217A1971B2"
+			tasks: [
+				{
+					id: "071E4CDF558C076C"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["03A815CBCA0DBB53"]
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:lab_notebook_with_crude_entropy_data"
+			id: "6295DB4A1C1D9F8E"
+			tasks: [
+				{
+					id: "732595AB10D46F5A"
+					type: "checkmark"
+				}
+			]
+			x: -0.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["03A815CBCA0DBB53"]
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:lab_notebook_with_crude_statics_data"
+			id: "53AE2AA704854714"
+			tasks: [
+				{
+					id: "48375EF4E43FB818"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 32.0d
+		}
+		{
+			dependencies: ["03A815CBCA0DBB53"]
+			hide_until_deps_complete: true
+			icon: "nyagibits_bytes:lab_notebook_with_crude_natural_arcana_data"
+			id: "140562E25237984C"
+			tasks: [
+				{
+					id: "1539122D7F22A903"
+					type: "checkmark"
+				}
+			]
+			x: 1.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["03A815CBCA0DBB53"]
+			hide_until_deps_complete: true
+			icon: "create:mechanical_harvester"
+			id: "2D1FCCE41C9BDAE0"
+			tasks: [
+				{
+					id: "36F432F945AFD292"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 30.0d
+		}
+		{
+			dependencies: ["2D1FCCE41C9BDAE0"]
+			icon: "farmersdelight:cabbage"
+			id: "77D688DBAECDEA3E"
+			tasks: [
+				{
+					id: "5B6BEDE560F241E5"
+					type: "checkmark"
+				}
+			]
+			x: 3.5d
+			y: 32.0d
+		}
+		{
+			dependencies: ["77D688DBAECDEA3E"]
+			icon: "farmersdelight:tomato"
+			id: "75329A546B4CC7FB"
+			tasks: [
+				{
+					id: "00EE1631D8BF42DB"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 33.0d
+		}
+	]
+	title: " &6阶段 0&7[ Tier 0]&f"
+}

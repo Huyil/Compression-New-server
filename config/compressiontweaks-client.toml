@@ -1,0 +1,5 @@
+
+["CompressionTweaks Client Config"]
+	#A list of EMI recipe IDs to be blacklisted. Should be used for hardcoded integrations.
+	"EMI Recipe Blacklist" = []
+

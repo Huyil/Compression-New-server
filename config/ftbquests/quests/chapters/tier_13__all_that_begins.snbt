@@ -1,0 +1,35 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_13__all_that_begins"
+	group: "6B3B606AC87356A0"
+	icon: "botania:goddess_charm"
+	id: "4868C21F1AD60E47"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3BEACE9F3F1EC3AA"]
+			description: [
+				"你好!如果你看到这条消息,说明你来早了!整合包还在&e开发中&r!这里的&a任务&r只是为开发者提供快速概览"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			id: "32EEB8DA9FD5A35F"
+			size: 4.0d
+			tasks: [
+				{
+					id: "0CC85434D18944F2"
+					item: "ftbquests:missing_item"
+					type: "item"
+				}
+			]
+			title: "[空信息-]&7[[NULL IN-]]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["&c续行未竟之事"]
+	title: " &6阶段 13&b - 凡起始者..."
+}

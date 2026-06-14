@@ -1,0 +1,41 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {"item": "nyagibits_bytes:ae2_assembly"},
+  "loops": 1,
+  "results": [
+    {"item": "ae2:controller"}
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {"item": "nyagibits_bytes:incomplete_controller"},
+        {"item": "ae2:energy_acceptor"}  
+      ],
+      "results": [
+        {"item": "nyagibits_bytes:incomplete_controller"}
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {"item": "nyagibits_bytes:incomplete_controller"},
+        {"item": "create:factory_gauge"}  
+      ],
+      "results": [
+        {"item": "nyagibits_bytes:incomplete_controller"}
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {"item": "nyagibits_bytes:incomplete_controller"},
+        {"item": "nyagibits_bytes:ae2_schematic"}
+      ],
+      "results": [
+        {"item": "nyagibits_bytes:incomplete_controller"}
+      ]
+    }
+  ],
+  "transitionalItem": {"item": "nyagibits_bytes:incomplete_controller"}
+}

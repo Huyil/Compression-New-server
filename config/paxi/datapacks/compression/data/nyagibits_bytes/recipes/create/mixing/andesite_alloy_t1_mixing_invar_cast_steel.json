@@ -1,0 +1,27 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+      {
+        "item": "minecraft:andesite"
+      },
+      {
+        "item": "thermal:invar_nugget"
+      },
+      {
+        "item": "createdeco:industrial_iron_nugget"
+      },
+      {
+        "item": "immersiveengineering:nugget_steel"
+      }
+    ],
+    "results": [
+      {
+        "count": 1,
+        "item": "thermal:rich_slag"
+      },
+      {
+        "count": 8,
+        "item": "create:andesite_alloy"
+      }
+    ]
+  }

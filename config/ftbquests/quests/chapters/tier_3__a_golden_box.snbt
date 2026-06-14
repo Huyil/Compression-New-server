@@ -1,0 +1,261 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_3__a_golden_box"
+	group: "6B3B606AC87356A0"
+	icon: "ae2:calculation_processor"
+	id: "20D0865DA87C41B2"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["11263D7D731E3161"]
+			description: [
+				"你好!如果你看到这条消息,说明你来早了!整合包还在&e开发中&r!这里的&a任务&r只是为开发者提供快速概览"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			hide_until_deps_complete: true
+			icon: "immersiveengineering:wire_electrum"
+			id: "63481AC6B9F7024A"
+			size: 2.0d
+			tasks: [
+				{
+					id: "5C94B3E8B7B328A4"
+					title: "计算时代开始了"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["63481AC6B9F7024A"]
+			description: [
+				"&e穿孔卡片计算机&r将是本阶段自定义的多方块结构"
+				""
+				"它将是一个&b3×3×n&r的结构,机器的长度代表了指令输入/输出的最大尺寸"
+				""
+				"结构的基本概念如下:\\n"
+				"机器的正面将有一个插槽用于&e插入穿孔卡片&r\\n"
+				"在该&b物品输入&r旁边将有一个&c红石输入&r用于启动机器"
+				""
+				"机器启动后,将发生&e两&r件不同的事情:\\n"
+				"顶部前方的插槽将输出一个范围在&e1-15&r之间的&c红石信号&r"
+				""
+				"每个信号对应一个不同的&a\"任务\"&r,并将与机械动力显示板交互,更直观地显示任务"
+				""
+				"这些&a任务&r尚未确定,但将在“思考”中说明"
+				""
+				"可以滚动的任务类型取决于计算机的&e大小&r,更复杂的任务将产出更高质量的&d\\\\\\\\数量&r的穿孔卡片"
+				""
+				"如果输入计算机的内容与所请求的任务不匹配,则制作会&c失败&r,并损坏你的穿孔卡片"
+				""
+				""
+				"&7[The Punch Card Computer will be a custom multiblock made for this tier]&f"
+				""
+				"&7[It will be a 3x3xn structure, where the length of the machine represents the maximum size of instruction input/output]&f"
+				""
+				"&7[The basic idea of the structure is this:\\n]&f"
+				"&7[On the front facing portion of the machine there will be a slot to input a punch card\\n]&f"
+				"&7[Next to this item input will be a redstone input to start the machine]&f"
+				""
+				"&7[Once the machine starts two distinct things will happen:\\n]&f"
+				"&7[The top-front slot will output a redstone signal between 1-15]&f"
+				""
+				"&7[Each signal will correspond to a different \"task\" and will interface with create display boards to show the task more directly]&f"
+				""
+				"&7[These tasks are yet to be decided but will be explained in ponders]&f"
+				""
+				"&7[The type of task possible to roll depends on the size of the computer, more complex tasks will yield better quality \\\\ quantity completed punch cards]&f"
+				""
+				"&7[If the input to the computer does not match the requested task the craft will fail and mangle your punch card]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "17414CAE571D0CF3"
+			tasks: [
+				{
+					id: "20D249A3444BA134"
+					type: "checkmark"
+				}
+			]
+			title: "图灵完备&7[Turing Complete]&f"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17414CAE571D0CF3"]
+			description: [
+				"&dHex术&r将成为第三阶段可用的模组"
+				""
+				"Hex术是一种&e基于编程的魔法模组&r,玩家按顺序绘制符号形成&e逻辑语句&r,然后执行"
+				""
+				"它真正的力量以及与&b《压缩》&r的相关性在于能够将这些指令变成由玩家完全构建的物理多方块结构"
+				""
+				"这些结构可以通过红石触发,并且可以按需设计得复杂或简单"
+				""
+				""
+				"&7[Hexcasting will be a mod accessable in Tier 3]&f"
+				""
+				"&7[Hexcasting is a programing based magic mod where one draws symbols in a sequence to form logical statements which then execute]&f"
+				""
+				"&7[The real power and relevance to Compression is in the ability for these instructions to be physical multiblocks entirely constructed by the player]&f"
+				""
+				"&7[These structures can be triggered by redstone and be as complex or simple as desired]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "2EDC03FB8F3AA4E9"
+			tasks: [
+				{
+					id: "6F5D60FD97A99A24"
+					type: "checkmark"
+				}
+			]
+			title: "开始Hex术&7[Getting Hexical]&f"
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2EDC03FB8F3AA4E9"]
+			description: [
+				"&d植物魔法&r的&a精灵传送门&r在整合包中常被忽视,仅被当作一种\"事物转化器\",缺乏其他用途"
+				""
+				"这里的计划是将其视为一个&e\"失落档案库\"&r,一个古老失落知识的全息影像"
+				""
+				"将&e羊皮纸&r扔进传送门,会返回一串随机的字符,属于一种&b未知语言&r"
+				""
+				"你的任务将是解密它,从中获取与生产方法和世界中的秘密相关的信息"
+				""
+				"而且它必须被自动化 ;)"
+				""
+				""
+				"&7[Botania's Portal to Alfheim is often overlooked in modpacks and is treated as a \"thing to thing\" converter without much else going on]&f"
+				""
+				"&7[The plan here is to treat it as a \"lost archive\" of information, a hologram of old lost knowledge]&f"
+				""
+				"&7[Throwing parchment into the gateway will return a random string of characters in an unknown language]&f"
+				""
+				"&7[Your task will be to decript it and gleen information relevant to production methods and secrets in world]&f"
+				""
+				"&7[And it will have to be automated ;)]&f"
+			]
+			icon: "botania:alfheim_portal"
+			id: "372CCD587E760886"
+			tasks: [
+				{
+					id: "1E32165E2F62AB56"
+					type: "checkmark"
+				}
+			]
+			title: "精灵语言学&7[Alfemic Linguistics]&f"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["17414CAE571D0CF3"]
+			description: [
+				"AE2&b自动合成&r终于来了!"
+				""
+				"嘿,嘿,嘿,别急,这是&e《压缩》&r,所以对于轻松或过强的事物,总得有一套新的折磨方法"
+				""
+				"作为合成CPU多方块结构的一部分,将加入一个&b新方块&r称为&a弗洛波龙&r"
+				""
+				"请求合成时,CPU每进行一次操作,将消耗一种新的单位&d\"浮点运算次数\"&r"
+				""
+				"要获取&d\"浮点运算次数\"&r,弗洛波龙必须被喂入来自&e穿孔卡片计算机&r或等效的&eHex术来源符文&r的已完成计算任务"
+				""
+				""
+				"&7[Ae2 Autocrafting Finally!]&f"
+				""
+				"&7[Ey ey ey, not so fast, this is Compression so there has to be a new suffering method for things considered easy or overpowered]&f"
+				""
+				"&7[As part of the Crafting CPU multiblock there will be a new block called the Flopotron]&f"
+				""
+				"&7[When requesting a craft a new consumed unit called \"flops\" will be needed for every operation the CPU does]&f"
+				""
+				"&7[To gain \"flops\" the Flopotron must be fed completed computational tasks from either the punchcard computer or an equivalent hexcasting sourced rune]&f"
+			]
+			icon: "ae2:256k_crafting_storage"
+			id: "6F07152A73C044C0"
+			tasks: [
+				{
+					id: "466D36FADBA8B618"
+					type: "checkmark"
+				}
+			]
+			title: "浮点狂想&7[Floptastic]&f"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"17414CAE571D0CF3"
+				"2EDC03FB8F3AA4E9"
+				"372CCD587E760886"
+			]
+			description: [
+				"在第三阶段结束时,你将开始建造一个&a生命图书馆&r"
+				""
+				"这对于开始&2第四阶段&r至关重要,因为那是一个以生物学为主的章节"
+				""
+				"希望你喜欢&e统计学&r!"
+				""
+				""
+				"&7[At the end of Tier 3 you will begin work on a library of life]&f"
+				""
+				"&7[This will be important for starting Tier 4 as that is a heavily biology focused chapter]&f"
+				""
+				"&7[Hope you like statistics!]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "7BCAB430B974B009"
+			tasks: [
+				{
+					id: "29106E8AFF1461C5"
+					type: "checkmark"
+				}
+			]
+			title: "生物数据库&7[Biological Database]&f"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2EDC03FB8F3AA4E9"
+				"372CCD587E760886"
+			]
+			description: [
+				"第三阶段的矿石缩放将基于游戏《巨作》"
+				""
+				"&a凝矿兰&r将产生类似于游戏中&b原子&r的方块."
+				""
+				"这些方块&e不可破坏&r但&a可移动&r,并遵循特定的连接规则."
+				""
+				"此处的迷你游戏是构建一个系统,将这些方块移动以&d生产特定的最终产品&r,方式要自动平衡产出比例并自动避免系统死锁."
+				""
+				""
+				"&7[Tier 3's ore scaler will be based off the game lOpus Magnus]&f"
+				""
+				"&7[The Orechid will produce blocks similar to the atoms in-game.]&f"
+				""
+				"&7[These blocks will be unbreakable but moveable and subjects to specific joining-rules.]&f"
+				""
+				"&7[The minigame here will be to build a system to move these blocks to produce specific end products in ways that auto-balance the ratio of outputs and automatically avoids deadlocks in the system.]&f"
+			]
+			icon: "botania:orechid"
+			id: "3AAA7076E55D45C4"
+			tasks: [
+				{
+					id: "2F1D8CD458256C87"
+					type: "checkmark"
+				}
+			]
+			title: "巨作&7[Opus Magnus]&f"
+			x: -1.0d
+			y: 2.0d
+		}
+	]
+	subtitle: ["细密的编织,金色的丝线"]
+	title: " &6阶段 3&b - 金匣"
+}

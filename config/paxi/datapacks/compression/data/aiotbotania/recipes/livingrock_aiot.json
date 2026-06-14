@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {"item":"botania:livingrock"},
+    "B": {"item":"botania:livingwood_twig"}
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    " B "
+  ],
+  "result": {
+    "item": "aiotbotania:livingrock_aiot"
+  }
+}

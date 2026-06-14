@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"everycomp:hc/biomeswevegone/palm_board"},
+      "B": {"item":"biomeswevegone:palm_planks"},
+      "C": {"tag":"c:wooden_chests"}
+    },
+    "pattern": [
+      "AAA",
+      "BCB",
+      "AAA"
+    ],
+    "result": {
+      "count": 2,
+      "item": "everycomp:hc/biomeswevegone/palm_cupboard"
+  }
+}

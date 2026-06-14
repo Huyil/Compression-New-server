@@ -1,0 +1,16 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "biomeswevegone:rainbow_eucalyptus_planks"
+    }
+  ],
+  "processingTime": 200,
+  "results": [
+    {
+      "chance": 0.25,
+      "count": 2,
+      "item": "everycomp:hc/biomeswevegone/rainbow_eucalyptus_board"
+    }
+  ]
+}

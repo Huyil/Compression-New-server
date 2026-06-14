@@ -1,0 +1,17 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:mix_steel_1080"
+      },
+      {
+        "item": "nyagibits_bytes:pure_nickel_dust"
+      }
+    ],
+    "results": [
+      {
+        "count": 2,
+        "item": "nyagibits_bytes:mix_steel_15n20"
+      }
+    ]
+  }

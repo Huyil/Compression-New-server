@@ -1,0 +1,31 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {"item": "nyagibits_bytes:ae2_assembly"},
+  "loops": 1,
+  "results": [
+    {"count":4, "item": "ae2:interface"}
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {"item": "nyagibits_bytes:incomplete_me_interface"},
+        {"item": "create:packager"}  
+      ],
+      "results": [
+        {"item": "nyagibits_bytes:incomplete_me_interface"}
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {"item": "nyagibits_bytes:incomplete_me_interface"},
+        {"item": "nyagibits_bytes:ae2_schematic"}
+      ],
+      "results": [
+        {"item": "nyagibits_bytes:incomplete_me_interface"}
+      ]
+    }
+  ],
+  "transitionalItem": {"item": "nyagibits_bytes:incomplete_me_interface"}
+}

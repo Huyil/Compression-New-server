@@ -1,0 +1,741 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_7__a_very_small_sun"
+	group: "6B3B606AC87356A0"
+	icon: "minecraft:nether_star"
+	id: "13B4B27E774FDAB7"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3EE8C6F8CFE02BD1"]
+			description: [
+				"你好!如果你看到这个,说明你来早了!这个整合包还是&eWIP&r(开发中)!&a任务&f这里提供的是对开发目标的快速概览"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			hide_until_deps_complete: true
+			icon: "nuclearcraft:fusion_core"
+			id: "2D5173EA12F7B0BF"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0019870E82D4BEEE"
+					type: "checkmark"
+				}
+			]
+			title: "托卡马克,我的挚爱&7[Tokomak my Beloved]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E5499E299E417ED"
+				"2D0F7E4F8A2B0FDE"
+			]
+			description: [
+				"在完成了巨型加速器环和&c国家级能量输入&r的所有工作后,你可以在一个磁性烧瓶里享受你的战利品——&c几十个反质子&r."
+				""
+				"没开玩笑.所有那些工作只是为了几个小小的粒子."
+				""
+				"要在这个规模上进一步扩大,需要一些……跳脱常规的物理学."
+				""
+				""
+				"&7[After all that work with massive accelerator rings and country level energy input, you can enjoy your prize of a few dozen antiprotons in a magnetic flask.]&f"
+				""
+				"&7[No really. All that work was for a few itty bitty particles.]&f"
+				""
+				"&7[Scaling beyond this point will take some... outside the box physics.]&f"
+			]
+			icon: "mekanism:pellet_antimatter"
+			id: "0D6FCB630A560E67"
+			tasks: [
+				{
+					id: "5E854377C1C0A17B"
+					type: "checkmark"
+				}
+			]
+			title: "一点点反物质&7[An Itty Bitty Speck Of Antimatter]&f"
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14B46980C5503330"]
+			description: [
+				"加速器复合体中的&eLEIR&r部分本身会降低主环的束流能量,但不会完全减速粒子."
+				""
+				"从&eLEIR&r出来的束流将经过其他几个系统:"
+				""
+				"&a AD靶 产生反质子."
+				""
+				"&d AD环 &r --> &b ELENA&r.用于减速反质子."
+				""
+				"在这里,反质子束将慢到&7(0.1 MeV)&r,可用于研究."
+				""
+				"&7(Aegis, ALPHA, ALPHA-g, ASACUSA Cusp, ASACUSA antiprotonic Helium, BASE 和 GBAR)&r"
+				""
+				""
+				"&7[The LEIR part of an accelerator complex will itself reduce beam energy from main rings but wont decelerate particles all the way.]&f"
+				""
+				"&7[From LEIR the beam will be passed through several other systems:]&f"
+				""
+				"&7[AD Target Producing the antiprotons.]&f"
+				""
+				"&7[AD Ring --> ELENA. To decelerate the antiprotons.]&f"
+				""
+				"&7[Here the beam of antiprotons will be moving slowly enough (0.1 MeV) to be used in research.]&f"
+				""
+				"&7[(Aegis, ALPHA, ALPHA-g, ASACUSA Cusp, ASACUSA antiprotonic Helium, BASE and GBAR)]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "1E5499E299E417ED"
+			tasks: [
+				{
+					id: "459D176D4FA4ED8B"
+					type: "checkmark"
+				}
+			]
+			title: "粒子减速器&7[Particle Decelerator]&f"
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1C6F2847B6AA9618"]
+			description: [
+				"&b质子同步加速器助推器&r &7(PSB)&r 是一个加速器环,旨在将单个质子加速到接近光速."
+				""
+				"这台机器主要用于连接更大的加速器,本身由&dLINAC&r系统供束,作为一种&b主加速级&r,但它本身也可用于研究."
+				""
+				"主要的研究贡献在于,当连接到&a同位素分离器在线装置&r &7(ISOLDE)&r 时,可以收集某些元素的极纯和奇异同位素,用于研究或医疗应用."
+				""
+				""
+				"&7[A Proton Synchrotron Booster (PSB) is an accelerator ring designed to accelerate individual protons to near light speed. ]&f"
+				""
+				"&7[This machine is primarily used to hook up to larger accelerators, with itself fed by a LINAC system, as a sort of \"primary speed-up\" but can itself be used for research.]&f"
+				""
+				"&7[The main research contribution is when attached to Isotope Separator Online DEvice (ISOLDE) extremely pure and exotic isotopes of certain elements can be collected for research or medical applications.]&f"
+			]
+			icon: "chemlib:hydrogen"
+			id: "14B46980C5503330"
+			tasks: [
+				{
+					id: "4632F43673EA8DE2"
+					type: "checkmark"
+				}
+			]
+			title: "&a超快&f 质子&7[Very Fast Protons]&f"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4268E94ACC5F5ED8"]
+			description: [
+				"你的第一个甜甜圈形状的加速器."
+				""
+				"这些机器比&d直线加速器&r紧凑得多,这使其非常适合塞入工厂中的某些工序."
+				""
+				"回旋加速器&a主要用于研究&r,但也用于医疗应用."
+				""
+				""
+				"&7[Your first accelerator in the shape of a donut.]&f"
+				""
+				"&7[These machines are far more compact than LINACs which makes them ideal for cramming into certain processes within a factory.]&f"
+				""
+				"&7[Cyclotrons are primarily used in research but find use in medical applications.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "1C6F2847B6AA9618"
+			tasks: [
+				{
+					id: "4C1F9C6C96117509"
+					type: "checkmark"
+				}
+			]
+			title: "回旋加速器&7[Cyclotron]&f"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C6F2847B6AA9618"]
+			description: [
+				"&a氟-18&r是一种短寿命同位素,可通过回旋加速器生产."
+				""
+				"在医疗环境中,一些医院可以在地下室配备回旋加速器,按需生产&a氟-18&r,并将其与葡萄糖结合后施用于患者."
+				""
+				"由于癌症等病变组织&7(通常)&r以更高速率吸收糖分,&a氟-18&r在这些组织中的摄取量远高于周围组织."
+				""
+				"随着&a氟-18&r衰变,会产生正电子并与电子湮灭,产生伽马辐射.这种辐射随后被精密晶体捕获、降频转换,并记录为信号."
+				""
+				"这就是PET扫描的工作原理."
+				""
+				"PET扫描仪将提高你对那些精美的&e转基因&r生物的诊疗效果."
+				""
+				""
+				"&7[Fluorine-18 is a short lived isotope that can be produced from cyclotrons.]&f"
+				""
+				"&7[In medical settings some hospitals can have a cyclotron in the basement to produce fluorine-18 on demand to attach to glucose and administer to a patient.]&f"
+				""
+				"&7[Because things like cancer (usually) absorb sugar at a higher rate, the fluorine-18 is taken in much more than surrounding tissues.]&f"
+				""
+				"&7[As the fluorine-18 decays positrons are produced and annihilate with electrons to produce gamma radiation. This radiation is then picked up by fancy crystals, downconverted, and recorded as a signal.]&f"
+				""
+				"&7[This is how a PET Scan works.]&f"
+				""
+				"&7[PET Scanners will improve the effectiveness of diagnosis and treatment of your fancy GMO'ed creatures.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "2B224FC3EB51A270"
+			tasks: [
+				{
+					id: "12480F81EF24B3CC"
+					type: "checkmark"
+				}
+			]
+			title: "超辣氟-18&7[Extra Spicy Fluorine]&f"
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["14B46980C5503330"]
+			description: [
+				"一个名为&eLEIR&r(低能离子环)的子系统可用于重型离子&d直线加速器&r和&bPSB&r之间,以加速或减速较重的原子核,或用于减速基础设施."
+				""
+				"&eLEIR&r的主要用途是减速主加速器产生的物质,其中&c反物质&r是主要的一类."
+				""
+				"加速后的重原子核也可被引导至靶样本,以生产&e超重合成元素&r."
+				""
+				""
+				"&7[A sub-system called LEIR (Low Energy Ion Ring) can be used between a heavy ion LINAC and PSB to accelerate or decelerate heavier atomic nuclei or work for deceleration infrastructure.]&f"
+				""
+				"&7[The main use case for LEIR is to decelerate things produced from the main accelerators. Antimatter being the major one.]&f"
+				""
+				"&7[Accelerated heavy nuclei can also be diverted into target samples to produce ultra heavy synthetic elements.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "2D0F7E4F8A2B0FDE"
+			tasks: [
+				{
+					id: "7A620968A43E374B"
+					type: "checkmark"
+				}
+			]
+			title: "硬核炼金术&7[Alchemy the hard way]&f"
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2D0F7E4F8A2B0FDE"
+				"4BC4922AEBF81C8F"
+			]
+			description: [
+				"超重合成元素通过将一种材料高速撞击另一种材料,然后&e祈愿好运&r来产生."
+				""
+				"这种方法会产生非常大的原子核,其&a质子数正确&r,但&c缺乏足够的中子&r."
+				""
+				"这就是为什么这些元素往往&c极其不稳定&r."
+				""
+				"产生的元素几乎完全算作研究,因为大多数会在一个游戏刻内衰变殆尽."
+				""
+				""
+				"&7[Ultra heavy synthetic elements are produced by colliding one material into another at high speeds and hoping for the best.]&f"
+				""
+				"&7[This method produces very large nuclei that are at the correct proton count but lack enough neutrons. Which is why these elements tend to be horrifically unstable.]&f"
+				""
+				"&7[Elements produced will count almost entirely as research since most will rot away in a single in-game tick.]&f"
+			]
+			icon: "chemlib:oganesson"
+			id: "6974826F5E8335CA"
+			tasks: [
+				{
+					id: "3E51BBFC642B6392"
+					type: "checkmark"
+				}
+			]
+			title: "糟糕的轰击之路&7[Terrible Bombardment Routs]&f"
+			x: -6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2D5173EA12F7B0BF"]
+			description: [
+				"&d直线粒子加速器&r是你的第一代粒子加速器."
+				""
+				"这些机器基本上就是一根&a装满磁铁的大管子&r,能让非常微小的东西变得非常非常快."
+				""
+				"&b第7阶段&r开启了一个趋势:科学不再被推到阶段末尾,而是在你推进阶段的过程中协同工作."
+				""
+				"&d直线加速器&r最初将参与粒子物理研究,旨在改进加速器技术."
+				""
+				"工厂的应用场景将作为加速器技术发展的&e副产物&r涌现,最终落脚于大规模聚变."
+				""
+				""
+				"&7[The Linear Particle Accelerator is your first generation particle accelerator.]&f"
+				""
+				"&7[These machines are basically a big tube of magnets that make very tiny things go very very fast.]&f"
+				""
+				"&7[Tier 7 begins a trend in the progression where science is not shunted to the end of a tier but instead works together as you progress through the tier.]&f"
+				""
+				"&7[LINACs initially will be involved in particle physics research for the purpose of improving accelerator technology.]&f"
+				""
+				"&7[Use-cases for the factory will stem off as byproducts to progressing through accelerator technologies, eventually landing at large scale fusion.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "4268E94ACC5F5ED8"
+			tasks: [
+				{
+					id: "3393D65D0D6017BD"
+					type: "checkmark"
+				}
+			]
+			title: "直线加速器&7[LINAC]&f"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4268E94ACC5F5ED8"]
+			description: [
+				"切割&a&a单晶硅&f&r可能非常痛苦,因为每根晶棒的材料成本极高."
+				""
+				"尤其是当&c一半的晶棒在切割过程中化为粉末&r时,更令人心疼."
+				""
+				"通过使用直线加速器系统,你可以将原始晶圆效率加倍&r,其原理是在硅片下方几层处嵌入原子,使圆盘能完整弹出.&b将切割浪费降至接近零&r."
+				""
+				""
+				"&7[Slicing up Monocrystalline Silicon can be quite the pain given the massive material cost per boule.]&f"
+				""
+				"&7[It especially hurts when half of the boule gets turned to dust by slicing into them.]&f"
+				""
+				"&7[By using a LINAC system you can double your raw wafer efficiency by embeding atoms a few layers behind the silicon, allowing a disk to pop off in one piece. Cutting waste to nearly zero.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "41C9A53B03DF4A33"
+			tasks: [
+				{
+					id: "34911C2DC1CC5859"
+					type: "checkmark"
+				}
+			]
+			title: "超高效晶圆&7[Hyper Efficient Wafers]&f"
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4268E94ACC5F5ED8"
+				"2B224FC3EB51A270"
+			]
+			description: [
+				"&d直线加速器&r和&d回旋加速器&r可用于定向束流疗法,将癌症轰击成生物尘埃."
+				""
+				"&a秒&f,对生物治疗的最后改进."
+				""
+				""
+				"&7[LINACs and Cyclotrons can be used in directed beam therapies to blast cancers to biological dust. ]&f"
+				""
+				"&7[The second to last improvement of treatment for creatures.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "07E393F00FE08CB3"
+			tasks: [
+				{
+					id: "270F99C1C2909DBD"
+					type: "checkmark"
+				}
+			]
+			title: "先进医学&7[Advanced Medicine]&f"
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["14B46980C5503330"]
+			description: [
+				"如果你无法观察正在发生的事情,那么碰撞又有何用？"
+				""
+				"沿着环,你将建造&e探测器复合体&r,每个都经过调校,当束流处于正确的&a能级、亮度&r和&a碰撞类型&r时产生数据."
+				""
+				"你将建造的探测器基于&dLHC&r(大型强子对撞机)的真实探测器,并可能因应整合包需求加入一些未来感较强的非现实探测器."
+				"{@pagebreak}"
+				"来自官方页面:"
+				""
+				""
+				"&eATLAS &7(环形LHC装置)"
+				"&bCMS &7(紧凑型μ子螺线管)"
+				"&aLHCb &7(大型强子对撞机底夸克实验)"
+				"&dALICE &7(大型离子对撞机实验)"
+				"&9TOTEM &7(总截面、弹性散射和衍射分解)"
+				"&eLHCf &7(LHC向前)&e(ATLAS附属)"
+				"&cMoEDAL &7(LHC单极子和奇异粒子探测器)"
+				"&3FASER &7(前向搜索实验)"
+				"&5SND &7(散射和中微子探测器)"
+				"&2CODEX-b &a(LHCb附属)"
+				""
+				""
+				"&7[What good is colliding stuff if you can't observe what is happening?]&f"
+				""
+				"&7[Along the rings you will build detector complexes, each tuned to produce data if the beam is at the correct energy level, luminosity, and type of collision. The detectors you will build will be based off the real ones at the LHC, and possibly feature future less realistic ones for the sake of the modpack.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[From the official page:]&f"
+				""
+				""
+				"&7[ATLAS (A Toroidal LHC ApparatuS)]&f"
+				"&7[CMS (Compact Muon Solenoid)]&f"
+				"&7[LHCb (Large Hadron Collider beauty experiment)]&f"
+				"&7[ALICE (A Large Ion Collider Experiment)]&f"
+				"&7[TOTEM (Total Cross Section, Elastic Scattering and Diffraction Dissociation)]&f"
+				"&7[LHCf (LHC forward) (ATLAS Attachment)]&f"
+				"&7[MoEDAL (the Monopole and Exotics Detector At the LHC)]&f"
+				"&7[FASER (Forward Search Experiment)]&f"
+				"&7[SND (Scattering and Neutrino Detector)]&f"
+				"&7[CODEX-b (LHCb Attachment)]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "4BC4922AEBF81C8F"
+			tasks: [
+				{
+					id: "3012A3DB8E240A44"
+					type: "checkmark"
+				}
+			]
+			title: "探测器&7[Detectors]&f"
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4BC4922AEBF81C8F"]
+			description: [
+				"要提高科学产出速率,你需要碰撞&a更多物质&r,&e更猛烈&r,&b更快&r."
+				""
+				"环形加速器本身存在&c速度限制&r,因为转弯会导致束流损失一点速度."
+				""
+				"唯一真正解决的办法是建造一个&d更大的环&r,这样损失就会……嗯,更少."
+				""
+				"随着进程推进,现有的环将&c停止作为生产者&r,而&a仅仅连接到新的更大环&r,互相传输束流,直到工厂中最大的环负责实际工作."
+				""
+				""
+				"&7[To increase rate of science, you need to collide more stuff more harder more faster. ]&f"
+				""
+				"&7[Rings inherently have speed limits since turning the beam causes it to lose a bit of speed. The only real way around this is having a larger ring so this loss is well, less.]&f"
+				""
+				"&7[As you progress existing rings will stop being producers and simply tie into new larger rings, sending each other beams until whatever is the largest ring in your factory does the work.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "6BFED9DFAB88AB58"
+			tasks: [
+				{
+					id: "196CF5F0B0B6EA33"
+					type: "checkmark"
+				}
+			]
+			title: "环环相扣&7[Rings On Rings]&f"
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0D6FCB630A560E67"
+				"6BFED9DFAB88AB58"
+			]
+			description: [
+				"在捕获碰撞产物方面取得足够进展后,你现在有一个有趣的机会,利用&dμ子&r束流来生产核聚变催化剂."
+				""
+				"&dμ子&r与电子属于同一家族&7(轻子)&r,因此能以类似方式形成原子."
+				""
+				"关键区别在于&cμ子&r比电子重得多&7(105.66 MeV 对比 0.511 MeV)."
+				""
+				"当一个μ子原子形成时(&7这里指μ子氢&r),其&m电子&rμ子云非常小,以至于聚变可以在&a室温&r下发生.这就是酷炫的科幻概念\"冷聚变\"."
+				""
+				"{@pagebreak}"
+				"现在的问题在于,产生一个μ子所需的能量&c大于&r它能在&c衰变&r前触发的聚变事件所释放的能量."
+				""
+				"显然,它无法用于整个反应,但通过一束高能μ子束流,它完全可以成为&e点火&r的一部分,更重要的是,用于培育维持反应所需的稀有同位素."
+				""
+				""
+				"&7[With sufficient advances in capturing collision products, you now have an interesting chance here to produce a catalyst for nuclear fusion with a beam of muons.]&f"
+				""
+				"&7[Muons belong to the same family of electrons (Leptons) and such can form atoms in a similar way.]&f"
+				""
+				"&7[The key difference here is that muons are much heavier than electrons (105.66 MeV vs 0.511 MeV).]&f"
+				""
+				"&7[When a muonic atom forms, in this case muonic hydrogen, the electron muon cloud is so small that fusion can happen at room temperature. The cool sci-fi \"cold fusion\".]&f"
+				""
+				"&7[{@pagebreak}]&f"
+				"&7[Now the problem here is producing a muon takes more energy than the amount of fusion events it can trigger before decaying.]&f"
+				""
+				"&7[Clearly not useable for the entire reaction but with a nice hot beam of muons it can surely be part of the ignition, and more importantly, breeding of rare isotopes needed to sustain the reaction.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "70419BDF2E69C429"
+			tasks: [
+				{
+					id: "6CDAC42F149AC31F"
+					type: "checkmark"
+				}
+			]
+			title: "μ子催化剂&7[The Muon Catalyst]&f"
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["41C9A53B03DF4A33"]
+			description: [
+				"超导材料能够实现&n&e零&r电阻."
+				""
+				"这对基础建设非常有用,但更重要的是&b磁铁&r."
+				""
+				"超导磁铁是升级粒子加速器和磁约束装置的关键."
+				""
+				"缺点在于,所有已知的超导体要么需要&9低温&r,要么需要&c行星内部级别的压力&r."
+				""
+				"这意味着,在你制造出真正&d奇特的化合物&r之前,你的磁铁本身也需要基础设施!耶!"
+				""
+				""
+				"&7[Superconducting materials are able to have zero electrical resistance.]&f"
+				""
+				"&7[This is incredibly useful for base infrastructure, but more importantly magnets.]&f"
+				""
+				"&7[Superconducting magnets are the key to getting your particle accelerators and magnetic confinement upgraded.]&f"
+				""
+				"&7[The downside is all known superconductors either need cryogenic temperatures, or inside of planets level pressures.]&f"
+				""
+				"&7[This means, until you can make some truly exotic compounds, your magnets will themselves need infrastructure! Yay!]&f"
+			]
+			icon: "pneumaticcraft:magnet_upgrade"
+			id: "76657F5544B89CE8"
+			tasks: [
+				{
+					id: "4C512494A6530421"
+					type: "checkmark"
+				}
+			]
+			title: "超导地狱&7[Superconducting Hell]&f"
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"70419BDF2E69C429"
+				"6F1CE2A93AD7E92A"
+			]
+			description: [
+				"在你建造了一个巨大的环形磁铁,其中&dμ子束流轰击而入&r,内部充满&a氚和氘&r,&e液态锂沿壁流动&r,还有一个非常&b炽热且暴躁的质子直线加速器轰击着腔室&r之后,你就可以实现点火!一颗小恒星诞生了."
+				""
+				"这真是大工程,这一切是为了什么？"
+				""
+				"实际上很多."
+				"{@pagebreak}"
+				"首先,你的&a能源问题将在很长一段时间内基本解决&r."
+				""
+				"你的燃料来源现在也是&b水&r了,所以希望你还剩下几十个海洋格子."
+				"{@pagebreak}"
+				"至于推进工厂物资,&l周期表上铁之前的所有元素&r都可以从基本氢中获得."
+				""
+				"氢之后的较重元素需要更高的温度,这意味着更好的约束技术、加热系统和更强的直线加速器点火.但这将是一个与科学自洽的改进循环."
+				""
+				"所有这些过程都将&a能量正收益&r,能量最高的在氢侧,&e逐渐递减&r直至锰(铁的前一个元素)."
+				"{@pagebreak}"
+				"铁及以上的聚变将是&c能量负收益&r."
+				""
+				"可靠地以巨大成本能生产的最重元素将是锆."
+				"{@pagebreak}"
+				"超过那个点,你需要真正的&c中子星条件&r才能取得更多进展."
+				""
+				"但好吧,我们有了矿脉,&n&l这有什么用&r？"
+				"{@pagebreak}"
+				"这里的实用性在于聚变反应能让你无中生有地制造&e特定同位素&r,这些将对&a轰击实验&r和&b开展更多研究&r必不可少."
+				""
+				"什么研究？"
+				"{@pagebreak}"
+				"&c&l&o炸弹&r"
+				""
+				"真正的瞬时恒星、足以摧毁国家的氢弹."
+				""
+				"我的意思是,我认为是时候至少尝试敲掉一些&5薄片&r了.我想这是个不错的起点."
+				""
+				""
+				"&7[After you build your massive toroidal magnet with a muon beam blasting in, filled with tritium and duterium, liquid lithium flowing along the walls, and a really hot and angry proton LINAC blasting the chamber you can achieve ignition! A little baby star is born.]&f"
+				""
+				"&7[Now that was a lot of work, whats it all for?]&f"
+				""
+				"&7[A lot actually.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[For one your energy issues are largely solved for a very long time. ]&f"
+				""
+				"&7[Your fuel source is water now as well, so hopefully you got a few dozen ocean hexes laying around still.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[As for advancing your factory supplies, everything before iron on the periodic table is up for grabs from base hydrogen. ]&f"
+				""
+				"&7[Heavier elements past hydrogen will need higher temperatures which means better confinement tech, heating systems, and beefier LINAC ignition. But that will be a self contained improvement loop with science.]&f"
+				""
+				"&7[All of these processes will be power positive, the most energetic being on the hydrogen side, slowly decreasing until manganese. (one before iron).]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Iron fusion and above will be power negative.]&f"
+				""
+				"&7[Reliably the heaviest thing that can be produced at huge cost will be Zirconium.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Beyond that point you'll need proper neutron star conditions to get much else done.]&f"
+				""
+				"&7[But ok we have the oreline, lwhy is this useful?]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[The utility here is the fusion reactions will let you make ex-nihilo specific isotopes of elements, which will be needed for bombardment experiments and conducting more research.]&f"
+				""
+				"&7[What research?]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[lBombs]&f"
+				""
+				"&7[Full proper momentary star, country cracking, hydrogen bombs.]&f"
+				""
+				"&7[I mean, I think it's about time we at least tried to chip some of that Flake. Good place to start I recon.]&f"
+			]
+			icon: "minecraft:nether_star"
+			id: "471FED5AA87D2F3B"
+			tasks: [
+				{
+					id: "368E9101AEC30760"
+					type: "checkmark"
+				}
+			]
+			title: "点火!&7[IGNITION!]&f"
+			x: -11.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"76657F5544B89CE8"
+				"4BC4922AEBF81C8F"
+			]
+			description: [
+				"中子吸收技术已在&d第5阶段&r中使用,但主要用于控制裂变反应,而非直接捕获能量,除了一些烧水的情况."
+				""
+				"在这里,捕获聚变产生的&e超热中子&r将是实际从系统中获取能量的方式."
+				""
+				"这也意味着反应堆的内部包层必须能够承受&e中子通量&r,同时允许中子穿过它,或者自身吸收中子."
+				"{@pagebreak}"
+				"另一个需要考虑的问题是,包层的大部分材料会随着时间变得&c活化&r,需要更换,这就带来了定期拆解反应堆、清除并更换包层的需求."
+				""
+				""
+				"&7[Neutron absorbing techology is already used in Tier 5 but was mostly about controlling the fission reactions and not really about capturing the energy from them directly outside of boiling some water.]&f"
+				""
+				"&7[Here catching the ultra hot neutrons from fusion will be how you actually get energy out of the system. ]&f"
+				""
+				"&7[This also means the internal blanket of the reactor must be resistant to neutron flux while also allowing neutrons to either pass through it, or itself absorb them.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Another issue to consider is that a large chunk of the material for the blanket will become activated overtime and will need to be replaced, introducing the need to basically rip your reactor apart every once in a while to gut and replace the blanket.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "2BDBCB8A28CF8049"
+			tasks: [
+				{
+					id: "4DCBD29A2ED6EBFF"
+					type: "checkmark"
+				}
+			]
+			title: "中子吸收体&7[Neutron Absorbers]&f"
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2BDBCB8A28CF8049"]
+			description: [
+				"包层的问题引出了一个有趣的解决方案:&e&a液态锂&f&r!"
+				""
+				"通过让反应堆内壁成为&a旋转的液态锂&r,你可以避免钨溅射的问题,同时它还能充当&b增殖介质&r."
+				""
+				"当中子撞击锂时,它会释放出&b氚&r,而氚正是聚变燃料."
+				""
+				"当然,在&c数亿度等离子体&r仅几厘米之隔的情况下,让液态锂沿壁旋转并非易事,但这\"仅仅\"是个工程问题."
+				""
+				""
+				"&7[The issue of the blanket leads into a fun solution. Liquid Lithium!]&f"
+				""
+				"&7[By having the walls of the reactor internally be swirling liquid lithium you can avoid the issue of sputtering from tungsten while also serving as a breeding medium.]&f"
+				""
+				"&7[When a neutron slams into the lithium it will spit out tritium, which is fusion fuel.]&f"
+				""
+				"&7[Naturally keeping liquid lithium swirling around the walls while several hundred million degree plasma sits centimeters away wont be trivial but, thats \"just\" an engineering problem.]&f"
+			]
+			icon: "chemlib:lithium"
+			id: "4F32E2A23F08BB0E"
+			tasks: [
+				{
+					id: "4B5A706D4633FF26"
+					type: "checkmark"
+				}
+			]
+			title: "增殖包层&7[Breeding Blanket]&f"
+			x: -7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["76657F5544B89CE8"]
+			description: [
+				"超导磁铁需要&9液氮或更冷的&r物质存在于其旁边才能工作."
+				""
+				"某些系统将&c液氦&r作为硬性要求."
+				""
+				"这是一个早在&e第2阶段&r就引入的机制,但在这里将真正进行大规模建设和维护.享受吧!"
+				""
+				""
+				"&7[Superconducting Magnets will need liquid nitrogen or colder to exist in-world next to it in order to function.]&f"
+				""
+				"&7[Some systems will have liquid helium as a hard requirement.]&f"
+				""
+				"&7[This is a mechanic introduced all the way back in Tier 2 but here will be the true large scale construction and maintenence of said mechanic. Enjoy!]&f"
+			]
+			icon: "chemlib:helium"
+			id: "22D826F87313D555"
+			tasks: [
+				{
+					id: "236E9144C4B53823"
+					type: "checkmark"
+				}
+			]
+			title: "最疯狂的磁铁&7[The Most Insane Magnets]&f"
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"22D826F87313D555"
+				"4F32E2A23F08BB0E"
+			]
+			description: [
+				"除了特殊的液态包层外,氚还可以通过&a中子轰击氘&r来生产."
+				""
+				"这基本上就是让你的第5阶段旧核反应堆用重水变得&b格外潮湿&r."
+				""
+				"这个过程非常低效,但对于获取初始供应是必需的."
+				""
+				"之后,液体可能可以换成&e其他东西&r,使装置仍然有用."
+				""
+				"可能最好总是生产并储存一些氚,以防你的反应堆严重故障,直到所有氚都衰变殆尽你才注意到.&e提示&r."
+				""
+				""
+				"&7[Outside of exotic liquid blankets, tritium can be produced through neutron bombardment of deuterium.]&f"
+				""
+				"&7[Which basically translates to making your old nuclear reactors from tier 5 extra wet with heavy water.]&f"
+				""
+				"&7[This process is very inefficient but will be needed to get your initial supply.]&f"
+				""
+				"&7[After that the liquid could probably be swapped with something else to make the setup still useful. ]&f"
+				""
+				"&7[Probably a good idea to have some tritium always produced and stored if your reactor ever shits itself so badly you don't notice it until all your tritium decays away. Hint Hint.]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "6F1CE2A93AD7E92A"
+			tasks: [
+				{
+					id: "29A5BE63665AC26E"
+					type: "checkmark"
+				}
+			]
+			title: "氚&7[Tritium]&f"
+			x: -10.0d
+			y: 3.5d
+		}
+	]
+	subtitle: ["离实现永远只有二十年!"]
+	title: " &6阶段 7&b - 微缩之阳"
+}

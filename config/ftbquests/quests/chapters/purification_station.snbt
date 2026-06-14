@@ -1,0 +1,717 @@
+{
+	autofocus_id: "37FAE71D2630FECC"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "purification_station"
+	group: "65E17C337454D8E2"
+	icon: "nyagibits_bytes:pure_scandium_plate"
+	id: "106A0CBE4B00F6C6"
+	images: [
+		{
+			height: 1.0d
+			image: "pneumaticcraft:item/sourdough_bread"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -4.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["472213B0CD3A8117"]
+			description: [
+				"这么多&c不纯的&r和&c原材料&r!这对于任何&e高级工业&r都是不行的."
+				""
+				"精炼这些粗制的天然产物对于工厂的成长至关重要."
+				""
+				""
+				"&7[So many impure and raw materials! This simply won't do for any high industry.]&f"
+				""
+				"&7[Refining these crude natural products is vital for growing the factory.]&f"
+			]
+			icon: "botania:corporea_spark_creative"
+			id: "37FAE71D2630FECC"
+			rewards: [
+				{
+					id: "4067CD9423380EBE"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "EMI配方树爆裂器9000&7[EMI Recipe tree exploder 9000]&f"
+			tasks: [
+				{
+					id: "446F880A12B4C49B"
+					title: "格外干净"
+					type: "checkmark"
+				}
+			]
+			title: "欢迎来到提纯站&7[Welcome to Purification Station]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37FAE71D2630FECC"]
+			description: [
+				"不纯金属有一个讨厌的特性,仅仅是存在就会形成&c氧化物和氢氧化物&r.&l&o&e真烦人!&r"
+				""
+				"将这些锭研磨成粉末会带来&n损失&r,因为锈蚀的形式对&a提纯&r没有用."
+				""
+				"也许一些……&e高级化学&r以后可以回收这些."
+				""
+				""
+				"&7[Impure metals have an annoying trait of forming oxides and hydroxides by simply existing. lHow annoying!]&f"
+				""
+				"&7[Grinding up these ingots into powders will come at a loss since the rusted forms won't be useful for purification.]&f"
+				""
+				"&7[Maybe some... advanced chemistry could recover these later.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "create:millstone"
+			id: "64EC08353DB644BE"
+			rewards: [
+				{
+					id: "07DBAE4DFF30CA5E"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "脆皮金属&7[Crusty Metal]&f"
+			tasks: [
+				{
+					id: "476F57D65EFDF396"
+					item: "chemlib:iron_dust"
+					type: "item"
+				}
+				{
+					id: "1B2C914D1F563603"
+					item: "chemlib:iron_oxide_dust"
+					type: "item"
+				}
+			]
+			title: "粗磨&7[Crude Milling]&f"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["64EC08353DB644BE"]
+			description: [
+				"https://lizzievannfoundation.org/additive/anti-caking-agents/"
+				""
+				""
+				"&7[https://lizzievannfoundation.org/additive/anti-caking-agents/]&f"
+			]
+			icon: "compactmachines:wall"
+			id: "493F3FE469B383AE"
+			tasks: [
+				{
+					id: "644370CC5552F87C"
+					title: "专用抗结块剂"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"493F3FE469B383AE"
+				"4ABA1A64E5BE1E94"
+			]
+			id: "07698FE8CF95C148"
+			tasks: [
+				{
+					id: "5EC1F67A7F85CEF5"
+					item: "chemlib:calcium_carbonate"
+					type: "item"
+				}
+			]
+			title: "E170&7[E170]&f"
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"07698FE8CF95C148"
+				"18ADFE4041E3A4C8"
+			]
+			id: "11399B69CA7813A8"
+			tasks: [
+				{
+					id: "61458D6D10AB687C"
+					item: "nyagibits_bytes:mana_imbued_glucose_crystal"
+					type: "item"
+				}
+			]
+			title: "E460&7[E460]&f"
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"07698FE8CF95C148"
+				"5E2E89A3A7877383"
+			]
+			icon: "compactmachines:wall"
+			id: "0F3B23C241515145"
+			tasks: [
+				{
+					id: "27B0C99A428E6AEA"
+					type: "checkmark"
+				}
+			]
+			title: "E535、E536、E538&7[E535, E536, E538]&f"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0F3B23C241515145"]
+			icon: "compactmachines:wall"
+			id: "30C10CA6441FB15C"
+			tasks: [
+				{
+					id: "35CFA6184BE9462B"
+					type: "checkmark"
+				}
+			]
+			title: "E534&7[E534]&f"
+			x: -1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["11399B69CA7813A8"]
+			icon: "compactmachines:wall"
+			id: "007D9F5766180B46"
+			tasks: [
+				{
+					id: "1881885CE1437B1C"
+					type: "checkmark"
+				}
+			]
+			title: "E470a、E470b&7[E470a, E470b]&f"
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["007D9F5766180B46"]
+			icon: "compactmachines:wall"
+			id: "738F5395B3E28DA7"
+			tasks: [
+				{
+					id: "38600AE0BA5344E0"
+					type: "checkmark"
+				}
+			]
+			title: "E1452&7[E1452]&f"
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"64EC08353DB644BE"
+				"3B8EFB77D5F4D3B7"
+			]
+			description: [
+				"&c&l&o机制尚未实现&r"
+				""
+				"终于有美味的&eOPA-1214&r了!"
+				""
+				"那么呃……现在怎么办？"
+				"{@pagebreak}"
+				"通过将OPA&a放置在世界上&r并扔进你的不纯金属,一些神奇的事情发生了."
+				""
+				"OPA分裂成两种新流体!一种&e泡沫&r和一种被污染的OPA&r."
+				"{@pagebreak}"
+				"&e泡沫&r含有从你的不纯金属粉末中提取的微量元素."
+				""
+				"被污染的OPA&r包含你扔进去的&b纯化块状金属&r.在这一步中大约&a90%的OPA也被回收&r."
+				"{@pagebreak}"
+				"以后,特殊的&d抗结块剂&r可以混合到你的金属粉末中,从而在消耗相同体积的OPA下一次精炼&n更多&r的金属."
+				""
+				""
+				"&7[lMechanic not implemented yet]&f"
+				""
+				"&7[Finally some delicious OPA-1214!]&f"
+				""
+				"&7[So uh... What now?]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[By placing the OPA in-world and tossing in your impure metal, something magical happens.]&f"
+				""
+				"&7[The OPA splits into 2 new fluids! A froth and a contaminated OPA.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[The froth contains trace elements plucked out of your impure metal dust.]&f"
+				""
+				"&7[The contaminated OPA contains your purified bulk metal you tossed in. About 90% of the OPA is also recovered in this step.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Later on special anti-caking agents can be mixed into your metal dusts to refine more of them at a time for the same volume of OPA consumed.]&f"
+			]
+			icon: "nyagibits_bytes:sample_opa_1214"
+			id: "14D299330E05D3BE"
+			rewards: [
+				{
+					id: "082C37B7B824DA38"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "看,我们有恐怖电影梗,因为这条合成链会引发噩梦&7[See we have the horror movie reference because this crafting chain induces nightmares]&f"
+			tasks: [
+				{
+					id: "6176D4BACDC72B67"
+					item: "nyagibits_bytes:sample_opa_1214"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "1F6B2FDEE75512E6"
+					item: "chemlib:iron_dust"
+					type: "item"
+				}
+				{
+					id: "1E5B35F3B408B455"
+					item: "compactmachines:wall"
+					type: "item"
+				}
+			]
+			title: "我们都&a用雷电攻击敌人&f这里&7[We All Float Down Here]&f"
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"41C1FC0D260D0E96"
+				"2B9755856E37B903"
+			]
+			description: [
+				"要真正解放你的新纯化铁,你必须&b控制其所在的大气&r,同时&c把它狠狠地烤&r."
+				""
+				"通过用&d氢气&r气体充满环境,你可以将氢氧化铁还原成纯金属铁,同时产生大量蒸汽."
+				""
+				"你那里有一些&e过于昂贵的粉末&r."
+				"{@pagebreak}"
+				"以后,这个回收率可以通过抗结块剂&d提高&r."
+				""
+				""
+				"&7[To actually liberate your new purified iron you must control the atmosphere it is under while you roast the hell out of it.]&f"
+				""
+				"&7[By flooding the surroundings with hydrogen gas you can reduce the iron hydroxide into pure metallic iron while making a good deal of steam.]&f"
+				""
+				"&7[Some overly expensive powder you have there.]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[Later on this recovery rate can be boosted by anti-caking agents.]&f"
+			]
+			icon: "nyagibits_bytes:float_separated_iron_dust"
+			id: "5E2E89A3A7877383"
+			rewards: [
+				{
+					id: "40B69F03A2746653"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "重新润湿你未润湿的先前润湿的干燥物&7[Re-wet your un-wetted previously wetted dry]&f"
+			tasks: [
+				{
+					id: "1E172F95E26D47C3"
+					item: "nyagibits_bytes:float_separated_iron_dust"
+					type: "item"
+				}
+				{
+					id: "35E63E2F4FC32108"
+					item: "chemlib:hydrogen"
+					type: "item"
+				}
+				{
+					id: "557AA9C0FC1D0571"
+					item: "vintageimprovements:vacuum_chamber"
+					type: "item"
+				}
+			]
+			title: "糊状铁&7[Pasty Iron]&f"
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["14D299330E05D3BE"]
+			description: [
+				"需要一种&b消泡剂&r来把你的&e泡沫&r变成非泡沫,并得到那些留下的美味微量元素."
+				""
+				"&d石蜡&r是一种相对简单的材料,能够打散那些黏糊糊的泡泡."
+				""
+				""
+				"&7[A defoaming agent is needed to turn your froth into not froth and get those tasty trace elements left behind.]&f"
+				""
+				"&7[Parrafin wax is a relatively simple material able to break apart those slimy bubbles.]&f"
+			]
+			icon: "nyagibits_bytes:bucket_of_froth_opa_iron"
+			id: "41C1FC0D260D0E96"
+			rewards: [
+				{
+					id: "40DC7F3A8FE238C9"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "反皂化&7[Unsoapification]&f"
+			tasks: [
+				{
+					id: "2EDD8173D637012B"
+					item: "nyagibits_bytes:bucket_of_froth_opa_iron"
+					type: "item"
+				}
+				{
+					id: "15BFE655B7144493"
+					item: "immersivepetroleum:paraffin_wax"
+					type: "item"
+				}
+			]
+			title: "黏糊糊的泡泡&7[Slimy Bubbles]&f"
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["14D299330E05D3BE"]
+			description: [
+				"通过用针对&n特定金属&r设计的化合物冲洗你的溶液,你可以将它们从OPA溶液中沉淀出来,从而既&a回收&r了&e金属&r,又回收了&dOPA&r."
+				""
+				"自然,沉淀出来的金属&n&c还不是完全纯净&r,还需要&b再一步&r将其与用于从流体中沉淀它的试剂分离."
+				""
+				""
+				"&7[By flushing your solution with compounds designed to target specific metals you can crash them out of the OPA solution, allowing for both recovery of the metal and recycling of the OPA.]&f"
+				""
+				"&7[Naturally the crashed out metal is not-quite-pure-yet, and will need one more step to split it from the reagent used to crash it out of the fluid.]&f"
+			]
+			icon: "nyagibits_bytes:bucket_of_opa_iron"
+			id: "2B9755856E37B903"
+			rewards: [
+				{
+					id: "0001FFE58BBAA43B"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "湿润和去湿润&7[Wet and Unwet]&f"
+			tasks: [
+				{
+					id: "2474D9DA354FF135"
+					item: "nyagibits_bytes:bucket_of_opa_iron"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "66EA05484CAC1D04"
+					item: "chemlib:sodium_hydroxide_dust"
+					type: "item"
+				}
+			]
+			title: "反污染&7[Un-Contamination]&f"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5E2E89A3A7877383"]
+			dependency_requirement: "one_completed"
+			description: [
+				"好耶,纯化金属!现在把它烧成锭……为什么&o锭&r比预期的&e高了一整级&r？!"
+				""
+				"如果你直接重熔它,你会从&e大气&r、&e燃料&r和粉末所在的&e容器&r中获得污染&r.这会&o&l&4毁掉&r你到目前为止所做的所有纯化!"
+				""
+				"&l&o&e那么意义何在？&r"
+				"{@pagebreak}"
+				"你拥有的是功能上的&b雾化金属粉末&r.这非常适合生产特殊钢混合物."
+				""
+				"&a有人要1080钢吗&r？"
+				""
+				""
+				"&7[Horray, purified metal! Now to cook it into an ingot and... Why is the ingot a whole tier above?!]&f"
+				""
+				"&7[If you were to simply re-melt this, you'll get contamination from the atmosphere, the fuel, and the container in which the dust sits in. This will lruin all the purification you've done up to this point!]&f"
+				""
+				"&7[lSo what was the point?]&f"
+				"&7[{@pagebreak}]&f"
+				"&7[What you have is functionally atomized metal dust. Which is perfect to produce specialized steel blends. ]&f"
+				""
+				"&7[1080 steel anyone?]&f"
+			]
+			id: "2E82E48765A04A51"
+			rewards: [
+				{
+					id: "27EC869CA5E209D1"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "哦,该死,它又&a生锈&f了!&7[Oh shit it's rusting again!]&f"
+			tasks: [
+				{
+					id: "6BC9168C1A643A84"
+					item: "nyagibits_bytes:pure_iron_dust"
+					type: "item"
+				}
+			]
+			title: "吸入危害&7[Inhalation Hazard]&f"
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"2E82E48765A04A51"
+				"2F65DDC0C4F6ABD1"
+			]
+			id: "21DDFB7B6CFC9F38"
+			rewards: [
+				{
+					id: "5A2ABCF605B01A13"
+					item: "nyagibits_bytes:tier_two_strawberry"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3F4DA3DFFEA882A1"
+					item: "nyagibits_bytes:pure_iron_ingot"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["14D299330E05D3BE"]
+			description: [
+				"在&n&a→右边→&r你会看到每一个与&eOPA相关的流体&r在处理方面的信息."
+				""
+				"没有&e需要领取的浆果&r.&a任务&f仅用于理清每个元素需要什么."
+				""
+				""
+				"&7[Over on the → right → you will see every OPA related fluid in regards to processing.]&f"
+				""
+				"&7[There are no berries to claim. The quests only serve to untangle what is needed for which element.]&f"
+			]
+			hide_until_deps_complete: true
+			icon: "yuushya:paste"
+			id: "5EF8D24938FE593F"
+			rewards: [
+				{
+					id: "5739866A19C9168C"
+					item: "nyagibits_bytes:tier_one_strawberry"
+					type: "item"
+				}
+			]
+			subtitle: "基地里有99罐流体,99罐流体……&7[99 tanks of fluid in the base 99 tanks of fluid...]&f"
+			tasks: [
+				{
+					id: "5D142DD1BBF6F722"
+					title: "流体末日"
+					type: "checkmark"
+				}
+			]
+			title: "污泥的风味&7[Flavors Of Sludge]&f"
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5EF8D24938FE593F"]
+			description: [
+				"&l&e每桶 \"被污染的OPA\" 的输入&r"
+				""
+				"&b8x &a活性炭&f"
+				"&d&a电解核心&f&r"
+				"&a100mb 氮气&r"
+				""
+				"&l&e每桶 \"被污染的OPA\" 的输出&r"
+				""
+				"&e50% OPA回收&r"
+				"&e99% &a电解核心&f 回收&r"
+				"&d18x 浮选分离铝&r"
+				""
+				""
+				"&7[lInput per bucket of \"Contaminated OPA\"]&f"
+				""
+				"&7[8x Activated Carbon]&f"
+				"&7[Electrolytic Core]&f"
+				"&7[100mb Nitrogen]&f"
+				""
+				"&7[lOutput per bucket of \"Contaminated OPA\"]&f"
+				""
+				"&7[50% OPA Recovery]&f"
+				"&7[99% Electrolytic Core Recovery]&f"
+				"&7[18x Float-Seperated Aluminum]&f"
+			]
+			icon: "chemlib:aluminum"
+			id: "479F8CF14E5D3C2F"
+			tasks: [
+				{
+					id: "480F77B080AF3443"
+					item: "nyagibits_bytes:electrolytic_core"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "15F444703FB6AF5B"
+					item: "nyagibits_bytes:activated_carbon"
+					type: "item"
+				}
+				{
+					id: "05D74A5B4DFF0CEC"
+					item: "chemlib:nitrogen_bucket"
+					type: "item"
+				}
+			]
+			title: "清洁铝OPA&7[Cleaning Aluminum Opa]&f"
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5EF8D24938FE593F"]
+			description: [
+				"&l&e每桶 \"被污染的OPA\" 的输入&r"
+				""
+				"&a100mb 氮气&r"
+				"&a100mb &a氢氟酸&f&r"
+				""
+				"&l&e每桶 \"被污染的OPA\" 的输出&r"
+				""
+				"&e50% OPA回收&r"
+				"&c500mb 受污染的水&r"
+				"&d18x 浮选分离钪&r"
+				""
+				""
+				"&7[lInput per bucket of \"Contaminated OPA\"]&f"
+				""
+				"&7[100mb Nitrogen]&f"
+				"&7[100mb Hydrofluoric Acid]&f"
+				""
+				"&7[lOutput per bucket of \"Contaminated OPA\"]&f"
+				""
+				"&7[50% OPA Recovery]&f"
+				"&7[500mb Contaminated Water]&f"
+				"&7[18x Float-Seperated Scandium]&f"
+			]
+			icon: "chemlib:scandium"
+			id: "4C8562F58F40BF56"
+			tasks: [
+				{
+					id: "14739591824A7CED"
+					item: "chemlib:nitrogen_bucket"
+					type: "item"
+				}
+				{
+					id: "222D45217943DB29"
+					item: "nuclearcraft:hydrofluoric_acid_bucket"
+					type: "item"
+				}
+			]
+			title: "清洁钪OPA&7[Cleaning Scandium Opa]&f"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5EF8D24938FE593F"]
+			description: [
+				"&l&e每桶 \"被污染的OPA\" 的输入&r"
+				""
+				"&a1400mb 氯气&r"
+				""
+				"&l&e每桶 \"被污染的OPA\" 的输出&r"
+				""
+				"&e50% OPA回收&r"
+				"&c1200mb &a一氧化碳&f&r"
+				"&c10x 三氯化铁&r"
+				"&d18x 浮选分离钛&r"
+				""
+				""
+				"&7[lInput per bucket of \"Contaminated OPA\"]&f"
+				""
+				"&7[1400mb Chlorine]&f"
+				""
+				"&7[lOutput per bucket of \"Contaminated OPA\"]&f"
+				""
+				"&7[50% OPA Recovery]&f"
+				"&7[1200mb Carbon Monoxide]&f"
+				"&7[10x Iron III Chloride]&f"
+				"&7[18x Float-Seperated Titanium]&f"
+			]
+			icon: "chemlib:titanium"
+			id: "5D65FF1717F1DEC0"
+			tasks: [
+				{
+					id: "668C662AF11EACAB"
+					item: "chemlib:chlorine_bucket"
+					type: "item"
+				}
+			]
+			title: "清洁钛OPA&7[Cleaning Titanium Opa]&f"
+			x: 13.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5EF8D24938FE593F"]
+			description: [
+				"&l&e每桶 \"被污染的OPA\" 的输入&r"
+				""
+				"&b4x 盐&r"
+				"&b2x &a碳酸钠&f&r"
+				""
+				"&l&e每桶 \"被污染的OPA\" 的输出&r"
+				""
+				"&e50% OPA回收&r"
+				"&d18x 浮选分离钒&r"
+				""
+				""
+				"&7[lInput per bucket of \"Contaminated OPA\"]&f"
+				""
+				"&7[4x Salt]&f"
+				"&7[2x Sodium Carbonate]&f"
+				""
+				"&7[lOutput per bucket of \"Contaminated OPA\"]&f"
+				""
+				"&7[50% OPA Recovery]&f"
+				"&7[18x Float-Seperated Vanadium]&f"
+			]
+			icon: "chemlib:vanadium"
+			id: "5F6E2EBC007A1A15"
+			tasks: [
+				{
+					count: 4L
+					id: "4ADD275FC3113E6E"
+					item: "mekanism:salt"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7AE72E3F140ECB05"
+					item: "chemlib:sodium_carbonate_dust"
+					type: "item"
+				}
+			]
+			title: "清洁钒OPA&7[Cleaning Vanadium Opa]&f"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5EF8D24938FE593F"]
+			icon: "chemlib:chromium"
+			id: "0E073D8632AE5185"
+			tasks: [
+				{
+					count: 10L
+					id: "48003227F8488BF3"
+					item: "chemlib:hydrogen_bucket"
+					type: "item"
+				}
+				{
+					id: "3B58C1BD23D826BE"
+					item: "create:blaze_cake"
+					type: "item"
+				}
+			]
+			title: "清洁铬OPA&7[Cleaning Chromium Opa]&f"
+			x: 12.0d
+			y: -1.0d
+		}
+	]
+	title: " &a净化站&7[ Purification Station]&f"
+}

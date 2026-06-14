@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"everycomp:hc/biomeswevegone/holly_board"},
+      "B": {"item":"biomeswevegone:holly_planks"},
+      "C": {"tag":"c:wooden_chests"}
+    },
+    "pattern": [
+      "AAA",
+      "BCB",
+      "AAA"
+    ],
+    "result": {
+      "count": 2,
+      "item": "everycomp:hc/biomeswevegone/holly_cupboard"
+  }
+}

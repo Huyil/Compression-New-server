@@ -1,0 +1,35 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_10__beyond_the_standard_model"
+	group: "6B3B606AC87356A0"
+	icon: "ae2:quantum_entangled_singularity"
+	id: "7093D24DA2A2C946"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2BCDCF44DD6E2703"]
+			description: [
+				"你好!如果你看到这条消息,说明你来早了!整合包还在&e开发中&r!这里的&a任务&r只是为开发者提供快速概览"
+				""
+				""
+				"&7[Hello! If you are reading this you are too early! The pack is WIP! The quests here provide a quick overview of what is intended for the devin']&f"
+			]
+			id: "25ACFB117AD34613"
+			size: 2.0d
+			tasks: [
+				{
+					id: "083CD88CF4692367"
+					item: "ftbquests:missing_item"
+					type: "item"
+				}
+			]
+			title: "&c总有办法&7[There Is Always A Way]&f"
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["无需合乎情理,只需自圆其说"]
+	title: " &6阶段 10&b - 超越标准模型"
+}

@@ -1,0 +1,12 @@
+
+#
+#    These options are for rendering element abbreviations on different items in your inventory
+#    Disable rendering abbreviations on a per item type basis.
+#
+["Rendering Options"]
+	"element abbreviations" = true
+	"dust abbreviations" = true
+	"nugget abbreviations" = true
+	"ingot abbreviations" = true
+	"plate abbreviations" = true
+

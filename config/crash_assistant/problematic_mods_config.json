@@ -1,0 +1,6 @@
+{
+	"essential-mod": {
+		"msg": "Compression ships with Luna, a fork of e4mc. You can share a world by opening to Lan & copying the ip pasted in chat. This is free. Essential is known to cause issues and bug reports containing it will be ignored. If you wish to use essential, go to the crash_assistant config and disable this tab under problematic_mods_config.json ",
+		"should_crash_on_startup": true
+	}
+}

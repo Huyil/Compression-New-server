@@ -1,0 +1,29 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:pure_manganese_dust"
+      },
+      {
+        "item": "nyagibits_bytes:pure_manganese_dust"
+      },
+      {
+        "item": "nyagibits_bytes:activated_carbon"
+      },
+      {
+        "item": "nyagibits_bytes:activated_carbon"
+      },
+      {
+        "item": "chemlib:phosphorus"
+      },
+      {
+        "item": "chemlib:sulfur"
+      }
+    ],
+    "results": [
+      {
+        "count": 16,
+        "item": "nyagibits_bytes:mix_steel_1080"
+      }
+    ]
+  }
